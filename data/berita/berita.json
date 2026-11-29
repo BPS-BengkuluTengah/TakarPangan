@@ -1,6 +1,23 @@
 {
- "diperbarui": "2026-11-28T07:13:27+07:00",
+ "diperbarui": "2026-11-29T07:04:40+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-11-29",
+   "metode": "ai",
+   "penyedia": "openrouter",
+   "ringkas": "Ringkasan berita hari ini hanya menyebut Perum BULOG Bengkulu menyiapkan Cadangan Beras Pemerintah dan memanfaatkan kapasitas pergudangan untuk menghadapi El Nino. Langkah itu ditujukan menjaga pasokan dan stabilitas harga beras di wilayah Bengkulu. Tidak ada informasi yang secara khusus menyebut Kabupaten Bengkulu Tengah, baik soal harga maupun pasokan. Karena bahan masih terbatas, TPID perlu memantau perkembangan harga dan pasokan beras di Bengkulu Tengah secara langsung.",
+   "poin": [
+    "BULOG Bengkulu menyiapkan Cadangan Beras Pemerintah menghadapi El Nino.",
+    "Kapasitas pergudangan dimanfaatkan untuk menjaga pasokan dan stabilitas harga beras.",
+    "Tidak ada rincian harga atau pasokan untuk Bengkulu Tengah dalam ringkasan."
+   ],
+   "perlu_dipantau": [
+    "Harga beras di Bengkulu Tengah",
+    "Pasokan beras lokal di Bengkulu Tengah",
+    "Dampak El Nino terhadap pasokan pangan di Bengkulu"
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2026-11-28",
    "metode": "ai",
@@ -367,22 +384,6 @@
    "ringkas": "Tidak ada berita baru yang relevan hari ini.",
    "poin": [],
    "perlu_dipantau": []
-  },
-  {
-   "tanggal": "2026-10-29",
-   "metode": "ai",
-   "penyedia": "gemini",
-   "ringkas": "Informasi harga dan pasokan pangan yang tersedia saat ini sangat terbatas. Berdasarkan data per 26 Oktober 2026, harga cabai rawit di pasar modern Bengkulu terpantau stabil di angka Rp91,2 ribu per kg. Laporan tersebut tidak menyebutkan kondisi spesifik di Kabupaten Bengkulu Tengah dan tidak memuat informasi mengenai ketersediaan pasokan. TPID perlu terus memantau pergerakan harga cabai rawit serta kondisi pasokannya di pasar lokal Bengkulu Tengah.",
-   "poin": [
-    "Harga cabai rawit di pasar modern Bengkulu terpantau stabil pada level Rp91,2 ribu per kg per 26 Oktober 2026.",
-    "Laporan tidak menyebutkan wilayah Kabupaten Bengkulu Tengah secara spesifik.",
-    "Informasi mengenai kondisi pasokan cabai rawit tidak disebutkan dalam data."
-   ],
-   "perlu_dipantau": [
-    "Perkembangan harga cabai rawit di wilayah Kabupaten Bengkulu Tengah.",
-    "Kondisi dan ketersediaan pasokan cabai rawit di pasar lokal."
-   ],
-   "kalimat_dibuang": 0
   }
  ],
  "berita": [
@@ -422,7 +423,44 @@
    "dampak_harga": "tidak jelas",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
+  },
+  {
+   "id": "72d34385ecd3",
+   "url": "https://betv.disway.id/provinsi-bengkulu/read/79508/hadapi-el-nino-bulog-bengkulu-siapkan-10494-ton-beras",
+   "judul": "Hadapi El Nino, BULOG Bengkulu Siapkan 10.494 Ton Beras - BETV - Disway",
+   "sumber": "betv.disway.id",
+   "tanggal": "2026-11-27",
+   "diakses": "2026-11-29T07:04:40+07:00",
+   "via": [
+    "tavily"
+   ],
+   "relevansi": "rendah",
+   "skor": 4,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Beras"
+   ],
+   "tag": [
+    "pasokan",
+    "intervensi"
+   ],
+   "isi_terbaca": true,
+   "catatan_baca": "",
+   "panjang_teks": 3793,
+   "sidik_sha256": "0ad97aa951c83a914469325bf6d5b03be636ca9f75359bb321dde1d1826aaa81",
+   "kutipan": "“Kesiapan menghadapi El Niño telah kami bangun sejak awal melalui penguatan penyerapan hasil panen petani dalam negeri, pengelolaan cadangan beras, serta",
+   "ringkasan": "Perum BULOG melakukan langkah mitigasi menghadapi dampak fenomena El Niño yang berpotensi mengganggu produktivitas pertanian dan pasokan pangan. BULOG menyiapkan Cadangan Beras Pemerintah serta memanfaatkan kapasitas pergudangan guna menjaga kesinambungan pasokan dan stabilitas harga beras.",
+   "metode_ringkas": "ai",
+   "dampak_harga": "stabil",
+   "tindak_lanjut": true,
+   "harga": [],
+   "baru": true,
+   "penyedia_ai": "gemini"
   },
   {
    "id": "333ba3881b5f",
@@ -457,7 +495,7 @@
    "dampak_harga": "naik",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "fc0dee1ba262",
@@ -7882,15 +7920,15 @@
   }
  ],
  "statistik": {
-  "hasil_pencarian": 286,
-  "setelah_duplikat": 235,
-  "berita_baru": 2,
-  "total_arsip": 106,
+  "hasil_pencarian": 235,
+  "setelah_duplikat": 197,
+  "berita_baru": 1,
+  "total_arsip": 107,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
-  "isi_tidak_terbaca": 2,
-  "penyedia_ai": "",
-  "model_ai": ""
+  "isi_tidak_terbaca": 0,
+  "penyedia_ai": "gemini",
+  "model_ai": "gemini-3.8-flash"
  },
  "galat": []
 }
