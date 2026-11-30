@@ -1,6 +1,6 @@
 {
-  "aktif_30_hari": 8,
-  "akun_aktif": 12,
+  "aktif_30_hari": 10,
+  "akun_aktif": 14,
   "mulai": "2026-10-02",
   "per_peran": {
     "admin": {
@@ -12,8 +12,8 @@
       "akun": 1
     },
     "masyarakat": {
-      "aktif_30_hari": 2,
-      "akun": 2
+      "aktif_30_hari": 4,
+      "akun": 4
     },
     "tpid": {
       "aktif_30_hari": 1,
