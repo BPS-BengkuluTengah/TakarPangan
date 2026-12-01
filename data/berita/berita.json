@@ -1,6 +1,23 @@
 {
- "diperbarui": "2026-11-30T07:09:37+07:00",
+ "diperbarui": "2026-12-01T07:10:36+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-01",
+   "metode": "ai",
+   "penyedia": "openrouter",
+   "ringkas": "Isi kedua berita tidak dapat dibaca otomatis, sehingga keterangan mengenai pasokan belum tersedia. Perlu dipantau pergerakan harga cabai dan daging sapi serta ketersediaan pasokannya, dan diusahakan agar data harga khusus Bengkulu Tengah dapat diperoleh.",
+   "poin": [
+    "Dua berita yang diringkas tidak secara khusus menyebut Kabupaten Bengkulu Tengah.",
+    "Isi kedua berita tidak dapat dibaca otomatis; keterangan pasokan belum ada."
+   ],
+   "perlu_dipantau": [
+    "Harga cabai (cabai merah dan cabai di Bengkulu Selatan).",
+    "Harga daging sapi di Bengkulu Selatan.",
+    "Ketersediaan pasokan pangan, karena belum ada keterangannya.",
+    "Data harga khusus Kabupaten Bengkulu Tengah, yang belum ada dalam ringkasan."
+   ],
+   "kalimat_dibuang": 3
+  },
   {
    "tanggal": "2026-11-30",
    "metode": "ai",
@@ -382,17 +399,44 @@
     "Dampak keberadaan demplot bawang putih terhadap pasokan dan harga di Bengkulu Tengah."
    ],
    "kalimat_dibuang": 0
-  },
-  {
-   "tanggal": "2026-10-31",
-   "metode": "ekstraktif",
-   "penyedia": "",
-   "ringkas": "Tidak ada berita baru yang relevan hari ini.",
-   "poin": [],
-   "perlu_dipantau": []
   }
  ],
  "berita": [
+  {
+   "id": "2fa407a34070",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZDlQYjNUb1kzTG1HbDhndHpybl9sS3JseVZjSE1qcnl3bUdSWl9SM1M2dVpCcEtIaHdCRHotOUUwNm1TU0g1dVdBUXBMZEZrNzBMdTJac3RtTXVTdGlFNDlnd2RHMDE1RVo4VXJLbHBfdU5rNU5nS3BaT0JzMXlQQXlSUGhvaFFxUW1YQlUtR3oxZVJCM1N5NFN2eVphc0nSAaQBQVVfeXFMT3J5VkRlWlRNc29YRmZNanh2YS1kSGN5SXNUVmZiMVNPbjc0LVlvLTBuZGU2MzdBbzh4Zm1xOHd5X2poYlZMNU5jSVkxMjdVbS0wSUw2U1MtbXBVUGFFSnBKbjNNcThaMmpENTJ1U3VwOW95b1RSY3czakw0VzF1d3puTE13eUZOZVo4dnZOV2xRam4yNFg0bURVZDFPSVVaLXQtS0U?oc=5",
+   "judul": "Harga Cabai Merah di Bengkulu Tembus Rp 75 Ribu per Kilogram",
+   "sumber": "Kompas.tv",
+   "tanggal": "2026-11-30",
+   "diakses": "2026-12-01T07:10:36+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [
+    "harga_naik"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "naik",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
   {
    "id": "df70e4bea402",
    "url": "https://bengkulu.tribunnews.com/bengkulu-selatan/109118/harga-pangan-di-bengkulu-selatan-terbaru-cabai-rp-80-ribu-per-kilogram-daging-sapi-rp-140-ribu",
@@ -430,6 +474,40 @@
    "tindak_lanjut": false,
    "harga": [],
    "baru": false
+  },
+  {
+   "id": "e334b609e5e3",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMkxrRldSUW1LYUdHelJwTEt3ZnoxYnQ5aFMzeVE1dHBCUXdLSmpweVZNbUQ3ZTVac3JnT1ZuRjlwRUhoM1lnREgxdDFYY0pUY0VtVjZpTkVYYTVmUWwtRHZFYlVSSXlzLXJmVDR2RXVOeUd2Y2RHcDhuY3d6OTI3NFVyNUtDNUhSZ2szcVNTRkpJTnZNQTA4WXQxcGQ2aGY2blZvN3BWTnRHTzJlazFTQTZHT3NxVDdaNG5zb0J2cFFuZTdDYzhGOWpZX2dPb25KZ3RPZXlNY2dxdjFSX180VEhsTDQ?oc=5",
+   "judul": "Harga Pangan di Bengkulu Selatan Terbaru, Cabai Rp 80 Ribu per Kilogram, Daging Sapi Rp 140 Ribu",
+   "sumber": "Tribunbengkulu.com",
+   "tanggal": "2026-11-27",
+   "diakses": "2026-12-01T07:10:36+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 7,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Daging Sapi",
+    "Cabai Merah"
+   ],
+   "tag": [],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
   },
   {
    "id": "6ce2ac2af8a2",
@@ -505,7 +583,7 @@
      }
     }
    ],
-   "baru": true,
+   "baru": false,
    "penyedia_ai": "openrouter"
   },
   {
@@ -8003,15 +8081,17 @@
   }
  ],
  "statistik": {
-  "hasil_pencarian": 211,
-  "setelah_duplikat": 188,
-  "berita_baru": 1,
-  "total_arsip": 108,
-  "kandidat_harga_baru": 2,
-  "harga_dinilai_ai": 2,
-  "isi_tidak_terbaca": 0,
-  "penyedia_ai": "openrouter",
-  "model_ai": "particle-ai/particle-1:free"
+  "hasil_pencarian": 154,
+  "setelah_duplikat": 137,
+  "berita_baru": 2,
+  "total_arsip": 110,
+  "kandidat_harga_baru": 0,
+  "harga_dinilai_ai": 0,
+  "isi_tidak_terbaca": 2,
+  "penyedia_ai": "",
+  "model_ai": ""
  },
- "galat": []
+ "galat": [
+  "Tavily dilewati untuk 6 kueri: jatah pencarian web hari ini sudah habis (kuota bulanan Tavily dijaga sampai akhir bulan). Pencarian tetap jalan lewat Google Berita."
+ ]
 }
