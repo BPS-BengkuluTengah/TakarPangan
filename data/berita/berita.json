@@ -1,6 +1,20 @@
 {
- "diperbarui": "2026-12-01T07:10:36+07:00",
+ "diperbarui": "2026-12-02T07:11:59+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-02",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Berita yang ada hanya memuat profil statistik umum dari BPS tanpa membahas harga pangan, serta informasi terkait inflasi cabai merah dan daftar harga LPG yang tidak menyebutkan wilayah Bengkulu Tengah secara jelas. Oleh karena itu, kondisi harga dan pasokan di Bengkulu Tengah belum dapat disimpulkan dari data hari ini.",
+   "poin": [
+    "Profil statistik Bengkulu Tengah dari BPS memuat data kependudukan, kemiskinan, dan IPM tanpa membahas harga pangan.",
+    "Informasi inflasi cabai merah dan daftar harga LPG non-subsidi tidak menyebutkan wilayah Bengkulu Tengah secara spesifik."
+   ],
+   "perlu_dipantau": [
+    "Perkembangan harga dan pasokan bahan pokok secara langsung di pasar-pasar dalam wilayah Kabupaten Bengkulu Tengah."
+   ],
+   "kalimat_dibuang": 1
+  },
   {
    "tanggal": "2026-12-01",
    "metode": "ai",
@@ -385,23 +399,112 @@
     "Ketersediaan stok dan pergerakan harga cabai merah serta beras."
    ],
    "kalimat_dibuang": 1
-  },
-  {
-   "tanggal": "2026-11-01",
-   "metode": "ai",
-   "penyedia": "gemini",
-   "ringkas": "Berdasarkan ringkasan berita, Kapolda Bengkulu melakukan peninjauan demplot bawang putih dan penanaman pohon di wilayah Bengkulu Tengah dalam rangka mendukung swasembada pangan dan green policing. Namun, dampak dari kegiatan ini terhadap harga dan pasokan pangan tidak jelas karena rincian berita tidak dapat dibaca secara otomatis. Informasi yang tersedia sangat terbatas sehingga kondisi riil pasar belum dapat disimpulkan. Oleh karena itu, TPID perlu memantau perkembangan lebih lanjut terkait pasokan dan harga komoditas bawang putih di Bengkulu Tengah.",
-   "poin": [
-    "Kapolda Bengkulu meninjau demplot bawang putih dan menanam pohon di Bengkulu Tengah untuk swasembada pangan dan green policing.",
-    "Informasi sangat terbatas dan dampak terhadap harga maupun pasokan tidak jelas karena isi berita tidak dapat dibaca otomatis."
-   ],
-   "perlu_dipantau": [
-    "Dampak keberadaan demplot bawang putih terhadap pasokan dan harga di Bengkulu Tengah."
-   ],
-   "kalimat_dibuang": 0
   }
  ],
  "berita": [
+  {
+   "id": "fc25f55e0751",
+   "url": "https://www.statsindo.com/data/kabupaten-kota/kabupaten-bengkulu-tengah",
+   "judul": "Profil Statistik Kabupaten Bengkulu Tengah, Bengkulu (Nov 2026) — Data & Statistik | statsindo.com",
+   "sumber": "statsindo.com",
+   "tanggal": "2026-12-02",
+   "diakses": "2026-12-02T07:11:59+07:00",
+   "via": [
+    "tavily"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": true,
+    "pembanding": [
+     "kota bengkulu"
+    ],
+    "provinsi": true
+   },
+   "komoditas": [],
+   "tag": [],
+   "isi_terbaca": true,
+   "catatan_baca": "",
+   "panjang_teks": 3704,
+   "sidik_sha256": "6c343d74cc1e7ae5c2197a6d3600130f7e01789deb829c8343e81ab1f586853a",
+   "kutipan": "# Profil Statistik Kabupaten Bengkulu Tengah, Bengkulu",
+   "ringkasan": "Profil statistik Kabupaten Bengkulu Tengah memuat data kependudukan, kemiskinan, dan indeks pembangunan manusia dari BPS tanpa membahas harga pangan.",
+   "metode_ringkas": "ai",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true,
+   "penyedia_ai": "gemini"
+  },
+  {
+   "id": "0ff68855de48",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOckhabWdzTzZHS2NZOHplWDZJZkpzc1ltZEJXaUlTenRwX21waWxMWFUzdUZuWFR3bURzNGtBb0NTRkw4eVVKZGZmdjFnVHFWMXY5Z2dpdFRCdmYzTFhaUml5WEc3WG1fX2FrTnFyNFZob3RjMEF0WElhal9FNXRZWDZXU1hfY2l2OE1SRVdrdWRhSEVWY3dFZExFN2pDbFpITTBQNkY5Rnc5MEcxMWhTMHVrSljSAbQBQVVfeXFMTnJIWm1nc082R0tjWTh6ZVg2SWZKc3NZbWRCV2lJU3p0cF9tcGlsTFhVM3VGblhUd21EczRrQW9DU0ZMOHlVSmRmZnYxZ1RxVjF2OWdnaXRUQnZmM0xYWlJpeVhHN1htX19ha05xcjRWaG90YzBBdFhJYWpfRTV0WVg2V1NYX2NpdjhNUkVXa3VkYUhFVmN3RWRMRTdqQ2xaSE0wUDZGOUZ3OTBHMTFoUzB1a0pY?oc=5",
+   "judul": "Cabai Merah Sumbang Inflasi Bengkulu 0,54 Persen, Ayam Ras Tekan Deflasi - rakyatbengkulu.com",
+   "sumber": "Rakyat Bengkulu Online",
+   "tanggal": "2026-12-01",
+   "diakses": "2026-12-02T07:11:59+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 7,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Daging Ayam",
+    "Cabai Merah"
+   ],
+   "tag": [],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
+  {
+   "id": "75884b831a5c",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSmVkMGZ0RnFfb3FSR1BzRTA5cVVuS0tCUmZQQzNNTjlwdTltMFRvTlZIaHZyYzhQUkNPMW52TE9odVRGVjNuU1IzRGlUblJ1QW5Nc3hUYTNvQ3IwTlMzTDNLaDBpMTVaZU05Q1VDTjlMT3V5ajdtbmNvUjdNc1duc3hFOGpER0FUSFlULVlhUTRseHV5WDEzQ2FQNzZVM21zbm51V3AtWGpkVFhJcTBQMtIBowFBVV95cUxNeDliOTBKNU4xSFljMjZUYWdCMnFETVBuRFQxZnhNOE85UTNrbDBaVW45c2JTLTFqZVZxZFNrTS1nNDRIOFlfUVBjYko0eFRxRlRHaTUwRlc4RlpsOV94aTRBdmYzcnNDZ3hBUWM0ZVNvTlByTHE3OUlWX1dfYlQ0UUVaTk5qME0yZEVEcU0tRUJocWw4UE9fNUFIMWgzNl9lTmc4?oc=5",
+   "judul": "Daftar Harga LPG Non Subsidi per 1 Desember 2026, di Bengkulu Berapa? - rbtv.disway.id",
+   "sumber": "RBTV Disway",
+   "tanggal": "2026-12-01",
+   "diakses": "2026-12-02T07:11:59+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Gas LPG 3 kg"
+   ],
+   "tag": [
+    "intervensi"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
   {
    "id": "2fa407a34070",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZDlQYjNUb1kzTG1HbDhndHpybl9sS3JseVZjSE1qcnl3bUdSWl9SM1M2dVpCcEtIaHdCRHotOUUwNm1TU0g1dVdBUXBMZEZrNzBMdTJac3RtTXVTdGlFNDlnd2RHMDE1RVo4VXJLbHBfdU5rNU5nS3BaT0JzMXlQQXlSUGhvaFFxUW1YQlUtR3oxZVJCM1N5NFN2eVphc0nSAaQBQVVfeXFMT3J5VkRlWlRNc29YRmZNanh2YS1kSGN5SXNUVmZiMVNPbjc0LVlvLTBuZGU2MzdBbzh4Zm1xOHd5X2poYlZMNU5jSVkxMjdVbS0wSUw2U1MtbXBVUGFFSnBKbjNNcThaMmpENTJ1U3VwOW95b1RSY3czakw0VzF1d3puTE13eUZOZVo4dnZOV2xRam4yNFg0bURVZDFPSVVaLXQtS0U?oc=5",
@@ -435,7 +538,7 @@
    "dampak_harga": "naik",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "df70e4bea402",
@@ -507,7 +610,7 @@
    "dampak_harga": "tidak jelas",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "6ce2ac2af8a2",
@@ -8081,17 +8184,17 @@
   }
  ],
  "statistik": {
-  "hasil_pencarian": 154,
-  "setelah_duplikat": 137,
-  "berita_baru": 2,
-  "total_arsip": 110,
+  "hasil_pencarian": 216,
+  "setelah_duplikat": 181,
+  "berita_baru": 3,
+  "total_arsip": 113,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
   "isi_tidak_terbaca": 2,
-  "penyedia_ai": "",
-  "model_ai": ""
+  "penyedia_ai": "gemini",
+  "model_ai": "gemini-3.5-flash-lite"
  },
  "galat": [
-  "Tavily dilewati untuk 6 kueri: jatah pencarian web hari ini sudah habis (kuota bulanan Tavily dijaga sampai akhir bulan). Pencarian tetap jalan lewat Google Berita."
+  "Google Berita: harga pangan site:bengkulu.tribunnews.com: HTTPError: HTTP Error 429: Too Many Requests"
  ]
 }
