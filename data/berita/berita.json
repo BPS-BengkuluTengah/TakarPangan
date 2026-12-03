@@ -1,6 +1,25 @@
 {
- "diperbarui": "2026-12-02T07:11:59+07:00",
+ "diperbarui": "2026-12-03T07:07:25+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-03",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Tidak ada berita yang secara spesifik menyebutkan kondisi di Kabupaten Bengkulu Tengah pada laporan kali ini. Berita di tingkat Provinsi Bengkulu mencatat terjadinya deflasi bulanan sebesar 0,07 persen pada November 2026 yang dipicu oleh penurunan harga daging ayam ras, ikan tongkol, dan minyak goreng. Selain itu, terdapat informasi mengenai inflasi November 2026 dengan penyumbang cabai merah dan bensin, namun rincian beritanya tidak dapat dibaca secara otomatis. TPID perlu terus memantau pergerakan harga komoditas pangan dan bahan bakar tersebut.",
+   "poin": [
+    "Provinsi Bengkulu mencatat deflasi bulanan 0,07 persen pada November 2026 yang didorong penurunan harga daging ayam ras, ikan tongkol, dan minyak goreng.",
+    "Informasi lain menyebutkan inflasi Bengkulu November 2026 disumbang oleh cabai merah dan bensin, meski rincian isi berita tidak dapat diakses.",
+    "Belum ada informasi atau laporan spesifik mengenai perkembangan harga maupun pasokan di wilayah Kabupaten Bengkulu Tengah."
+   ],
+   "perlu_dipantau": [
+    "Daging ayam ras",
+    "Ikan tongkol",
+    "Minyak goreng",
+    "Cabai merah",
+    "Bensin"
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2026-12-02",
    "metode": "ai",
@@ -384,24 +403,42 @@
     "Perkembangan harga dan pasokan pangan daerah"
    ],
    "kalimat_dibuang": 1
-  },
-  {
-   "tanggal": "2026-11-02",
-   "metode": "ai",
-   "penyedia": "gemini",
-   "ringkas": "Bupati dan Forkopimda Bengkulu Tengah telah membahas cadangan beras pemerintah serta langkah pengendalian inflasi daerah.",
-   "poin": [
-    "Bupati dan Forkopimda Bengkulu Tengah membahas cadangan beras pemerintah dan pengendalian inflasi daerah.",
-    "Cabai merah hingga beras menyumbang inflasi di Bengkulu pada Oktober 2026."
-   ],
-   "perlu_dipantau": [
-    "Perkembangan cadangan beras pemerintah dan langkah pengendalian inflasi di Kabupaten Bengkulu Tengah.",
-    "Ketersediaan stok dan pergerakan harga cabai merah serta beras."
-   ],
-   "kalimat_dibuang": 1
   }
  ],
  "berita": [
+  {
+   "id": "7809fe74f2dd",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR1JyMFdiZVFpUW5YaVhiSTRoMkVDZFA2RElCN2Y2NkJSS3JVblEyNXFvX1BLcnZKcWltMjlONnRzY0JEVDRuSkV3bUJ1OXdWYjVIMWhzbHczYWhEVFBOdFdudjJoaWgwaUozNWxyaDl0Q2RlNEJubUlPdlFRTHVqejVPek4wcVo5R2I0U05hR2tIaWtJRG9IV2tzXzA5dlZLUm9KRF9Pei1FR0xJS2VNQjB5Ym5rNmxPUHpOMVI0dWt1VkE?oc=5",
+   "judul": "Inflasi Bengkulu November 2026 Capai 3,61 Persen, Cabai Merah dan Bensin Jadi Penyumbang Terbesar",
+   "sumber": "Bengkulutoday",
+   "tanggal": "2026-12-02",
+   "diakses": "2026-12-03T07:07:25+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
   {
    "id": "fc25f55e0751",
    "url": "https://www.statsindo.com/data/kabupaten-kota/kabupaten-bengkulu-tengah",
@@ -433,7 +470,7 @@
    "dampak_harga": "tidak jelas",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true,
+   "baru": false,
    "penyedia_ai": "gemini"
   },
   {
@@ -468,7 +505,46 @@
    "dampak_harga": "tidak jelas",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
+  },
+  {
+   "id": "24cbe7c02cfc",
+   "url": "https://bengkulu.antaranews.com/berita/488615/bengkulu-deflasi-007-persen-november-dipicu-penurunan-sejumlah-harga",
+   "judul": "Bengkulu deflasi 0,07 persen November dipicu penurunan sejumlah harga - ANTARA News Bengkulu",
+   "sumber": "bengkulu.antaranews.com",
+   "tanggal": "2026-12-01",
+   "diakses": "2026-12-03T07:07:25+07:00",
+   "via": [
+    "tavily"
+   ],
+   "relevansi": "sedang",
+   "skor": 6,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Daging Ayam",
+    "Minyak Goreng",
+    "Ikan"
+   ],
+   "tag": [
+    "harga_naik",
+    "harga_turun"
+   ],
+   "isi_terbaca": true,
+   "catatan_baca": "",
+   "panjang_teks": 2794,
+   "sidik_sha256": "9608a73cf3e932f812160669df45f82f4f32f6d2f48d289ebd364c0843957869",
+   "kutipan": "Ketersediaan bahan pangan juga perlu menjadi perhatian menghadapi potensi inflasi akhir tahun, sehingga angka pada 2026 ini dapat dibukukan sesuai rentang target nasional pada 2,5 persen plus minus 1 persen (yoy) Pewarta",
+   "ringkasan": "Provinsi Bengkulu mencatat deflasi bulanan sebesar 0,07 persen pada November 2026 setelah empat bulan sebelumnya berturut-turut mengalami inflasi. Penurunan tekanan harga ini terutama dipicu oleh komoditas daging ayam ras, ikan tongkol, dan minyak goreng.",
+   "metode_ringkas": "ai",
+   "dampak_harga": "turun",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true,
+   "penyedia_ai": "gemini"
   },
   {
    "id": "75884b831a5c",
@@ -503,7 +579,7 @@
    "dampak_harga": "tidak jelas",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "2fa407a34070",
@@ -8184,17 +8260,15 @@
   }
  ],
  "statistik": {
-  "hasil_pencarian": 216,
-  "setelah_duplikat": 181,
-  "berita_baru": 3,
-  "total_arsip": 113,
+  "hasil_pencarian": 247,
+  "setelah_duplikat": 220,
+  "berita_baru": 2,
+  "total_arsip": 115,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
-  "isi_tidak_terbaca": 2,
+  "isi_tidak_terbaca": 1,
   "penyedia_ai": "gemini",
-  "model_ai": "gemini-3.5-flash-lite"
+  "model_ai": "gemini-3.8-flash"
  },
- "galat": [
-  "Google Berita: harga pangan site:bengkulu.tribunnews.com: HTTPError: HTTP Error 429: Too Many Requests"
- ]
+ "galat": []
 }
