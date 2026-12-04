@@ -1,6 +1,14 @@
 {
- "diperbarui": "2026-12-03T07:07:25+07:00",
+ "diperbarui": "2026-12-04T07:07:30+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-04",
+   "metode": "ekstraktif",
+   "penyedia": "",
+   "ringkas": "Tidak ada berita baru yang relevan hari ini.",
+   "poin": [],
+   "perlu_dipantau": []
+  },
   {
    "tanggal": "2026-12-03",
    "metode": "ai",
@@ -388,21 +396,6 @@
     "Perkembangan harga pangan dan tingkat inflasi secara langsung di wilayah Kabupaten Bengkulu Tengah."
    ],
    "kalimat_dibuang": 1
-  },
-  {
-   "tanggal": "2026-11-04",
-   "metode": "ai",
-   "penyedia": "gemini",
-   "ringkas": "Di sisi lain, terdapat informasi kenaikan harga cabai merah hingga Rp90 ribu per kilogram akibat kurangnya pasokan petani yang terjadi di Kota Bengkulu, bukan di Bengkulu Tengah.",
-   "poin": [
-    "Kondisi pangan dan harga beras di Kabupaten Bengkulu Tengah terpantau stabil berkat Gerakan Pangan Murah.",
-    "Harga cabai merah mengalami kenaikan di Kota Bengkulu akibat pasokan petani yang kurang."
-   ],
-   "perlu_dipantau": [
-    "Ketersediaan cadangan beras pemerintah di Kabupaten Bengkulu Tengah",
-    "Perkembangan harga dan pasokan pangan daerah"
-   ],
-   "kalimat_dibuang": 1
   }
  ],
  "berita": [
@@ -437,7 +430,7 @@
    "dampak_harga": "tidak jelas",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "fc25f55e0751",
@@ -543,7 +536,7 @@
    "dampak_harga": "turun",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true,
+   "baru": false,
    "penyedia_ai": "gemini"
   },
   {
@@ -8260,15 +8253,15 @@
   }
  ],
  "statistik": {
-  "hasil_pencarian": 247,
-  "setelah_duplikat": 220,
-  "berita_baru": 2,
+  "hasil_pencarian": 208,
+  "setelah_duplikat": 183,
+  "berita_baru": 0,
   "total_arsip": 115,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
-  "isi_tidak_terbaca": 1,
-  "penyedia_ai": "gemini",
-  "model_ai": "gemini-3.8-flash"
+  "isi_tidak_terbaca": 0,
+  "penyedia_ai": "",
+  "model_ai": ""
  },
  "galat": []
 }
