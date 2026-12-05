@@ -1,6 +1,14 @@
 {
- "diperbarui": "2026-12-04T07:07:30+07:00",
+ "diperbarui": "2026-12-05T07:10:50+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-05",
+   "metode": "ekstraktif",
+   "penyedia": "",
+   "ringkas": "Tidak ada berita baru yang relevan hari ini.",
+   "poin": [],
+   "perlu_dipantau": []
+  },
   {
    "tanggal": "2026-12-04",
    "metode": "ekstraktif",
@@ -382,20 +390,6 @@
     "Informasi lebih lanjut terkait dampak ekonomi di luar wilayah Kota Bengkulu."
    ],
    "kalimat_dibuang": 0
-  },
-  {
-   "tanggal": "2026-11-05",
-   "metode": "ai",
-   "penyedia": "gemini",
-   "ringkas": "Sementara itu, terdapat laporan terpisah bahwa harga pangan secara umum melanjutkan tren penurunan dan harga cabai mereda, meskipun wilayah spesifiknya tidak disebutkan. Informasi langsung mengenai kondisi harga dan pasokan di Kabupaten Bengkulu Tengah sendiri belum tersedia dalam ringkasan ini.",
-   "poin": [
-    "Inflasi tahunan Kota Bengkulu Oktober 2026 mencapai 3,29 persen akibat kenaikan harga pangan.",
-    "Harga pangan secara umum dilaporkan melanjutkan tren penurunan dan harga cabai mereda (wilayah tidak disebutkan)."
-   ],
-   "perlu_dipantau": [
-    "Perkembangan harga pangan dan tingkat inflasi secara langsung di wilayah Kabupaten Bengkulu Tengah."
-   ],
-   "kalimat_dibuang": 1
   }
  ],
  "berita": [
@@ -8182,81 +8176,13 @@
    "harga": [],
    "baru": false,
    "penyedia_ai": "gemini"
-  },
-  {
-   "id": "b41535e6cc9f",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVnNtTDdwbzJWXzF2b1V5OEhLWDFEc3ZhYTVFeXRIMWZteERuWDVuTndoa0xsUk9NZnY2Tk8yVkMwMFozR1ZFUnBhRktpWEtZdlVTWjYwUzg3Z1ctMEExMThfNDktOENkdm5QdUJ2eUoxZjNqdUY5aTg0czhOMnl5dm5LaHBpa2V3WnJpSVEtM21HTEpwaHluRXdHYjE1UzVYV0gwNFFXNkFEUVk2VV9JZ1JLdV9MRTVVVDByTnlDWGFCWFhEVTlIaU5KREhQb0pSZjZBLWNyTjEyUUh5U016eW9acHZoMTlaQ3F6dmhfYi0?oc=5",
-   "judul": "Dampak Peralihan Musim Kemarau ke Hujan, Harga Cabai Rawit di Bengkulu Selatan Tembus Rp80 Ribu",
-   "sumber": "Tribunbengkulu.com",
-   "tanggal": "2026-10-05",
-   "diakses": "2026-10-10T09:19:11+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 7,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Cabai Merah",
-    "Cabai Rawit"
-   ],
-   "tag": [
-    "harga_naik",
-    "cuaca"
-   ],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "naik",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
-  },
-  {
-   "id": "536293a6ddc3",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZjg4cXhPZFZTVXJQMTZDUlF5TVpQY2tqZ3BsQVRsc2VGMGVWSlFJS3c4TGxzZHBFWE54VFhRcktaX1RfUmZRaC1KcktFdS1GZEtuRFk0bEdGb0VHR0l2bEhMWktEZ3c5Y0lhU0VWR1VybTRvMDNpZTRPNXo1ZjZLM3RWV3htS3ZuZFdyYXUwdVBnSTdIQU9JQkRMMTlSMHRQQWJVdXp0SVE2aDlkRnNZV3VSWVF6MWFOYV9iUjJvVjg5Q1lqOVB6VEUxam1oT0s2a3NnZkdMVU1ienJsQkhBS1dTVVF5YjlVMzUxeGJqYmNVOEpvVzNBSQ?oc=5",
-   "judul": "PEMKAB BENGKULU TENGAH PERKUAT SINERGI ANTAR DAERAH DALAM PENGENDALIAN INFLASI DAN PERCEPATAN DIGITALISASI",
-   "sumber": "Pemerintah Kabupaten Bengkulu Tengah",
-   "tanggal": "2026-10-05",
-   "diakses": "2026-10-10T09:19:11+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 5,
-   "wilayah": {
-    "target": true,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [],
-   "tag": [],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
   }
  ],
  "statistik": {
-  "hasil_pencarian": 208,
-  "setelah_duplikat": 183,
+  "hasil_pencarian": 218,
+  "setelah_duplikat": 181,
   "berita_baru": 0,
-  "total_arsip": 115,
+  "total_arsip": 113,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
   "isi_tidak_terbaca": 0,
