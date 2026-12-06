@@ -1,6 +1,21 @@
 {
- "diperbarui": "2026-12-05T07:10:50+07:00",
+ "diperbarui": "2026-12-06T07:13:04+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-06",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Informasi yang tersedia hari ini sangat terbatas karena rincian berita tidak dapat dibaca secara otomatis. Berdasarkan judul laporan, terjadi kenaikan harga tahu dan tempe di Pasar Ampera, Kabupaten Bengkulu Selatan, yang menyebabkan penurunan penjualan pedagang. Laporan ini terjadi di luar wilayah Bengkulu Tengah dan tidak ada rincian data harga maupun pasokan untuk Kabupaten Bengkulu Tengah. TPID disarankan tetap memantau potensi imbas kenaikan harga serta pasokan tahu dan tempe tersebut di wilayah Bengkulu Tengah.",
+   "poin": [
+    "Harga tahu dan tempe dilaporkan mahal di Pasar Ampera, Kabupaten Bengkulu Selatan, hingga menurunkan penjualan pedagang.",
+    "Tidak terdapat berita atau data yang secara spesifik menyebutkan kondisi di Kabupaten Bengkulu Tengah.",
+    "Informasi sangat minim dan dampak harga secara detail tidak jelas karena isi berita tidak terbaca otomatis."
+   ],
+   "perlu_dipantau": [
+    "Kondisi pasokan dan pergerakan harga tahu serta tempe di Kabupaten Bengkulu Tengah."
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2026-12-05",
    "metode": "ekstraktif",
@@ -375,24 +390,45 @@
     "Perkembangan stok cadangan beras"
    ],
    "kalimat_dibuang": 0
-  },
-  {
-   "tanggal": "2026-11-06",
-   "metode": "ai",
-   "penyedia": "gemini",
-   "ringkas": "Berdasarkan ringkasan berita yang tersedia untuk tanggal tersebut, tidak ada informasi spesifik mengenai perkembangan harga dan pasokan di Kabupaten Bengkulu Tengah. Informasi yang ada hanya mencatat kenaikan harga tanah untuk investasi properti di Kota Bengkulu. Oleh karena itu, kondisi harga dan pasokan di Bengkulu Tengah belum dapat disimpulkan dari data ini.",
-   "poin": [
-    "Harga tanah di Kota Bengkulu dilaporkan terus naik.",
-    "Tidak ada data mengenai harga atau pasokan untuk wilayah Kabupaten Bengkulu Tengah."
-   ],
-   "perlu_dipantau": [
-    "Perkembangan harga dan pasokan kebutuhan pokok di Kabupaten Bengkulu Tengah.",
-    "Informasi lebih lanjut terkait dampak ekonomi di luar wilayah Kota Bengkulu."
-   ],
-   "kalimat_dibuang": 0
   }
  ],
  "berita": [
+  {
+   "id": "c5469b786ef4",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcFVha3RRYjU3ZVdlZ29BVGtaeVktQWRDa1BZMnlBZ0JMOWl1akZjYkFJZEVCdG9oc0FqXzJuaXFUMks1T1RFVkhCejJxdmxfck1hVVJRcWxpSFpjNFJkWXVoTjNYLTVhNGRTMHc0OXBzcjF4bkZ4UnZSbW9JSDF3ZUtwWHU3LUJ3OEZUbU9PRTRnWUNiNFV0c09TaThoZzhVYnhWYVExbmREai05MFNIWTlHTzA0QVJoMXM4MmJyRFlQY2pyeFA3Nlh0Q01OTzc3Xy1rN182SmtrUk1mSlNqMGhubTBmdw?oc=5",
+   "judul": "Harga Tahu dan Tempe Mahal, Pedagang di Pasar Ampera Bengkulu Selatan Keluhkan Penjualan Menurun",
+   "sumber": "Tribunbengkulu.com",
+   "tanggal": "2026-12-05",
+   "diakses": "2026-12-06T07:13:04+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Tempe"
+   ],
+   "tag": [
+    "harga_naik",
+    "harga_turun"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
   {
    "id": "7809fe74f2dd",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR1JyMFdiZVFpUW5YaVhiSTRoMkVDZFA2RElCN2Y2NkJSS3JVblEyNXFvX1BLcnZKcWltMjlONnRzY0JEVDRuSkV3bUJ1OXdWYjVIMWhzbHczYWhEVFBOdFdudjJoaWgwaUozNWxyaDl0Q2RlNEJubUlPdlFRTHVqejVPek4wcVo5R2I0U05hR2tIaWtJRG9IV2tzXzA5dlZLUm9KRF9Pei1FR0xJS2VNQjB5Ym5rNmxPUHpOMVI0dWt1VkE?oc=5",
@@ -8136,56 +8172,16 @@
    "tindak_lanjut": false,
    "harga": [],
    "baru": false
-  },
-  {
-   "id": "a27fa613f7dc",
-   "url": "https://bengkulutengahkab.go.id/postingan/detail_postingan/PEMKAB-BENGKULU-TENGAH-PERKUAT-SINERGI-ANTAR-DAERAH-DALAM-PENGENDALIAN-INFLASI-DAN-PERCEPATAN-DIGITALISASI",
-   "judul": "PEMKAB BENGKULU TENGAH PERKUAT SINERGI ANTAR DAERAH DALAM PENGENDALIAN INFLASI DAN PERCEPATAN DIGITALISASI",
-   "sumber": "bengkulutengahkab.go.id",
-   "tanggal": "2026-10-06",
-   "diakses": "2026-10-10T09:50:56+07:00",
-   "via": [
-    "google_berita",
-    "tavily"
-   ],
-   "relevansi": "tinggi",
-   "skor": 8,
-   "wilayah": {
-    "target": true,
-    "pembanding": [
-     "kepahiang"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Cabai Merah"
-   ],
-   "tag": [
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 6403,
-   "sidik_sha256": "3178f0541951a09dd4a465128d7dea37ea32472ae8886475409e110c4fab1162",
-   "kutipan": "##### Pemkab Bengkulu Tengah Ikuti Uji Publik Keterbukaan Informasi Publik Tahun 2026 08 Oktober 2026 • 12:23 Berita dan Informasi ##### RAPAT EVALUASI PBP, PENYALURAN BANTUAN PANGAN BERAS DI BENGKULU TENGAH CAPAI 99,26 ",
-   "ringkasan": "Pemerintah Kabupaten Bengkulu Tengah menghadiri Rapat Koordinasi TPID dan TP2DD yang digelar di Command Center Kabupaten Bengkulu Utara. Pertemuan tersebut mencakup penandatanganan Kerja Sama Antar Daerah (KAD) untuk memperkuat sinergi pengendalian inflasi dan percepatan digitalisasi.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": true,
-   "harga": [],
-   "baru": false,
-   "penyedia_ai": "gemini"
   }
  ],
  "statistik": {
-  "hasil_pencarian": 218,
-  "setelah_duplikat": 181,
-  "berita_baru": 0,
+  "hasil_pencarian": 263,
+  "setelah_duplikat": 230,
+  "berita_baru": 1,
   "total_arsip": 113,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
-  "isi_tidak_terbaca": 0,
+  "isi_tidak_terbaca": 1,
   "penyedia_ai": "",
   "model_ai": ""
  },
