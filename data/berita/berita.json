@@ -1,6 +1,21 @@
 {
- "diperbarui": "2026-12-06T07:13:04+07:00",
+ "diperbarui": "2026-12-07T07:05:31+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-07",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Terjadi kenaikan harga kedelai yang menyebabkan pedagang tahu dan tempe di wilayah Bengkulu mengeluhkan keuntungan yang semakin menipis. Berita ini hanya menyebut wilayah Bengkulu secara umum dan tidak secara spesifik menyebut Kabupaten Bengkulu Tengah. Informasi mengenai kondisi pasokan serta rincian lainnya sangat minim karena isi berita tidak dapat dibaca secara otomatis. Oleh karena itu, TPID perlu memantau apakah kenaikan harga kedelai ini juga berdampak pada pedagang tahu dan tempe di pasar lokal Bengkulu Tengah.",
+   "poin": [
+    "Harga kedelai dilaporkan terus naik di Bengkulu sehingga mengurangi keuntungan pedagang tahu dan tempe.",
+    "Informasi sangat terbatas karena isi berita tidak dapat dibaca otomatis dan tidak menyebutkan Kabupaten Bengkulu Tengah secara khusus."
+   ],
+   "perlu_dipantau": [
+    "Perkembangan harga kedelai di wilayah Bengkulu Tengah.",
+    "Dampak kenaikan harga kedelai terhadap harga dan pasokan tahu serta tempe di pasar lokal."
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2026-12-06",
    "metode": "ai",
@@ -374,25 +389,45 @@
     "Kondisi harga dan pasokan komoditas di Kabupaten Bengkulu Tengah yang tidak termuat dalam ringkasan berita hari ini."
    ],
    "kalimat_dibuang": 0
-  },
-  {
-   "tanggal": "2026-11-07",
-   "metode": "ai",
-   "penyedia": "openrouter",
-   "ringkas": "Stok cadangan beras di Bengkulu Tengah turun menjadi 8 ton. Harga beras mulai naik di wilayah tersebut. Dampak harga terhadap konsumen masih belum jelas. Perlu memantau perkembangan harga dan stok selanjutnya.",
-   "poin": [
-    "Stok cadangan beras Bengkulu Tengah turun menjadi 8 ton",
-    "Harga beras mulai naik di wilayah tersebut",
-    "Dampak harga terhadap konsumen belum jelas"
-   ],
-   "perlu_dipantau": [
-    "Tren harga beras di Bengkulu Tengah",
-    "Perkembangan stok cadangan beras"
-   ],
-   "kalimat_dibuang": 0
   }
  ],
  "berita": [
+  {
+   "id": "d1083ab4f0ab",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeUdEdEJhSHozdGZZaE9fV1hReFVSd0hxRThyaFRpQVFjd25JczBmX2phak81RlJOblFfYjNhU2RQbWk0SjBRWUdVODRzbjAxSmQ4aVNzV2twaThseEEtM0QzQUYtMDZIVXBxNnNteHZEUDF0OVdmd3JxSXdRNlMxYzR6cmVTSHdPdzBkRmxBblJUZ3ppclNiUkJQTXB1UEN6MW9aRWRmS1NFNjVuTDZORzhRWFVKMWxvaTNaa0oxZ1oxd0dFVEk1V2c0WnNpWGh2RHc4MUJCUi1PM1E?oc=5",
+   "judul": "Imbas Harga Kedelai Terus Naik, Pedagang Tahu Tempe di Bengkulu Mengeluh Untung Makin Tipis",
+   "sumber": "Tribunbengkulu.com",
+   "tanggal": "2026-12-06",
+   "diakses": "2026-12-07T07:05:31+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 7,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Kedelai",
+    "Tempe"
+   ],
+   "tag": [
+    "harga_naik"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "naik",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
   {
    "id": "c5469b786ef4",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcFVha3RRYjU3ZVdlZ29BVGtaeVktQWRDa1BZMnlBZ0JMOWl1akZjYkFJZEVCdG9oc0FqXzJuaXFUMks1T1RFVkhCejJxdmxfck1hVVJRcWxpSFpjNFJkWXVoTjNYLTVhNGRTMHc0OXBzcjF4bkZ4UnZSbW9JSDF3ZUtwWHU3LUJ3OEZUbU9PRTRnWUNiNFV0c09TaThoZzhVYnhWYVExbmREai05MFNIWTlHTzA0QVJoMXM4MmJyRFlQY2pyeFA3Nlh0Q01OTzc3Xy1rN182SmtrUk1mSlNqMGhubTBmdw?oc=5",
@@ -427,7 +462,7 @@
    "dampak_harga": "tidak jelas",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "7809fe74f2dd",
@@ -8100,85 +8135,13 @@
    "tindak_lanjut": false,
    "harga": [],
    "baru": false
-  },
-  {
-   "id": "2588ff2f795a",
-   "url": "https://bengkulutengahkab.go.id/postingan/detail_postingan/RAPAT-EVALUASI-PBP-PENYALURAN-BANTUAN-PANGAN-BERAS-DI-BENGKULU-TENGAH-CAPAI-9926-PERSEN",
-   "judul": "RAPAT EVALUASI PBP, PENYALURAN BANTUAN PANGAN BERAS DI BENGKULU TENGAH CAPAI 99,26 PERSEN",
-   "sumber": "bengkulutengahkab.go.id",
-   "tanggal": "2026-10-07",
-   "diakses": "2026-10-10T09:50:56+07:00",
-   "via": [
-    "google_berita",
-    "tavily"
-   ],
-   "relevansi": "tinggi",
-   "skor": 7,
-   "wilayah": {
-    "target": true,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras"
-   ],
-   "tag": [
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 6221,
-   "sidik_sha256": "9afe8319a4a6374f57f818f521d2dbc55d714c81443afe06e73ee5164db807f8",
-   "kutipan": "Khusus Kabupaten Bengkulu Tengah, pagu penerima bantuan untuk periode Juli–September 2026 sebanyak 15.314 PBP dengan kuantum 459.390 kilogram. Hingga periode tersebut, bantuan telah diterima oleh 15.200 PBP dengan kuantu",
-   "ringkasan": "Penyaluran Bantuan Pangan Beras alokasi Juli–September 2026 di Kabupaten Bengkulu Tengah telah mencapai 99,26 persen. Di Kabupaten Bengkulu Tengah, bantuan ini ditargetkan untuk 15.314 penerima dengan kuantum mencapai 459.390 kilogram beras.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": true,
-   "harga": [],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "92f7b779d963",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSWpHN3g4UFFpY2o5U3BuNVBtUV9QOGVoNkYzNVNGQWlERXc2aGp1YWVxUUp3X2MycFhxT3Q3Q0RfOTFjUWtWdHQ3NC02dExMQVlCMlhOTG9RMGI1dUhwRjJyR3BCQlN4SlRDYWRMejhjRTh6V3d1NFpYMjZLbjZ6WjdKWV9IYW9rbjBDaTI2STZVSmtpUDM5V0pSVlRDZkxaNW9IdjlXZkd3ZXFPdDBNUElrV1FJVk9yT0JRWko0dE95VldaNlpjTV9LOHdaRzgtOWRsZTJ6cXRFREppVjBj?oc=5",
-   "judul": "RAPAT EVALUASI PBP, PENYALURAN BANTUAN PANGAN BERAS DI BENGKULU TENGAH CAPAI 99,26 PERSEN",
-   "sumber": "Pemerintah Kabupaten Bengkulu Tengah",
-   "tanggal": "2026-10-07",
-   "diakses": "2026-10-10T09:19:11+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "tinggi",
-   "skor": 7,
-   "wilayah": {
-    "target": true,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras"
-   ],
-   "tag": [
-    "intervensi"
-   ],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
   }
  ],
  "statistik": {
-  "hasil_pencarian": 263,
-  "setelah_duplikat": 230,
+  "hasil_pencarian": 246,
+  "setelah_duplikat": 216,
   "berita_baru": 1,
-  "total_arsip": 113,
+  "total_arsip": 112,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
   "isi_tidak_terbaca": 1,
