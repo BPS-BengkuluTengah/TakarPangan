@@ -267,10 +267,10 @@ tanggal,kode_wilayah,indikator,nilai,satuan,kode_varian,kode_sumber
 2026-12-07,1709,prakiraan_suhu_c,25.0,C,,BD-BMKG
 2026-12-07,1771,prakiraan_hujan_mm,0.0,mm,,BD-BMKG
 2026-12-07,1771,prakiraan_suhu_c,26.0,C,,BD-BMKG
-2026-12-08,1709,prakiraan_hujan_mm,3.2,mm,,BD-BMKG
-2026-12-08,1709,prakiraan_suhu_c,26.2,C,,BD-BMKG
-2026-12-08,1771,prakiraan_hujan_mm,3.5,mm,,BD-BMKG
-2026-12-08,1771,prakiraan_suhu_c,26.5,C,,BD-BMKG
+2026-12-08,1709,prakiraan_hujan_mm,0.4,mm,,BD-BMKG
+2026-12-08,1709,prakiraan_suhu_c,25.0,C,,BD-BMKG
+2026-12-08,1771,prakiraan_hujan_mm,0.7,mm,,BD-BMKG
+2026-12-08,1771,prakiraan_suhu_c,25.3,C,,BD-BMKG
 2026-12-09,1709,prakiraan_hujan_mm,6.3,mm,,BD-BMKG
 2026-12-09,1709,prakiraan_suhu_c,26.5,C,,BD-BMKG
 2026-12-09,1771,prakiraan_hujan_mm,6.0,mm,,BD-BMKG
