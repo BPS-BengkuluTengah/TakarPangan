@@ -22,6 +22,15 @@ def test_status_dari_issue():
     assert tindak_lanjut.status_dari_issue({"labels": [], "state": "open"}) == "perlu_verifikasi"
 
 
+def test_waktu_dibuat_issue_salinan_memakai_waktu_asli():
+    salinan = {"body": "isi\n<!-- id_sinyal: aaa111 -->\n\n---\n"
+                       "_Disalin dari repo lama, issue nomor 48, dibuat 2026-10-10T03:12:45Z._\n",
+               "created_at": "2026-12-08T03:00:00Z"}
+    assert tindak_lanjut.waktu_dibuat_issue(salinan) == "2026-10-10T03:12:45Z"
+    assert tindak_lanjut.waktu_dibuat_issue({"body": "biasa", "created_at": "2026-12-08T03:00:00Z"}) == "2026-12-08T03:00:00Z"
+    assert tindak_lanjut.waktu_dibuat_issue({"body": None}) == ""
+
+
 def _sinyal(id_, keparahan="tinggi", jenis="anomali_harga", aktif=True):
     return {"id": id_, "jenis": jenis, "keparahan": keparahan, "aktif": aktif, "judul": f"Sinyal {id_}",
             "tanggal_mulai": "2026-09-28", "tanggal_terakhir": "2026-09-29", "nilai_aktual": 60000, "baseline": 40000,

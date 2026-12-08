@@ -38,6 +38,9 @@ WARNA_LABEL = {
     "status: selesai": "5319e7",
 }
 _PENANDA = re.compile(r"<!--\s*id_sinyal:\s*([0-9a-f]+)\s*-->")
+# Issue yang disalin dari repositori lama saat migrasi tercatat dibuat pada hari penyalinan, karena GitHub tidak
+# mengizinkan tanggal dibuat diatur. Waktu dibuat aslinya disimpan di catatan kaki issue tersebut.
+_DIBUAT_ASLI = re.compile(r"Disalin dari repo lama, issue nomor \d+, dibuat (\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z)")
 
 
 @dataclass
@@ -150,6 +153,12 @@ def waktu_respons_issue(issue: dict, event: list[dict]) -> str | None:
     return min(kandidat) if kandidat else None
 
 
+def waktu_dibuat_issue(issue: dict) -> str:
+    """Waktu issue dibuat. Untuk issue salinan migrasi, waktu asli dari repositori lama (dari catatan kakinya)."""
+    m = _DIBUAT_ASLI.search(issue.get("body") or "")
+    return m.group(1) if m else issue.get("created_at", "")
+
+
 def status_dari_issue(issue: dict) -> str:
     label = [lb["name"] for lb in issue.get("labels", [])]
     for nama in label:
@@ -210,7 +219,7 @@ def sinkronisasi_github(sinyal: list[dict], pengaturan: dict, token: str | None,
                         log.warning("%s", e)
                 peta[m.group(1)] = {
                     "status": status, "url": issue["html_url"], "nomor": issue["number"],
-                    "diperbarui": issue.get("updated_at", ""), "dibuat": issue.get("created_at", ""),
+                    "diperbarui": issue.get("updated_at", ""), "dibuat": waktu_dibuat_issue(issue),
                     "direspons": direspons,
                 }
         if not boleh_buat:
