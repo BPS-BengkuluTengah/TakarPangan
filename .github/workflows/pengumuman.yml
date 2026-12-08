@@ -1,0 +1,70 @@
+name: Kirim pengumuman
+
+# Mengirim satu pengumuman ke grup Telegram TPID lewat bot Takar Pangan (mis. pindah alamat, pemeliharaan).
+# Jalankan dari tab Actions > Kirim pengumuman > Run workflow. Teks boleh memakai format HTML Telegram
+# (<b>tebal</b>, <i>miring</i>, <a href="...">tautan</a>); di kolom isian, tulis \n untuk baris baru.
+# Token bot dan ID grup dibaca dari Pengaturan situs (Firestore), sama seperti notifikasi biasa.
+on:
+  workflow_dispatch:
+    inputs:
+      pesan:
+        description: "Isi pengumuman (format HTML Telegram; tulis \\n untuk baris baru)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pengumuman
+  cancel-in-progress: false
+
+jobs:
+  kirim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+
+      - name: Sambungkan ke Firestore (kunci dari situs)
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          if [ -z "$FIREBASE_SERVICE_ACCOUNT" ]; then echo "Firebase belum diatur, hanya GitHub Secrets yang dipakai."; exit 0; fi
+          pip install -q -r requirements-firebase.txt
+          umask 077
+          printf '%s' "$FIREBASE_SERVICE_ACCOUNT" > "$RUNNER_TEMP/akun-layanan.json"
+          echo "GOOGLE_APPLICATION_CREDENTIALS=$RUNNER_TEMP/akun-layanan.json" >> "$GITHUB_ENV"
+
+      - name: Kirim ke grup Telegram
+        env:
+          # Isi pesan lewat variabel lingkungan, bukan disisipkan ke skrip, supaya teks apa pun aman.
+          PESAN: ${{ inputs.pesan }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os
+          import sys
+          from pathlib import Path
+
+          from pipeline import firestore_sinkron, notifikasi
+
+          firestore_sinkron.pasang_rahasia_dari_firestore(Path("."))
+          token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+          chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+          if not token or not chat:
+              sys.exit("Token bot atau ID grup Telegram belum diisi di Pengaturan.")
+          teks = os.environ["PESAN"].replace("\\n", "\n").strip()
+          notifikasi.kirim_telegram(token, chat, teks, html=True)
+          print(f"Pengumuman terkirim ke grup Telegram ({len(teks)} karakter).")
+          PY
+
+      - name: Hapus kredensial
+        if: always()
+        run: rm -f "$RUNNER_TEMP/akun-layanan.json"
