@@ -112,8 +112,35 @@ import { pasangKerangka, muatJSON, esc, rp, tgl, keCSV, unduhTeks } from "./asse
 import { sesi } from "./assets/akses.js";
 
 const KUNCI_ANTREAN = "antrean_harga_v1";
+const KUNCI_KUNJUNGAN = "antrean_kunjungan_v1";
 const KUNCI_DRAF = "draf_input_v1";
 const SATUAN = { kg: ["kg", "ons", "gram"], liter: ["liter", "ml"] };
+
+// Alamat lama (lintas-benteng-projection.web.app) sudah ditutup. Harga dan kunjungan yang belum terkirim di HP dibawa
+// halaman penutupannya ke sini lewat tautan #pindahan=... Disimpan sebelum cek login supaya tidak hilang saat pengguna
+// diminta masuk dulu. ID klien yang sudah ada dilewati, dan kiriman ulang dianggap terkirim (lihat kirimHarga).
+terimaPindahan();
+function terimaPindahan() {
+  const m = /^#pindahan=([\w-]+)$/.exec(location.hash);
+  if (!m) return;
+  history.replaceState(null, "", location.pathname + location.search);
+  let isi;
+  try {
+    const biner = atob(m[1].replace(/-/g, "+").replace(/_/g, "/"));
+    isi = JSON.parse(new TextDecoder().decode(Uint8Array.from(biner, (c) => c.charCodeAt(0))));
+  } catch {
+    return;
+  }
+  let jumlah = 0;
+  for (const [kunci, baris] of [[KUNCI_ANTREAN, isi?.harga], [KUNCI_KUNJUNGAN, isi?.kunjungan]]) {
+    if (!Array.isArray(baris)) continue;
+    const ada = baca(kunci, []);
+    const sudah = new Set(ada.map((b) => b.id_klien));
+    const baru = baris.filter((b) => b?.id_klien && !b._dikirim && !sudah.has(b.id_klien));
+    if (baru.length && tulis(kunci, ada.concat(baru))) jumlah += baru.length;
+  }
+  if (jumlah) sessionStorage.setItem("lbp-pindahan", String(jumlah));
+}
 
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js").catch(() => {});
@@ -350,7 +377,6 @@ async function kirimAntrean({ diam = false } = {}) {
   }
 }
 /* ---------- kunjungan yang gagal (pedagang menolak, tidak ada, kios tutup) */
-const KUNCI_KUNJUNGAN = "antrean_kunjungan_v1";
 let sedangKirimKunjungan = false;
 async function kirimKunjunganTertunda() {
   if (!kiriman || sedangKirimKunjungan || !navigator.onLine) return;
@@ -389,6 +415,12 @@ if (kiriman) {
   });
   window.addEventListener("online", () => kirimKunjunganTertunda());
   kirimKunjunganTertunda();
+}
+
+const dipindahkan = Number(sessionStorage.getItem("lbp-pindahan")) || 0;
+if (dipindahkan) {
+  sessionStorage.removeItem("lbp-pindahan");
+  tampilPesanKirim("sukses", `${dipindahkan} catatan yang belum terkirim dari alamat lama sudah dipindahkan ke perangkat ini.`);
 }
 
 if (kiriman) {
