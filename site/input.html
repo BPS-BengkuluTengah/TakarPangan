@@ -114,11 +114,13 @@ import { sesi } from "./assets/akses.js";
 const KUNCI_ANTREAN = "antrean_harga_v1";
 const KUNCI_KUNJUNGAN = "antrean_kunjungan_v1";
 const KUNCI_DRAF = "draf_input_v1";
+const KUNCI_PINDAHAN = "pindahan_diterima_v1";
 const SATUAN = { kg: ["kg", "ons", "gram"], liter: ["liter", "ml"] };
 
 // Alamat lama (lintas-benteng-projection.web.app) sudah ditutup. Harga dan kunjungan yang belum terkirim di HP dibawa
-// halaman penutupannya ke sini lewat tautan #pindahan=... Disimpan sebelum cek login supaya tidak hilang saat pengguna
-// diminta masuk dulu. ID klien yang sudah ada dilewati, dan kiriman ulang dianggap terkirim (lihat kirimHarga).
+// halaman penutupannya ke sini lewat tautan #pindahan=..., setiap kali alamat lama dibuka. Disimpan sebelum cek login
+// supaya tidak hilang saat pengguna diminta masuk dulu. ID klien yang sudah ada di antrean atau sudah pernah diterima
+// dilewati (jadi baris yang sudah terkirim lalu dihapus tidak muncul lagi), dan kiriman ulang dianggap terkirim.
 terimaPindahan();
 function terimaPindahan() {
   const m = /^#pindahan=([\w-]+)$/.exec(location.hash);
@@ -131,14 +133,25 @@ function terimaPindahan() {
   } catch {
     return;
   }
+  const catatan = baca(KUNCI_PINDAHAN, []);
+  const diterima = new Set(Array.isArray(catatan) ? catatan : []);
+  const jumlahAwal = diterima.size;
   let jumlah = 0;
   for (const [kunci, baris] of [[KUNCI_ANTREAN, isi?.harga], [KUNCI_KUNJUNGAN, isi?.kunjungan]]) {
-    if (!Array.isArray(baris)) continue;
     const ada = baca(kunci, []);
-    const sudah = new Set(ada.map((b) => b.id_klien));
-    const baru = baris.filter((b) => b?.id_klien && !b._dikirim && !sudah.has(b.id_klien));
-    if (baru.length && tulis(kunci, ada.concat(baru))) jumlah += baru.length;
+    if (!Array.isArray(baris) || !Array.isArray(ada)) continue;
+    const sudah = new Set(ada.map((b) => b?.id_klien));
+    const baru = [];
+    for (const b of baris) {
+      if (!b?.id_klien || b._dikirim) continue;
+      if (sudah.has(b.id_klien)) diterima.add(b.id_klien);
+      else if (!diterima.has(b.id_klien)) { baru.push(b); sudah.add(b.id_klien); }
+    }
+    if (!baru.length || !tulis(kunci, ada.concat(baru))) continue;
+    jumlah += baru.length;
+    baru.forEach((b) => diterima.add(b.id_klien));
   }
+  if (diterima.size !== jumlahAwal) tulis(KUNCI_PINDAHAN, [...diterima]);
   if (jumlah) sessionStorage.setItem("lbp-pindahan", String(jumlah));
 }
 
