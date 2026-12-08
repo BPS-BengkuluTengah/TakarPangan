@@ -1,6 +1,22 @@
 {
- "diperbarui": "2026-12-07T07:05:31+07:00",
+ "diperbarui": "2026-12-08T07:09:32+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-08",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Berita-berita tersebut secara umum menyebut wilayah Bengkulu secara luas tanpa merinci nama wilayah Bengkulu Tengah.",
+   "poin": [
+    "Kegiatan pasar murah direncanakan rutin setiap Senin dan Selasa hingga akhir tahun.",
+    "Wilayah spesifik Bengkulu Tengah tidak disebutkan secara rinci dalam ringkasan berita."
+   ],
+   "perlu_dipantau": [
+    "Perkembangan harga cabai merah di pasaran secara umum.",
+    "Pelaksanaan dan efektivitas operasi pasar murah yang rutin diadakan.",
+    "Ketersediaan pasokan cabai merah ke depannya."
+   ],
+   "kalimat_dibuang": 2
+  },
   {
    "tanggal": "2026-12-07",
    "metode": "ai",
@@ -374,24 +390,220 @@
    "ringkas": "Tidak ada berita baru yang relevan hari ini.",
    "poin": [],
    "perlu_dipantau": []
-  },
-  {
-   "tanggal": "2026-11-08",
-   "metode": "ai",
-   "penyedia": "gemini",
-   "ringkas": "Informasi yang tersedia pada hari ini sangat terbatas karena isi berita tidak dapat dibaca secara otomatis. Berita yang terpantau hanya menyebutkan kenaikan harga tanah dan investasi properti di Kota Bengkulu, bukan di Kabupaten Bengkulu Tengah. Tidak terdapat informasi mengenai perkembangan harga maupun pasokan komoditas pangan pada data hari ini. Perkembangan harga dan pasokan di wilayah Kabupaten Bengkulu Tengah tetap perlu dipantau langsung karena tidak adanya laporan spesifik.",
-   "poin": [
-    "Harga tanah di Kota Bengkulu dilaporkan terus naik untuk investasi properti.",
-    "Wilayah Kabupaten Bengkulu Tengah tidak disebut dalam pemberitaan.",
-    "Informasi detail berita tidak dapat dibaca secara otomatis sehingga data yang diperoleh sangat terbatas."
-   ],
-   "perlu_dipantau": [
-    "Kondisi harga dan pasokan komoditas di Kabupaten Bengkulu Tengah yang tidak termuat dalam ringkasan berita hari ini."
-   ],
-   "kalimat_dibuang": 0
   }
  ],
  "berita": [
+  {
+   "id": "d6c42ef4eb8e",
+   "url": "https://www.kompas.tv/regional/706354/operasi-pasar-tekan-harga-cabai-merah-yang-tembus-rp-100-ribu-perkilogram",
+   "judul": "Operasi Pasar Tekan Harga Cabai Merah yang Tembus Rp 100 Ribu Perkilogram",
+   "sumber": "kompas.tv",
+   "tanggal": "2026-12-07",
+   "diakses": "2026-12-08T07:09:32+07:00",
+   "via": [
+    "google_berita",
+    "tavily"
+   ],
+   "relevansi": "sedang",
+   "skor": 6,
+   "wilayah": {
+    "target": false,
+    "pembanding": [
+     "kota bengkulu"
+    ],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [
+    "harga_naik",
+    "harga_turun",
+    "intervensi"
+   ],
+   "isi_terbaca": true,
+   "catatan_baca": "",
+   "panjang_teks": 2080,
+   "sidik_sha256": "6e708dfd8e519a2dcc1c0baf203ea63477295c39c97885a0c229b1de4db9eaf8",
+   "kutipan": "Harga cabai merah di Kota Bengkulu yang masih bertahan tinggi mencapai Rp80 ribu hingga Rp100 ribu per kilogram, menjual cabai merah dengan harga Rp60 ribu per",
+   "ringkasan": "Operasi pasar murah akan rutin dilaksanakan setiap Senin dan Selasa hingga akhir tahun.",
+   "metode_ringkas": "ai",
+   "dampak_harga": "naik",
+   "tindak_lanjut": true,
+   "harga": [
+    {
+     "komoditas": "Cabai Merah",
+     "kode_komoditas": "CMR",
+     "kode_varian": null,
+     "nilai": 80000,
+     "satuan": "kg",
+     "peran_wilayah": "pembanding",
+     "pasar": "Pasar Panorama",
+     "arah": "",
+     "bukti": "BENGKULU, KOMPAS.TV - Harga cabai merah di Kota Bengkulu yang masih bertahan tinggi mencapai Rp80 ribu hingga Rp100 ribu per kilogram, mendorong Tim Pengendalian Inflasi Daerah (TPID) Provinsi Bengkulu menggelar operasi pasar khusus cabai merah di Pasar Panorama dan Pasar Minggu Kota Bengkulu, Senin",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga jual cabai di pasar Kota Bengkulu.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-08"
+     }
+    },
+    {
+     "komoditas": "Cabai Merah",
+     "kode_komoditas": "CMR",
+     "kode_varian": null,
+     "nilai": 100000,
+     "satuan": "kg",
+     "peran_wilayah": "pembanding",
+     "pasar": "Pasar Panorama",
+     "arah": "",
+     "bukti": "BENGKULU, KOMPAS.TV - Harga cabai merah di Kota Bengkulu yang masih bertahan tinggi mencapai Rp80 ribu hingga Rp100 ribu per kilogram, mendorong Tim Pengendalian Inflasi Daerah (TPID) Provinsi Bengkulu menggelar operasi pasar khusus cabai merah di Pasar Panorama dan Pasar Minggu Kota Bengkulu, Senin",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga jual tinggi cabai di pasar Kota Bengkulu.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-08"
+     }
+    },
+    {
+     "komoditas": "Cabai Merah",
+     "kode_komoditas": "CMR",
+     "kode_varian": null,
+     "nilai": 60000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "",
+     "bukti": "TPID menjual cabai merah dengan harga Rp60 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "program",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga penjualan cabai khusus dalam operasi pasar.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-08"
+     }
+    }
+   ],
+   "baru": true,
+   "penyedia_ai": "openrouter"
+  },
+  {
+   "id": "bc5ca755cd5d",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSnpLY1A0bVNmMGNfQk9ZSTRCUkwwcW1jd1JKeF9nSVkzd2hxWm9mWkZMQ01OMC1rLWFZTDU5OTVjUFJQMEMxdW1PclU1N2tiOHNseXpXSlIwREI3SXBlMjk4dlVwUVR4MFIyVTBqa00yM3FjWi1oQmVSejN3cXlPUWV6Tkd6cmduZU15dnFYNm54dUhPYllkOWk5UkdUTUdoX2dCbjUteUZPZ2lWU3R5Z01qczJHaXM?oc=5",
+   "judul": "Harga Cabai di Bengkulu Tembus Rp100 Ribu, Pasar Murah Diserbu Warga",
+   "sumber": "Tribunbengkulu.com",
+   "tanggal": "2026-12-07",
+   "diakses": "2026-12-08T07:09:32+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [
+    "harga_naik",
+    "harga_turun",
+    "intervensi"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
+  {
+   "id": "4daaf203cb8a",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xYkxETkx5REI4aU4zNkJqbkxnVHFhYU95V3Jnc1pKTlI5N0Z2WEpyLWZqQ25PMTdnLXhmT1RlZ2RwWWc3RDRqUFVvS0JKaENkbkg2bGRBaldMakpLYl90eVBkVGlvYzVKUHc?oc=5",
+   "judul": "TPID Bengkulu Gelar Pasar Murah Cabai Rp 60 Ribu",
+   "sumber": "MediaKompeten",
+   "tanggal": "2026-12-07",
+   "diakses": "2026-12-08T07:09:32+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [
+    "harga_turun",
+    "intervensi"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "turun",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
+  {
+   "id": "2c73d83249b7",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcnRRUzhWSkdlV1kzR21sSjdpckE5dVFpSFhkQ2h1eUZWenFtQ1RSMXo2andhdGRab29PeUlLUDlfaUxLNjBzbEtBTHVzLTBvWFNraVFkYk1rNFItd3NsMjhmRXpOdEg2MnR1WW8zd3NtMG1tdUVkN215aTQ2M2R3WGI5RXZiUEVjT2g5emlNOFJCRTdabG1iRWZTbUFhTDFUNGxiVVlWTy1KUUpSR1pZS0dkdDl4Ni1EZU9VbUIycV92RmhrdjBZYlRFazg3UQ?oc=5",
+   "judul": "Harga Cabai Merah Rp100 Ribu, Warga Bengkulu Berburu Cabai Murah di Operasi Pasar",
+   "sumber": "Tribunbengkulu.com",
+   "tanggal": "2026-12-07",
+   "diakses": "2026-12-08T07:09:32+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [
+    "harga_turun",
+    "intervensi"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "turun",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
   {
    "id": "d1083ab4f0ab",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeUdEdEJhSHozdGZZaE9fV1hReFVSd0hxRThyaFRpQVFjd25JczBmX2phak81RlJOblFfYjNhU2RQbWk0SjBRWUdVODRzbjAxSmQ4aVNzV2twaThseEEtM0QzQUYtMDZIVXBxNnNteHZEUDF0OVdmd3JxSXdRNlMxYzR6cmVTSHdPdzBkRmxBblJUZ3ppclNiUkJQTXB1UEN6MW9aRWRmS1NFNjVuTDZORzhRWFVKMWxvaTNaa0oxZ1oxd0dFVEk1V2c0WnNpWGh2RHc4MUJCUi1PM1E?oc=5",
@@ -426,7 +638,7 @@
    "dampak_harga": "naik",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "c5469b786ef4",
@@ -7836,317 +8048,18 @@
    ],
    "baru": false,
    "penyedia_ai": "gemini"
-  },
-  {
-   "id": "a491bf1851e4",
-   "url": "https://databoks.katadata.co.id/ekonomi-makro/statistik/c8a619a9690db51/harga-pangan-hari-ini-08-oktober-di-jawa-barat-cabai-merah-naik-bawang-turun",
-   "judul": "Harga Pangan Hari Ini 08 Oktober di Jawa Barat: Cabai Merah Naik, Bawang Turun",
-   "sumber": "databoks.katadata.co.id",
-   "tanggal": "2026-10-08",
-   "diakses": "2026-10-10T09:19:11+07:00",
-   "via": [
-    "google_berita",
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 8,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Cabai Merah",
-    "Beras",
-    "Daging Ayam",
-    "Telur Ayam",
-    "Daging Sapi",
-    "Bawang Merah",
-    "Bawang Putih",
-    "Cabai Rawit",
-    "Minyak Goreng",
-    "Gula Pasir",
-    "Tepung Terigu",
-    "Kedelai"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 16784,
-   "sidik_sha256": "d50977ecedf92931a1d67f2d915a29d666d2ab9a66cbc1407a8e29612883e12b",
-   "kutipan": "13.361 CAD/IDR 12.349 CHF/IDR 21.861 CNH/IDR 2.461 CNY/IDR 2.460 DKK/IDR 2.668 EUR/IDR 19.935 GBP/IDR 22.858 HKD/IDR 2.160 JPY/IDR 10.838 KRW/IDR 11 KWD/IDR 55.318 LAK/IDR 0 MYR/IDR 4.349 NOK/IDR 1.770 NZD/IDR 10.112 PGK",
-   "ringkasan": "Berdasarkan pemantauan harga pangan per 8 Oktober di Jawa Barat, komoditas cabai merah tercatat mengalami kenaikan harga sementara harga bawang mengalami penurunan.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": false,
-   "harga": [
-    {
-     "komoditas": "Cabai Merah",
-     "kode_komoditas": "CMR",
-     "kode_varian": "CMR02",
-     "nilai": 65790,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "bukti": "Komoditas cabai merah keriting naik paling tinggi Rp1.673 (2,61%) menjadi Rp65.790 per kg.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "rata_rata",
-      "lingkup": "luar provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga rata-rata panel pangan cabai merah keriting di Jawa Barat.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Bawang Merah",
-     "kode_komoditas": "BWM",
-     "kode_varian": null,
-     "nilai": 30784,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "bukti": "Adapun harga bawang merah turun paling dalam Rp333 (1,07%) menjadi Rp30.784 per kg.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "rata_rata",
-      "lingkup": "luar provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga rata-rata panel pangan bawang merah di Jawa Barat.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Daging Sapi",
-     "kode_komoditas": "DSP",
-     "kode_varian": null,
-     "nilai": 144296,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "bukti": "Daging Sapi Paha Belakang: Rp144.296 per kg (turun 0,04%)",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "rata_rata",
-      "lingkup": "luar provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga rata-rata panel pangan daging sapi di Jawa Barat.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Cabai Rawit",
-     "kode_komoditas": "CRW",
-     "kode_varian": "CRW02",
-     "nilai": 77269,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "bukti": "Cabai Rawit Merah: Rp77.269 per kg (naik 0,57%)",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "rata_rata",
-      "lingkup": "luar provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga rata-rata panel pangan cabai rawit merah di Jawa Barat.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Cabai Merah",
-     "kode_komoditas": "CMR",
-     "kode_varian": "CMR01",
-     "nilai": 50080,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "bukti": "Cabai Merah Besar: Rp50.080 per kg (naik 0,45%)",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "rata_rata",
-      "lingkup": "luar provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga rata-rata panel pangan cabai merah besar di Jawa Barat.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Daging Ayam",
-     "kode_komoditas": "DAY",
-     "kode_varian": null,
-     "nilai": 39704,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "bukti": "Daging Ayam Ras: Rp39.704 per kg (naik 0,71%)",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "rata_rata",
-      "lingkup": "tidak jelas",
-      "komoditas_cocok": true,
-      "alasan": "Data panel harga agregasi dan terdapat pertentangan wilayah pada informasi berita.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Bawang Putih",
-     "kode_komoditas": "BWP",
-     "kode_varian": null,
-     "nilai": 32643,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "bukti": "Bawang Putih Honan: Rp32.643 per kg (turun 0,17%)",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "rata_rata",
-      "lingkup": "tidak jelas",
-      "komoditas_cocok": true,
-      "alasan": "Data panel harga agregasi dan terdapat pertentangan wilayah pada informasi berita.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Telur Ayam",
-     "kode_komoditas": "TLR",
-     "kode_varian": null,
-     "nilai": 25569,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "bukti": "Telur Ayam Ras: Rp25.569 per kg (naik 0,02%)",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "rata_rata",
-      "lingkup": "tidak jelas",
-      "komoditas_cocok": true,
-      "alasan": "Data panel harga agregasi dan terdapat pertentangan wilayah pada informasi berita.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Minyak Goreng",
-     "kode_komoditas": "MGR",
-     "kode_varian": null,
-     "nilai": 21324,
-     "satuan": "liter",
-     "peran_wilayah": "tidak jelas",
-     "bukti": "Minyak Goreng Sawit Kemasan Premium: Rp21.324 per liter (tetap)",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "rata_rata",
-      "lingkup": "tidak jelas",
-      "komoditas_cocok": true,
-      "alasan": "Data panel harga agregasi dan terdapat pertentangan wilayah pada informasi berita.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Minyak Goreng",
-     "kode_komoditas": "MGR",
-     "kode_varian": null,
-     "nilai": 19951,
-     "satuan": "liter",
-     "peran_wilayah": "tidak jelas",
-     "bukti": "Minyak Goreng Sawit Curah: Rp19.951 per liter (turun 0,11%)",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "rata_rata",
-      "lingkup": "tidak jelas",
-      "komoditas_cocok": true,
-      "alasan": "Data panel harga agregasi dan terdapat pertentangan wilayah pada informasi berita.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Gula Pasir",
-     "kode_komoditas": "GLP",
-     "kode_varian": null,
-     "nilai": 17926,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "bukti": "Gula Pasir Curah: Rp17.926 per kg (tetap)",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "rata_rata",
-      "lingkup": "tidak jelas",
-      "komoditas_cocok": true,
-      "alasan": "Data panel harga agregasi dan terdapat pertentangan wilayah pada informasi berita.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Minyak Goreng",
-     "kode_komoditas": "MGR",
-     "kode_varian": null,
-     "nilai": 15700,
-     "satuan": "liter",
-     "peran_wilayah": "tidak jelas",
-     "bukti": "Minyakita: Rp15.700 per liter (tetap)",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "rata_rata",
-      "lingkup": "tidak jelas",
-      "komoditas_cocok": true,
-      "alasan": "Data panel harga agregasi dan terdapat pertentangan wilayah pada informasi berita.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    }
-   ],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "7979eac47ca7",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ0dCTTFOV2wtdVdmN1I1V3JCU1EyOUFTRUxqUVB4QUZZMksxbXZEZFFPWmJkWVktTEhLaDd2R2tPdDBfRFgzMlI0dXF4SDFMamdCaEU4LXRMQW9Tc3YyY3ppUzBHdF9sY3JFc0ZUbS1FYjFNQTNxd0FBeEt1NTZiMGh1NW1QbDVLaTVvMDF4T0QwS2JqS0V4am5PUGNZbTk0M29xZ0NLaXZrYkl5UkRqUW40d010NGtiTXV6MkkxOW1YU2c?oc=5",
-   "judul": "BULOG Pastikan Stok Aman, Penyaluran Bantuan Beras Bengkulu Capai 97,45 Persen",
-   "sumber": "Tribunbengkulu.com",
-   "tanggal": "2026-10-08",
-   "diakses": "2026-10-11T07:07:44+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 5,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras"
-   ],
-   "tag": [],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
   }
  ],
  "statistik": {
-  "hasil_pencarian": 246,
-  "setelah_duplikat": 216,
-  "berita_baru": 1,
-  "total_arsip": 112,
-  "kandidat_harga_baru": 0,
-  "harga_dinilai_ai": 0,
-  "isi_tidak_terbaca": 1,
-  "penyedia_ai": "",
-  "model_ai": ""
+  "hasil_pencarian": 217,
+  "setelah_duplikat": 182,
+  "berita_baru": 4,
+  "total_arsip": 114,
+  "kandidat_harga_baru": 3,
+  "harga_dinilai_ai": 3,
+  "isi_tidak_terbaca": 3,
+  "penyedia_ai": "openrouter",
+  "model_ai": "nvidia/nemotron-3-ultra-550b-a55b:free"
  },
  "galat": []
 }
