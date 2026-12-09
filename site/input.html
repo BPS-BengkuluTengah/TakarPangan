@@ -156,7 +156,7 @@ function terimaPindahan() {
 }
 
 if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("sw.js").catch(() => {});
+  navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch(() => {});
 }
 const meta = await pasangKerangka("input.html").catch(() => null);
 if (meta?.url_repo) document.getElementById("tautan-unggah").href = `${meta.url_repo}/upload/main/data/masuk/harga`;
