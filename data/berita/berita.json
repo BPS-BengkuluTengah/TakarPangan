@@ -1,6 +1,22 @@
 {
- "diperbarui": "2026-12-09T07:12:20+07:00",
+ "diperbarui": "2026-12-10T07:12:45+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-10",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Informasi yang tersedia saat ini sangat terbatas karena isi berita tidak dapat dibaca secara otomatis. Berdasarkan judul pemberitaan, harga cabai sempat menyentuh angka Rp100 ribu dan pihak Bengkulu berupaya memperkuat pasokan menjelang Nataru. Berita tersebut menyebut Bengkulu secara umum dan tidak secara khusus menyebutkan Kabupaten Bengkulu Tengah, dengan dampak harga yang belum jelas. Oleh karena itu, perkembangan pasokan dan harga cabai lokal di Bengkulu Tengah tetap perlu dipastikan langsung di lapangan.",
+   "poin": [
+    "Harga cabai sempat berada di level Rp100 ribu dan ada upaya penguatan pasokan di Bengkulu menjelang Nataru.",
+    "Kabupaten Bengkulu Tengah tidak disebutkan secara spesifik dalam berita.",
+    "Rincian isi berita dan dampak pasti terhadap harga tidak dapat terbaca."
+   ],
+   "perlu_dipantau": [
+    "Kondisi pasokan dan perkembangan harga riil komoditas cabai di Kabupaten Bengkulu Tengah.",
+    "Kepastian informasi lanjutan mengenai penguatan pasokan menjelang Nataru."
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2026-12-09",
    "metode": "ai",
@@ -383,24 +399,42 @@
     "Kabar terkait harga dan pasokan di wilayah Bengkulu Tengah."
    ],
    "kalimat_dibuang": 0
-  },
-  {
-   "tanggal": "2026-11-10",
-   "metode": "ai",
-   "penyedia": "gemini",
-   "ringkas": "Pemerintah Kabupaten Bengkulu Tengah melalui TPID dan Disperindag terus memperkuat koordinasi rutin mingguan untuk mengantisipasi inflasi dan menjaga stabilitas harga sembako. Namun, rincian pergerakan harga maupun kondisi pasokan di wilayah Bengkulu Tengah tidak dijelaskan secara spesifik dalam ringkasan berita yang tersedia karena data sangat terbatas. Upaya pengendalian harga tetap ditekankan guna melindungi daya beli masyarakat setempat. Oleh karena itu, perkembangan riil terkait harga dan ketersediaan bahan pokok di lapangan perlu terus dipantau.",
-   "poin": [
-    "TPID dan Disperindag Kabupaten Bengkulu Tengah rutin memantau harga kebutuhan pokok setiap pekan melalui rapat koordinasi pengendalian inflasi.",
-    "Informasi detail mengenai fluktuasi harga dan kondisi pasokan bahan pokok di Bengkulu Tengah tidak dijelaskan dalam berita."
-   ],
-   "perlu_dipantau": [
-    "Stabilitas harga bahan pokok di Kabupaten Bengkulu Tengah.",
-    "Ketersediaan pasokan sembako di Kabupaten Bengkulu Tengah."
-   ],
-   "kalimat_dibuang": 0
   }
  ],
  "berita": [
+  {
+   "id": "1e023bb4abb4",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZkNfSGtyMk9PNXpYNkpudjk5UENGdVBreXk1aktob25kamtUWFhFOG9qRmo3eTl1aV9VNVh2aUlZVnVjWUZ0WE1EOTFpSDVCOXFwZ0laSE1GX0Y3S1VHeFVuRDhaNGxISVVxa2p2aEI3eW5qTWtUSGFoTXdabG9iT0JYeU9QX1phV0hHZnp2S2JYVVdEelVxeUI1Qk5NUjRSNXN6V0hIRl91UFJGZGdYSTUyT2dfbFhlUzZhRzZRd0h6YUpGYVHSAbIBQVVfeXFMUGU1QmViYkRoZWpTbWJsdUJ2VTJmam1vZDB4aUVxRE90Z0Y2dnhxT2swaElmSll1aXBnenVyblJFMlk0bG9xMW56NUIzbV9panNNdWdGMHA2REU3MGU5SnhtRnJMOHR5Yk5XYXgxRjlXRGN0RjR4dTE4TXlrYW45RGpYLUFwZ2MwOFQ2b1g4OWlBdDROZlpwTk81d240bUFTcjllODNFOWR2SktudmRmZ2xCdw?oc=5",
+   "judul": "Harga Cabai Sempat Rp100 Ribu, Bengkulu Perkuat Pasokan Jelang Nataru - rakyatbengkulu.com",
+   "sumber": "Rakyat Bengkulu Online",
+   "tanggal": "2026-12-09",
+   "diakses": "2026-12-10T07:12:45+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
   {
    "id": "83529c4d82a2",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSnUtblhXXzd4cXlSZ0JnSkJrU19yRUJZOFY0c1h5dkJMUjc5UENnTG95WmZXblNSWDRwUHFIaDVzQkUtbUpEdG9sTHNQN0RhVDd5MTFybW1vOHVpcU1WV1hiQm1lT0c1TkFpTTFBNFZ4N05VQ2tVS0RmNkU2cW15d1U4cXFPY3hhS2lhSGJ4LUxaWHJLbjFZTE5LanAxU3J5ZVMySVVubjNUaTRjY2FoNU54VG9nMm42NVFQX2JoSmdxMFk0Y0M2ZVhmS3k4aGc?oc=5",
@@ -434,7 +468,7 @@
    "dampak_harga": "turun",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "d6c42ef4eb8e",
@@ -8013,10 +8047,10 @@
   }
  ],
  "statistik": {
-  "hasil_pencarian": 240,
-  "setelah_duplikat": 200,
+  "hasil_pencarian": 258,
+  "setelah_duplikat": 219,
   "berita_baru": 1,
-  "total_arsip": 114,
+  "total_arsip": 115,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
   "isi_tidak_terbaca": 1,
