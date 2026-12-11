@@ -1,6 +1,21 @@
 {
- "diperbarui": "2026-12-10T07:12:45+07:00",
+ "diperbarui": "2026-12-11T07:08:20+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-11",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Informasi yang tersedia saat ini sangat terbatas karena rincian isi berita tidak dapat dibaca secara otomatis. Berita hanya memuat ajakan Dedy Wahyudi kepada warga Bengkulu untuk menanam cabai dan bawang di pekarangan rumah guna menekan inflasi. Dampak terhadap harga maupun kondisi pasokan belum dapat dipastikan, serta tidak ada penyebutan spesifik mengenai Kabupaten Bengkulu Tengah. Oleh karena itu, perkembangan harga dan ketersediaan cabai serta bawang tetap perlu dipantau secara langsung di lapangan.",
+   "poin": [
+    "Ajakan Dedy Wahyudi kepada warga Bengkulu untuk menanam cabai dan bawang di pekarangan rumah demi menekan inflasi.",
+    "Dampak terhadap harga dan pasokan tidak jelas dari ringkasan berita yang tersedia.",
+    "Tidak ada penyebutan spesifik mengenai wilayah Kabupaten Bengkulu Tengah."
+   ],
+   "perlu_dipantau": [
+    "Perkembangan harga serta ketersediaan pasokan komoditas cabai dan bawang merah di Kabupaten Bengkulu Tengah."
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2026-12-10",
    "metode": "ai",
@@ -381,27 +396,42 @@
    "ringkas": "Tidak ada berita baru yang relevan hari ini.",
    "poin": [],
    "perlu_dipantau": []
-  },
-  {
-   "tanggal": "2026-11-11",
-   "metode": "ai",
-   "penyedia": "openrouter",
-   "ringkas": "Harga cabai di Pasar Purwodadi, Arga Makmur, Bengkulu Utara masih tinggi dan dampaknya stabil. Harga tanah di Kota Bengkulu pada 2026 naik hingga 15 persen. Isi berita harga tanah tidak bisa dibaca otomatis. Pasokan tidak disebutkan. Berita ini tidak menyebut wilayah Bengkulu Tengah.",
-   "poin": [
-    "Harga cabai di Pasar Purwodadi, Arga Makmur, Bengkulu Utara masih tinggi.",
-    "Dampak harga cabai stabil.",
-    "Harga tanah di Kota Bengkulu naik hingga 15 persen.",
-    "Isi berita harga tanah tidak bisa dibaca otomatis."
-   ],
-   "perlu_dipantau": [
-    "Perkembangan harga cabai di Pasar Purwodadi, Arga Makmur, Bengkulu Utara.",
-    "Materi berita harga tanah di Kota Bengkulu karena isinya tidak bisa dibaca otomatis.",
-    "Kabar terkait harga dan pasokan di wilayah Bengkulu Tengah."
-   ],
-   "kalimat_dibuang": 0
   }
  ],
  "berita": [
+  {
+   "id": "926c17401d94",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV2RNWDA2VWhYcWIwZWFmOC1aYVhyeEFPemFRbmlIN1lyQnBVbzBiOFJYOVk2dE45UXlSa25wUWhfSzdHTjk2MUtqeTY5dG8yemxuTmN0TVlUTXJZcGRVdVkyQjAyWFNKeWEwR29pZ2pJaDJUWGRtVWpGdXRKaU9IQjJwcVhxRGVsTWNxbFR3dzJXVnFSc0JjdkJZZVF0SHp4WTFzVWZHeVpITkI0QTFMTENSOWJJMHd6emkyajBValZ4U0VVakVUeUFzSFYwMER4ZjJWQU14aVhHdkEzR3NERF9B?oc=5",
+   "judul": "Dedy Wahyudi Ajak Warga Bengkulu Tanam Cabai dan Bawang di Pekarangan Rumah untuk Tekan Inflasi",
+   "sumber": "Tribunbengkulu.com",
+   "tanggal": "2026-12-10",
+   "diakses": "2026-12-11T07:08:20+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
   {
    "id": "1e023bb4abb4",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZkNfSGtyMk9PNXpYNkpudjk5UENGdVBreXk1aktob25kamtUWFhFOG9qRmo3eTl1aV9VNVh2aUlZVnVjWUZ0WE1EOTFpSDVCOXFwZ0laSE1GX0Y3S1VHeFVuRDhaNGxISVVxa2p2aEI3eW5qTWtUSGFoTXdabG9iT0JYeU9QX1phV0hHZnp2S2JYVVdEelVxeUI1Qk5NUjRSNXN6V0hIRl91UFJGZGdYSTUyT2dfbFhlUzZhRzZRd0h6YUpGYVHSAbIBQVVfeXFMUGU1QmViYkRoZWpTbWJsdUJ2VTJmam1vZDB4aUVxRE90Z0Y2dnhxT2swaElmSll1aXBnenVyblJFMlk0bG9xMW56NUIzbV9panNNdWdGMHA2REU3MGU5SnhtRnJMOHR5Yk5XYXgxRjlXRGN0RjR4dTE4TXlrYW45RGpYLUFwZ2MwOFQ2b1g4OWlBdDROZlpwTk81d240bUFTcjllODNFOWR2SktudmRmZ2xCdw?oc=5",
@@ -433,7 +463,7 @@
    "dampak_harga": "tidak jelas",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "83529c4d82a2",
@@ -7785,272 +7815,13 @@
    "harga": [],
    "baru": false,
    "penyedia_ai": "gemini"
-  },
-  {
-   "id": "edb7c7c1d463",
-   "url": "https://satujuang.com/harga-cabai-meroket-komoditas-unggas-dan-bawang-turun",
-   "judul": "Harga Cabai Meroket, Komoditas Unggas Dan Bawang Turun | Satujuang",
-   "sumber": "satujuang.com",
-   "tanggal": "2026-10-11",
-   "diakses": "2026-10-13T07:06:07+07:00",
-   "via": [
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 9,
-   "wilayah": {
-    "target": false,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Cabai Merah",
-    "Beras",
-    "Daging Ayam",
-    "Telur Ayam",
-    "Daging Sapi",
-    "Bawang Merah",
-    "Bawang Putih",
-    "Cabai Rawit",
-    "Ikan",
-    "Kedelai",
-    "Tempe"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 11843,
-   "sidik_sha256": "ef5f99e64b1919af4820493de51202cf7d6960578f5d2713680e45d2a542fd4c",
-   "kutipan": "Sebaliknya, komoditas unggas justru mengalami penurunan harga yang cukup signifikan di lapak pedagang. Daging ayam potong merosot tajam ke angka Rp36 ribu dari harga sebelumnya yang sempat menembus Rp45 ribu per kilogram",
-   "ringkasan": "Di Kota Bengkulu, harga cabai setan, cabai rawit hijau, dan cabai merah mengalami kenaikan di Pasar Pagar Dewa.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "naik",
-   "tindak_lanjut": true,
-   "harga": [
-    {
-     "komoditas": "Cabai Merah",
-     "kode_komoditas": "CMR",
-     "kode_varian": null,
-     "nilai": 60000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "naik",
-     "bukti": "Kelompok cabai terpantau meroket tanpa hambatan, dengan cabai setan melompat ke angka Rp75 ribu dari semula Rp60 ribu per kilogram.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "lama",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": false,
-      "alasan": "Harga lama untuk komoditas cabai setan di Kota Bengkulu.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Cabai Rawit",
-     "kode_komoditas": "CRW",
-     "kode_varian": "CRW01",
-     "nilai": 70000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "naik",
-     "bukti": "Tren kenaikan turut mengerek cabai rawit hijau dari posisi Rp60 ribu menjadi Rp70 ribu per kilogram, sementara cabai merah bertahan di level tinggi Rp75 ribu per kilogram.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "pasar",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga pasar terkini cabai rawit hijau di Kota Bengkulu.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Cabai Merah",
-     "kode_komoditas": "CMR",
-     "kode_varian": null,
-     "nilai": 75000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "naik",
-     "bukti": "Tren kenaikan turut mengerek cabai rawit hijau dari posisi Rp60 ribu menjadi Rp70 ribu per kilogram, sementara cabai merah bertahan di level tinggi Rp75 ribu per kilogram.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "pasar",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga pasar terkini cabai merah di Kota Bengkulu.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Daging Ayam",
-     "kode_komoditas": "DAY",
-     "kode_varian": null,
-     "nilai": 45000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "turun",
-     "bukti": "Daging ayam potong merosot tajam ke angka Rp36 ribu dari harga sebelumnya yang sempat menembus Rp45 ribu per kilogram.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "lama",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga lama daging ayam potong di Kota Bengkulu.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Telur Ayam",
-     "kode_komoditas": "TLR",
-     "kode_varian": null,
-     "nilai": 50000,
-     "satuan": "karpet",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "turun",
-     "bukti": "Penurunan serupa menyentuh komoditas telur ayam ras yang kini dilepas Rp50 ribu per karpet dari patokan lama Rp60 ribu.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "pasar",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga pasar terkini telur ayam ras di Kota Bengkulu.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Bawang Putih",
-     "kode_komoditas": "BWP",
-     "kode_varian": null,
-     "nilai": 40000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "turun",
-     "bukti": "Sektor bumbu dapur utama ikut melandai, di mana bawang merah dan bawang putih kompak turun ke Rp30 ribu dari sebelumnya Rp40 ribu per kilogram.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "lama",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga lama bawang putih di Kota Bengkulu.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Daging Sapi",
-     "kode_komoditas": "DSP",
-     "kode_varian": null,
-     "nilai": 150000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Kendati demikian, kelompok protein hewani lain seperti daging sapi segar belum bergeming dan masih bertengger di angka Rp150 ribu per kilogram.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "pasar",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga pasar terkini daging sapi di Kota Bengkulu.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Ikan",
-     "kode_komoditas": "IKN",
-     "kode_varian": null,
-     "nilai": 30000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "naik",
-     "bukti": "Kenaikan tipis juga merembet pada komoditas perikanan dan olahan nabati, seperti ikan nila yang naik menjadi Rp30 ribu per kilogram serta ikan teri menjadi Rp12 ribu per ons.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "pasar",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga pasar terkini ikan nila di Kota Bengkulu.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    }
-   ],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "80463d472960",
-   "url": "https://www.teropongpublik.co.id/index.php/pemkot-bengkulu-gelar-bazar-pasar-murah-13-oktober-2026-sediakan-sembako-harga-terjangkau",
-   "judul": "Pemkot Bengkulu Gelar Bazar Pasar Murah 13 Oktober 2026, Sediakan Sembako Harga Terjangkau",
-   "sumber": "teropongpublik.co.id",
-   "tanggal": "2026-10-11",
-   "diakses": "2026-10-12T07:11:39+07:00",
-   "via": [
-    "google_berita",
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 7,
-   "wilayah": {
-    "target": false,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Daging Ayam",
-    "Telur Ayam",
-    "Bawang Merah",
-    "Bawang Putih",
-    "Minyak Goreng",
-    "Gula Pasir",
-    "Tepung Terigu"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun",
-    "pasokan",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 4731,
-   "sidik_sha256": "8b5f7e71e82cc4c4160a9f720cf05752fe50b3fec028336812afdc0779380235",
-   "kutipan": "Pj Sekda Kota Bengkulu Medy Pebriansyah bersama jajaran terkait menyiapkan pelaksanaan Bazar Pasar Murah yang dijadwalkan berlangsung pada Selasa",
-   "ringkasan": "Pemerintah Kota Bengkulu bersama TPID akan menggelar Bazar Pasar Murah di halaman Kantor Wali Kota Bengkulu pada 13 Oktober 2026. Kegiatan ini menyediakan bahan pokok seperti beras dengan harga terjangkau guna menjaga kestabilan harga dan mengendalikan inflasi daerah.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "stabil",
-   "tindak_lanjut": true,
-   "harga": [],
-   "baru": false,
-   "penyedia_ai": "gemini"
   }
  ],
  "statistik": {
-  "hasil_pencarian": 258,
-  "setelah_duplikat": 219,
+  "hasil_pencarian": 245,
+  "setelah_duplikat": 208,
   "berita_baru": 1,
-  "total_arsip": 115,
+  "total_arsip": 114,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
   "isi_tidak_terbaca": 1,
