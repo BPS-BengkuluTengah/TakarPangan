@@ -1,6 +1,14 @@
 {
- "diperbarui": "2026-12-11T07:08:20+07:00",
+ "diperbarui": "2026-12-12T07:11:45+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-12",
+   "metode": "ekstraktif",
+   "penyedia": "",
+   "ringkas": "Tidak ada berita baru yang relevan hari ini.",
+   "poin": [],
+   "perlu_dipantau": []
+  },
   {
    "tanggal": "2026-12-11",
    "metode": "ai",
@@ -388,14 +396,6 @@
    "ringkas": "Tidak ada berita baru yang relevan hari ini.",
    "poin": [],
    "perlu_dipantau": []
-  },
-  {
-   "tanggal": "2026-11-12",
-   "metode": "ekstraktif",
-   "penyedia": "",
-   "ringkas": "Tidak ada berita baru yang relevan hari ini.",
-   "poin": [],
-   "perlu_dipantau": []
   }
  ],
  "berita": [
@@ -430,7 +430,7 @@
    "dampak_harga": "tidak jelas",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "1e023bb4abb4",
@@ -7681,150 +7681,16 @@
    "tindak_lanjut": false,
    "harga": [],
    "baru": false
-  },
-  {
-   "id": "755a6efe48a3",
-   "url": "https://amirariau.com/mulai-hari-ini-hingga-lima-hari-ke-depan-pemprov-riau-gelar-pasar-murah-di-pekanbaru",
-   "judul": "Mulai Hari Ini Hingga Lima Hari ke Depan, Pemprov Riau Gelar Pasar Murah di Pekanbaru - AmiraRiau.Com | Berita Riau Terkini & Informasi Terpercaya",
-   "sumber": "amirariau.com",
-   "tanggal": "2026-10-12",
-   "diakses": "2026-10-14T07:04:55+07:00",
-   "via": [
-    "google_berita",
-    "tavily"
-   ],
-   "relevansi": "tinggi",
-   "skor": 7,
-   "wilayah": {
-    "target": true,
-    "pembanding": [],
-    "provinsi": false
-   },
-   "komoditas": [
-    "Beras",
-    "Daging Ayam",
-    "Telur Ayam",
-    "Minyak Goreng",
-    "Gula Pasir",
-    "Garam",
-    "Garam Beryodium"
-   ],
-   "tag": [
-    "harga_turun",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 11870,
-   "sidik_sha256": "160341642e47d6c35879dff17acc982765471646c04d534071f6ff11de61950f",
-   "kutipan": "Mulai Hari Ini Hingga Lima Hari ke Depan, Pemprov Riau Gelar Pasar Murah di Pekanbaru Plt Gubernur Riau SF Hariyanto di salah satu pasar murah beberapa waktu lalu. Share Share Share PEKANBARU, AmiraRiau.com - Pemerintah ",
-   "ringkasan": "Pemerintah Provinsi Riau mengadakan pasar murah di Pekanbaru yang berlangsung selama lima hari.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": true,
-   "harga": [
-    {
-     "komoditas": "Gula Pasir",
-     "kode_komoditas": "GLP",
-     "kode_varian": null,
-     "nilai": 18000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Masyarakat dapat memperoleh berbagai kebutuhan pokok dengan harga terjangkau yang berada di bawah harga pasar, di antaranya beras SPHP Rp60.000/5 kg, beras Anak Daro & Sokan (Premium) Rp84.500/5 kg dan Rp169.000/10 kg, gula pasir Rp18.000 / kg, minyak goreng Minyakita Rp15.500/kemasan, telur ayam ra",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "luar provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga gula pasir pada program pasar murah di Pekanbaru Riau.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Garam Beryodium",
-     "kode_komoditas": "GRM",
-     "kode_varian": null,
-     "nilai": 2000,
-     "satuan": "bungkus",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Masyarakat dapat memperoleh berbagai kebutuhan pokok dengan harga terjangkau yang berada di bawah harga pasar, di antaranya beras SPHP Rp60.000/5 kg, beras Anak Daro & Sokan (Premium) Rp84.500/5 kg dan Rp169.000/10 kg, gula pasir Rp18.000 / kg, minyak goreng Minyakita Rp15.500/kemasan, telur ayam ra",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "bukan_harga",
-      "lingkup": "luar provinsi bengkulu",
-      "komoditas_cocok": false,
-      "alasan": "Komoditas dan harga tersebut tidak tercantum pada kalimat berita.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    }
-   ],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "fd9c041f521a",
-   "url": "https://www.teropongpublik.co.id/pemkot-bengkulu-gelar-bazar-pasar-murah-13-oktober-2026-sediakan-sembako-harga-terjangkau",
-   "judul": "Pemkot Bengkulu Gelar Bazar Pasar Murah 13 Oktober 2026, Sediakan Sembako Harga Terjangkau | Teropong Publik",
-   "sumber": "teropongpublik.co.id",
-   "tanggal": "2026-10-12",
-   "diakses": "2026-10-13T07:06:07+07:00",
-   "via": [
-    "google_berita",
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 7,
-   "wilayah": {
-    "target": false,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Daging Ayam",
-    "Telur Ayam",
-    "Bawang Merah",
-    "Bawang Putih",
-    "Minyak Goreng",
-    "Gula Pasir",
-    "Tepung Terigu"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun",
-    "pasokan",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 14155,
-   "sidik_sha256": "4056f1b0487f919113341c2b8fbd0b686474a779542475277f0e54f1c757780b",
-   "kutipan": "Menurut Medy, Minggu (11/10/2026), kegiatan tersebut merupakan bagian dari sinergi lintas sektor untuk mengantisipasi gejolak harga pangan yang berpotensi memengaruhi pengeluaran rumah tangga. “Melalui sinergi kuat antar",
-   "ringkasan": "Pemerintah Kota Bengkulu bersama TPID menggelar Bazar Pasar Murah untuk membantu masyarakat mendapatkan bahan pokok dengan harga terjangkau dan mengendalikan inflasi daerah.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": true,
-   "harga": [],
-   "baru": false,
-   "penyedia_ai": "gemini"
   }
  ],
  "statistik": {
-  "hasil_pencarian": 245,
+  "hasil_pencarian": 242,
   "setelah_duplikat": 208,
-  "berita_baru": 1,
-  "total_arsip": 114,
+  "berita_baru": 0,
+  "total_arsip": 112,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
-  "isi_tidak_terbaca": 1,
+  "isi_tidak_terbaca": 0,
   "penyedia_ai": "",
   "model_ai": ""
  },
