@@ -1,6 +1,21 @@
 {
- "diperbarui": "2026-12-12T07:11:45+07:00",
+ "diperbarui": "2026-12-13T07:10:01+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-13",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Informasi mengenai kondisi harga dan pasokan pangan saat ini sangat minim karena rincian berita tidak dapat dibaca secara otomatis. Berita yang tersedia hanya memuat pernyataan Wali Kota Bengkulu terkait dukungan ketahanan pangan dan program MBG, tanpa menyebutkan Kabupaten Bengkulu Tengah. Dampak peristiwa terhadap pergerakan harga komoditas pangan juga tercatat tidak jelas. Oleh sebab itu, TPID tetap perlu memantau perkembangan ketersediaan pasokan dan stabilitas harga bahan pokok langsung di pasar lokal Bengkulu Tengah.",
+   "poin": [
+    "Isi berita tidak dapat dibaca otomatis sehingga informasi dampak harga dan pasokan dinyatakan tidak jelas.",
+    "Pemberitaan berasal dari wilayah Kota Bengkulu dan tidak menyebutkan wilayah Kabupaten Bengkulu Tengah."
+   ],
+   "perlu_dipantau": [
+    "Kondisi riil ketersediaan pasokan dan harga pangan pokok di pasar Kabupaten Bengkulu Tengah.",
+    "Perkembangan informasi lebih lanjut terkait ketahanan pangan di wilayah sekitar."
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2026-12-12",
    "metode": "ekstraktif",
@@ -388,17 +403,42 @@
     "Hasil kerja forum sekretaris daerah"
    ],
    "kalimat_dibuang": 1
-  },
-  {
-   "tanggal": "2026-11-13",
-   "metode": "ekstraktif",
-   "penyedia": "",
-   "ringkas": "Tidak ada berita baru yang relevan hari ini.",
-   "poin": [],
-   "perlu_dipantau": []
   }
  ],
  "berita": [
+  {
+   "id": "3c1076842566",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX1hxajdvYzRndzBoVk1wVGRONC1uRWNxbnhVQTJ5TkJlN2h6NElBemZpcnpHMTRRSEFVNDM0eWtGZXNsM1RWTW9aUkJMWDNNbFlrYjRBenNoMlJ0QklodW15TVFfUXhPcFBtX1pCYVF2VUlmS1pBRjZGZGxLT2s5VHZBbTY0OXdwSDMxMnFFVGpQQ1BwY01Wem1jR3hwa2tXQXYxQU9FbWZsVHdCd1loLTA3RWtJSXlnakJSODVfN1ZORU5iNzZYbGhxVzZhMGV4R3JUb1lHR1E?oc=5",
+   "judul": "Wali Kota Bengkulu Tegaskan Dukungan kepada Wapres Amran, Soroti Ketahanan Pangan dan MBG",
+   "sumber": "Tribunbengkulu.com",
+   "tanggal": "2026-12-12",
+   "diakses": "2026-12-13T07:10:01+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "rendah",
+   "skor": 4,
+   "wilayah": {
+    "target": false,
+    "pembanding": [
+     "kota bengkulu"
+    ],
+    "provinsi": true
+   },
+   "komoditas": [],
+   "tag": [],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
   {
    "id": "926c17401d94",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV2RNWDA2VWhYcWIwZWFmOC1aYVhyeEFPemFRbmlIN1lyQnBVbzBiOFJYOVk2dE45UXlSa25wUWhfSzdHTjk2MUtqeTY5dG8yemxuTmN0TVlUTXJZcGRVdVkyQjAyWFNKeWEwR29pZ2pJaDJUWGRtVWpGdXRKaU9IQjJwcVhxRGVsTWNxbFR3dzJXVnFSc0JjdkJZZVF0SHp4WTFzVWZHeVpITkI0QTFMTENSOWJJMHd6emkyajBValZ4U0VVakVUeUFzSFYwMER4ZjJWQU14aVhHdkEzR3NERF9B?oc=5",
@@ -7553,144 +7593,16 @@
    "tindak_lanjut": false,
    "harga": [],
    "baru": false
-  },
-  {
-   "id": "0ee73bb1a64a",
-   "url": "https://rri.co.id/bengkulu/regional/2804059/pemkot-bengkulu-akan-gelar-bazar-pasar-murah-jaga-stabilitas-harga-pangan",
-   "judul": "Pemkot Bengkulu Akan Gelar Bazar Pasar Murah, Jaga Stabilitas Harga Pangan - RRI.co.id",
-   "sumber": "rri.co.id",
-   "tanggal": "2026-10-13",
-   "diakses": "2026-10-14T07:04:55+07:00",
-   "via": [
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 7,
-   "wilayah": {
-    "target": false,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Daging Ayam",
-    "Telur Ayam",
-    "Bawang Merah",
-    "Bawang Putih",
-    "Minyak Goreng",
-    "Gula Pasir",
-    "Tepung Terigu"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 5511,
-   "sidik_sha256": "32a79da56163a1d632e53483410ba34e8accb444b6044159b1c3d38e0ca2e441",
-   "kutipan": "Berbagai komoditas pangan disiapkan dalam bazar tersebut, mulai dari beras Stabilisasi Pasokan dan Harga Pangan (SPHP) dari Bulog, minyak goreng, telur ayam, gula pasir, tepung terigu, daging ayam, hingga bawang merah da",
-   "ringkasan": "Pemerintah Kota Bengkulu berencana menyelenggarakan bazar pasar murah guna menjaga stabilitas harga pangan.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "stabil",
-   "tindak_lanjut": true,
-   "harga": [],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "d76728afd347",
-   "url": "https://bengkulu.antaranews.com/amp/berita/482062/pemkot-bengkulu-gelar-bazar-pangan-murah-guna-tekan-inflasi",
-   "judul": "Pemkot Bengkulu gelar bazar pangan murah guna tekan inflasi",
-   "sumber": "bengkulu.antaranews.com",
-   "tanggal": "2026-10-13",
-   "diakses": "2026-10-14T07:04:55+07:00",
-   "via": [
-    "google_berita",
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 7,
-   "wilayah": {
-    "target": false,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Daging Ayam",
-    "Telur Ayam",
-    "Bawang Merah",
-    "Bawang Putih",
-    "Minyak Goreng",
-    "Gula Pasir",
-    "Tepung Terigu"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 2434,
-   "sidik_sha256": "79f17c7ab4bd0f06348c6d30f3bdecdbd0632e7a6c035db09cd502d0381e37f2",
-   "kutipan": "Pemerintah Kota (Pemkot) Bengkulu, Provinsi Bengkulu melaksanakan bazar pangan murah yang dilaksanakan dua kali selama satu bulan sebagai salah satu upaya .",
-   "ringkasan": "Pemerintah Kota Bengkulu melaksanakan bazar pangan murah minimal dua kali sebulan untuk menekan inflasi dan menjaga stabilitas harga. Berbagai komoditas yang dijual di bawah harga pasaran meliputi beras SPHP, minyak goreng, telur ayam, gula pasir, tepung terigu, daging ayam, bawang merah, dan bawang putih.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "stabil",
-   "tindak_lanjut": true,
-   "harga": [],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "14cda0d2cdd5",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSnpQazE5anJNU2NLbUlpNFo4SDdXaHlOTGxlRGo5UXYtdFJ1bjNJOGI1SjBaZElYakNNZVBNMXlkWWhQOXVLeHREQXN1OHhaNkNTU21qczJ3T3U3NE9YUVVlMVlrOUkwVnVMZVd5NmhZbXROT3RjQ3N2R0hwQ0R6Wi1rVUEtQ1dtUC03elpUQnRyMFpnSVF0bnFxNEhkZG1kUW9aM2otelhGYTQ?oc=5",
-   "judul": "Pasokan Bengkulu Terbatas, Daging Ayam MBG Disuplai dari Lampung",
-   "sumber": "RRI.co.id",
-   "tanggal": "2026-10-13",
-   "diakses": "2026-10-14T07:04:55+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 5,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Daging Ayam"
-   ],
-   "tag": [],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
   }
  ],
  "statistik": {
-  "hasil_pencarian": 242,
-  "setelah_duplikat": 208,
-  "berita_baru": 0,
-  "total_arsip": 112,
+  "hasil_pencarian": 230,
+  "setelah_duplikat": 199,
+  "berita_baru": 1,
+  "total_arsip": 110,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
-  "isi_tidak_terbaca": 0,
+  "isi_tidak_terbaca": 1,
   "penyedia_ai": "",
   "model_ai": ""
  },
