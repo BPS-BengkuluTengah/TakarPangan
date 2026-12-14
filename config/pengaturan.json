@@ -3,8 +3,8 @@
   "wilayah_target": "1709",
   "wilayah_cadangan": "17",
   "mode_demo": "tidak",
-  "hari_pencatatan": [0, 1, 2, 3, 4],
-  "jam_batas_tepat_waktu": 14,
+  "hari_pencatatan": [0, 1, 2, 3, 4, 5, 6],
+  "jam_batas_tepat_waktu": 20,
   "jendela_hari_raya": {"sebelum": 14, "sesudah": 3},
   "analisis": {
     "horizon_hari": 30,
@@ -17,12 +17,12 @@
     "wajib_persetujuan_model": false
   },
   "kualitas": {
-    "ambang_perubahan_harian_persen": {"volatil": 30, "protein": 15, "pokok": 10, "pabrikan": 10},
+    "ambang_perubahan_harian_persen": {"volatil": 10, "protein": 15, "pokok": 10, "pabrikan": 10},
     "z_pencilan": 5,
     "toleransi_konfirmasi_persen": 10,
     "selisih_rekonsiliasi_persen": 15,
-    "jendela_evaluasi_ketepatan_hari": 30,
-    "sumber_resmi": ["BD-SP2KP", "BD-PIHPS", "BD-BAPANAS"],
+    "jendela_evaluasi_ketepatan_hari": 90,
+    "sumber_resmi": ["BD-SP2KP", "BD-PIHPS", "BD-BAPANAS", "BPS-HRG", "PMD-DISDAG"],
     "beku": {
       "aktif": true,
       "min_hari": {"volatil": 14, "protein": 30, "pokok": 30, "pabrikan": 30},
@@ -31,7 +31,7 @@
   },
   "sinyal": {
     "z_ambang": 3.5,
-    "ambang_persen": {"volatil": 15, "protein": 10, "pokok": 5, "pabrikan": 5},
+    "ambang_persen": {"volatil": 10, "protein": 10, "pokok": 5, "pabrikan": 5},
     "hari_kerja_terlambat": 3,
     "psi_ambang": 0.25,
     "rasio_volatilitas_batas": [0.5, 2],
@@ -90,7 +90,7 @@
     "kolom_terlarang": ["nama_pedagang", "nama_responden", "nama", "nik", "telepon", "no_telepon", "no_hp", "hp", "whatsapp", "alamat", "email"],
     "min_observasi_publikasi_pasar": 1
   },
-  "kinerja": {"jumlah_acuan_respons": 10, "hari_uptime": 30},
+  "kinerja": {"jumlah_acuan_respons": 10, "hari_uptime": 90},
   "target_kinerja": {
     "ketepatan_waktu_persen": 95,
     "perbaikan_smape_persen": 10,
