@@ -320,3 +320,43 @@ def test_profil_hari_raya_per_jenis_tidak_mencampur_natal_dan_idul_fitri():
     f = analisis.model_hari_raya(seri.nilai[:idx + 1], asal, 14, k)
     assert f[2] == pytest.approx(70000.0)   # 11 Des = H-14 Natal -> naik
     assert f[5] == pytest.approx(70000.0)   # 14 Des = H-11 Natal -> naik
+
+
+def test_backtest_kalibrasi_tidak_terjebak_hari_pasar_mingguan():
+    """Origin kalibrasi bergilir lintas hari kerja (jarak 8 hari) sehingga rentang H+1 tidak melebar ekstrem."""
+    # Mulai Senin 2024-01-01, berakhir Jumat 2026-12-11 (1076 hari); harga hanya berubah tajam tiap hari Kamis.
+    mulai = date(2024, 1, 1)
+    akhir = date(2026, 12, 11)
+    hari = [mulai + timedelta(days=i) for i in range((akhir - mulai).days + 1)]
+    harga = 60000.0
+    nilai = []
+    langkah = 0
+    for d in hari:
+        if d.weekday() >= 5:  # akhir pekan tanpa pencatatan SP2KP
+            nilai.append(np.nan)
+            continue
+        if d.weekday() == 3:  # Kamis: hari pekan pasar, harga meloncat +-20% bergantian
+            harga = 72000.0 if langkah % 2 == 0 else 50000.0
+            langkah += 1
+        nilai.append(harga)
+    seri = analisis.SeriHarian(hari, np.array(nilai))
+    terisi = analisis.isi_celah(seri.nilai, 7)
+    bt = analisis.backtest_kalibrasi(seri, terisi, "naif", {}, 30, 60)
+    assert bt is not None
+    # Origin harus tersebar di banyak hari dalam seminggu (bukan hanya Rabu)
+    tgl_origin = {
+        (t - timedelta(days=int(h))).weekday()
+        for t, h in zip(bt.tanggal, bt.horizon)
+    }
+    assert len(tgl_origin) >= 5
+    aci = analisis.kalibrasi_adaptif(bt, 0.8)
+    assert aci is not None
+    assert 0.01 <= aci["alfa_akhir"] <= analisis.ALFA_MAKS
+    # Pada h=1, porsi residu non-nol harus jauh lebih rendah dari 100% (tidak lagi 100% jatuh di Kamis)
+    h1 = bt.horizon == 1
+    porsi_berubah_h1 = float(np.mean(np.abs(bt.aktual[h1] - bt.prediksi[h1]) > 1e-6))
+    assert porsi_berubah_h1 < 0.40
+    # Bandingkan dengan jarak=7 (bug lama): 100% h=1 jatuh tepat di Kamis (berubah semua)
+    bt7 = analisis.backtest(seri, terisi, "naif", {}, 30, 52 + 5 + analisis.MINGGU_KALIBRASI, 7, 60)
+    h1_lama = bt7.horizon == 1
+    assert float(np.mean(np.abs(bt7.aktual[h1_lama] - bt7.prediksi[h1_lama]) > 1e-6)) > 0.90
