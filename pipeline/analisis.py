@@ -979,6 +979,7 @@ GAMMA_ACI = 0.2
 GESER_SASARAN_ACI = 0.02
 MINGGU_PEMANASAN_ACI = 26
 MINGGU_KALIBRASI = 104
+JARAK_KALIBRASI_HARI = 8  # koprima dengan 7 agar origin bergilir lintas hari kerja (hindari aliasing hari pekan pasar)
 ALFA_MAKS = 0.6
 
 
@@ -1019,11 +1020,14 @@ def kalibrasi_adaptif(bt: HasilBacktest, tingkat: float, minggu_uji: int = 52) -
         return None
     res = np.log(bt.aktual / bt.prediksi)
     horizon = int(bt.horizon.max())
-    jeda = math.ceil(horizon / 7)
     sasaran = max(0.01, (1 - tingkat) - GESER_SASARAN_ACI)
     tgl_target = np.array([t.toordinal() for t in bt.tanggal])
     origin = sorted({int(j) for j in bt.origin}, reverse=True)  # dari yang paling lama
     tgl_origin = {j: int((tgl_target[bt.origin == j] - bt.horizon[bt.origin == j]).min()) for j in origin}
+    jarak = int(round(float(np.median(np.diff(sorted(tgl_origin.values())))))) if len(tgl_origin) >= 2 else 7
+    jarak = max(1, jarak)
+    jeda = math.ceil(horizon / jarak)
+    skala_minggu = jarak / 7.0
     alfa = sasaran
     galat: list[tuple[int, float]] = []  # (tanggal harga sebenarnya, porsi di luar rentang)
     terakhir = -1
@@ -1043,7 +1047,7 @@ def kalibrasi_adaptif(bt: HasilBacktest, tingkat: float, minggu_uji: int = 52) -
         kal = bt.origin > j + jeda
         if kal.sum() < 100:
             continue
-        w = _bobot_umur(bt.origin[kal] - j - jeda)
+        w = _bobot_umur((bt.origin[kal] - j - jeda) * skala_minggu)
         perbarui(tgl_origin[j])
         nilai = []
         for r, h, t in zip(res[uji], bt.horizon[uji], tgl_target[uji]):
@@ -1078,9 +1082,9 @@ def interval_adaptif(bt: HasilBacktest, horizon: int, alfa: float, sigma_harian:
 
 def backtest_kalibrasi(seri: SeriHarian, terisi: np.ndarray, model: str, konteks: dict, horizon: int, minimal: int,
                        minggu_uji: int = 52) -> HasilBacktest | None:
-    """Backtest origin mingguan untuk kalibrasi adaptif: minggu uji, jeda sepanjang horizon, dan dua tahun kalibrasi."""
-    jeda = math.ceil(horizon / 7)
-    return backtest(seri, terisi, model, konteks, horizon, minggu_uji + jeda + MINGGU_KALIBRASI, 7, minimal)
+    """Backtest origin berkala (jarak 8 hari, koprima dengan 7) untuk kalibrasi adaptif tanpa aliasing hari pekan pasar."""
+    jeda = math.ceil(horizon / JARAK_KALIBRASI_HARI)
+    return backtest(seri, terisi, model, konteks, horizon, minggu_uji + jeda + MINGGU_KALIBRASI, JARAK_KALIBRASI_HARI, minimal)
 
 
 def evaluasi_holdout(seri: SeriHarian, terisi: np.ndarray, model: str, konteks: dict, horizon: int, v: dict, minimal: int,
