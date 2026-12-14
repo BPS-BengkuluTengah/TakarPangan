@@ -1,6 +1,24 @@
 {
- "diperbarui": "2026-12-13T07:10:01+07:00",
+ "diperbarui": "2026-12-14T07:13:07+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-14",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Laporan pemantauan kali ini tidak memuat informasi khusus mengenai Kabupaten Bengkulu Tengah, melainkan mencakup Kota Bengkulu dan pasar di Provinsi Bengkulu secara umum. Berdasarkan data yang tersedia, harga beras kualitas medium I di pasar tradisional Bengkulu mengalami kenaikan 2,1 persen menjadi Rp16.900 per kilogram, sedangkan harga daging ayam ras di Kota Bengkulu berada di angka Rp35.000 per kilogram. Di sisi pasokan, Dinas Perdagangan dan Perindustrian Provinsi Bengkulu menggelar operasi pasar murah rutin hingga akhir tahun dengan pasokan 250 kilogram cabai merah pada hari pertama. TPID perlu memantau potensi perembesan kenaikan harga beras serta ketersediaan pasokan cabai merah ke pasar-pasar di wilayah Bengkulu Tengah.",
+   "poin": [
+    "Tidak ada berita yang secara spesifik menyebutkan kondisi di Kabupaten Bengkulu Tengah.",
+    "Harga beras kualitas medium I di pasar tradisional Bengkulu naik 2,1 persen dalam 30 hari terakhir menjadi Rp16.900 per kg dari sebelumnya Rp16.550 per kg.",
+    "Harga daging ayam ras di Kota Bengkulu (Pasar Panorama, Pasar Minggu, Pasar Baru Koto) tercatat Rp35.000 per kg.",
+    "Pemerintah Provinsi Bengkulu mengadakan pasar murah cabai merah rutin hingga akhir tahun dengan pasokan 250 kg pada hari pertama untuk dua lokasi pasar."
+   ],
+   "perlu_dipantau": [
+    "Kenaikan harga beras kualitas medium I di pasar.",
+    "Pasokan dan kestabilan harga cabai merah.",
+    "Perkembangan harga daging ayam ras."
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2026-12-13",
    "metode": "ai",
@@ -388,21 +406,6 @@
    "ringkas": "Tidak ada berita baru yang relevan hari ini.",
    "poin": [],
    "perlu_dipantau": []
-  },
-  {
-   "tanggal": "2026-11-14",
-   "metode": "ai",
-   "penyedia": "openrouter",
-   "ringkas": "Pertemuan ini bertujuan untuk koordinasi kebijakan sektor daerah seluruh Indonesia pada tahun 2026. Kondisi dampak harga belum diketahui dan perlu dipantau.",
-   "poin": [
-    "Pembukaan Rapat Forsesdasi Provinsi Bengkulu",
-    "Ketidakjelasan dampak harga"
-   ],
-   "perlu_dipantau": [
-    "Perubahan harga barang di wilayah Kabupaten Bengkulu Tengah",
-    "Hasil kerja forum sekretaris daerah"
-   ],
-   "kalimat_dibuang": 1
   }
  ],
  "berita": [
@@ -437,7 +440,44 @@
    "dampak_harga": "tidak jelas",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
+  },
+  {
+   "id": "e52bbba5f5cc",
+   "url": "https://sigahada.bengkulukota.go.id/item/23/pasar/1/satuan/23",
+   "judul": "Grafik Cabe Hijau - Bapok Kota Bengkulu : Pantau Harga Bahan Pokok Anda!",
+   "sumber": "sigahada.bengkulukota.go.id",
+   "tanggal": "2026-12-10",
+   "diakses": "2026-12-14T07:13:07+07:00",
+   "via": [
+    "tavily"
+   ],
+   "relevansi": "sedang",
+   "skor": 7,
+   "wilayah": {
+    "target": false,
+    "pembanding": [
+     "kota bengkulu"
+    ],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah",
+    "Daging Ayam"
+   ],
+   "tag": [],
+   "isi_terbaca": true,
+   "catatan_baca": "",
+   "panjang_teks": 931,
+   "sidik_sha256": "85a42625ab813af159239416f3fcb645db70c6a27ede3e0d8004c2057d85acf1",
+   "kutipan": "Daging Ayam Ras Daging Ayam Ras Peternakan dan Perikanan > Daging Ayam Terakhir Diperbarui 05 November 2026 * Pasar Panorama * Pasar Minggu * Pasar Baru Koto [...] # Harga Satuan | # | Harga | Satuan | | --- | --- | --- ",
+   "ringkasan": "Data pemantauan bahan pokok di Kota Bengkulu mencatat harga daging ayam ras sebesar Rp35.000 per kilogram. Pemantauan harga tersebut mencakup Pasar Panorama, Pasar Minggu, dan Pasar Baru Koto.",
+   "metode_ringkas": "ai",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true,
+   "penyedia_ai": "gemini"
   },
   {
    "id": "926c17401d94",
@@ -643,6 +683,66 @@
    "penyedia_ai": "openrouter"
   },
   {
+   "id": "11de3c3b7b86",
+   "url": "https://www.detik.com/sumbagsel/berita/d-8787062/pasar-murah-di-bengkulu-diserbu-warga",
+   "judul": "Pasar Murah di Bengkulu Diserbu Warga",
+   "sumber": "detik.com",
+   "tanggal": "2026-12-07",
+   "diakses": "2026-12-14T07:13:07+07:00",
+   "via": [
+    "tavily"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [
+     "kota bengkulu"
+    ],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [
+    "harga_naik",
+    "harga_turun",
+    "intervensi"
+   ],
+   "isi_terbaca": true,
+   "catatan_baca": "",
+   "panjang_teks": 3931,
+   "sidik_sha256": "b9bcb022f28f4c3f1423af6b92e809f0e8aab291913c30a4054277f40210bde2",
+   "kutipan": "Jakarta- Operasi pasar murah yang digelar Tim Pengendalian Inflasi Daerah (TPID) Provinsi Bengkulu diserbu warga. Operasi pasar murah digelar di Pasar Panorama dan Pasar Minggu. Dalam kegiatan itu, TPID Provinsi Bengkulu",
+   "ringkasan": "Kepala Dinas Perdagangan dan Perindustrian Provinsi Bengkulu Desman Siboro mengatakan operasi pasar murah khusus cabai merah berlangsung secara rutin hingga akhir tahun. Desman mengungkapkan, pada pelaksanaan hari pertama, panitia menyediakan pasokan cabai merah sebanyak 250 kilogram untuk dua lokasi pasar.",
+   "metode_ringkas": "ekstraktif",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": true,
+   "harga": [
+    {
+     "komoditas": "Cabai Merah",
+     "kode_komoditas": "CMR",
+     "kode_varian": null,
+     "nilai": 60000,
+     "satuan": "kg",
+     "peran_wilayah": "provinsi",
+     "pasar": null,
+     "arah": "",
+     "bukti": "Dalam kegiatan itu, TPID Provinsi Bengkulu menjual cabai merah seharga Rp 60 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "program",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga cabai merah pada kegiatan pasar murah di Kota Bengkulu.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-14"
+     }
+    }
+   ],
+   "baru": true
+  },
+  {
    "id": "bc5ca755cd5d",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSnpLY1A0bVNmMGNfQk9ZSTRCUkwwcW1jd1JKeF9nSVkzd2hxWm9mWkZMQ01OMC1rLWFZTDU5OTVjUFJQMEMxdW1PclU1N2tiOHNseXpXSlIwREI3SXBlMjk4dlVwUVR4MFIyVTBqa00yM3FjWi1oQmVSejN3cXlPUWV6Tkd6cmduZU15dnFYNm54dUhPYllkOWk5UkdUTUdoX2dCbjUteUZPZ2lWU3R5Z01qczJHaXM?oc=5",
    "judul": "Harga Cabai di Bengkulu Tembus Rp100 Ribu, Pasar Murah Diserbu Warga",
@@ -822,6 +922,125 @@
    "tindak_lanjut": false,
    "harga": [],
    "baru": false
+  },
+  {
+   "id": "35bb328711fb",
+   "url": "https://cekdaerah.com/harga/beras-kualitas-medium-i/bengkulu",
+   "judul": "Harga Beras Kualitas Medium I di Bengkulu hari ini · cekdaerah",
+   "sumber": "cekdaerah.com",
+   "tanggal": "2026-12-02",
+   "diakses": "2026-12-14T07:13:07+07:00",
+   "via": [
+    "tavily"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Beras"
+   ],
+   "tag": [
+    "harga_naik",
+    "harga_turun",
+    "intervensi"
+   ],
+   "isi_terbaca": true,
+   "catatan_baca": "",
+   "panjang_teks": 2074,
+   "sidik_sha256": "26c8dfcc781c06c4735adadb712e6a7f90fb6c380732cda22ef1d38120e8c318",
+   "kutipan": "# Harga Beras Kualitas Medium I di Bengkulu ## Harga terakhir per jenis pasar — Rabu, 9 Desember 2026 Rp14.450/kg ■0,00% Sumber: PIHPS Nasional, Bank Indonesia · Diperbarui: 9 Des 2026 13.32 WIB· tidak diperbarui hari in",
+   "ringkasan": "Harga beras kualitas medium I di pasar tradisional Bengkulu tercatat sebesar Rp16.900 per kilogram. Dalam 30 hari terakhir, harga beras kualitas medium I tersebut mengalami kenaikan sebesar 2,1 persen dari sebelumnya Rp16.550 per kilogram.",
+   "metode_ringkas": "ai",
+   "dampak_harga": "naik",
+   "tindak_lanjut": false,
+   "harga": [
+    {
+     "komoditas": "Beras",
+     "kode_komoditas": "BRS",
+     "kode_varian": "BRS03",
+     "nilai": 16900,
+     "satuan": "kg",
+     "peran_wilayah": "provinsi",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Pada Rabu, 9 Desember 2026, harga Beras Kualitas Medium I di pasar tradisional Bengkulu tercatat Rp16.900/kg, lebih mahal Rp150 dari rata-rata nasional (Rp16.750/kg), peringkat 20 termurah dari 31 provinsi.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga beras kualitas medium di pasar tradisional Provinsi Bengkulu.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-14"
+     }
+    },
+    {
+     "komoditas": "Beras",
+     "kode_komoditas": "BRS",
+     "kode_varian": "BRS03",
+     "nilai": 16750,
+     "satuan": "kg",
+     "peran_wilayah": "provinsi",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Pada Rabu, 9 Desember 2026, harga Beras Kualitas Medium I di pasar tradisional Bengkulu tercatat Rp16.900/kg, lebih mahal Rp150 dari rata-rata nasional (Rp16.750/kg), peringkat 20 termurah dari 31 provinsi.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "rata_rata",
+      "lingkup": "nasional",
+      "komoditas_cocok": true,
+      "alasan": "Merupakan harga rata-rata beras kualitas medium secara nasional.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-14"
+     }
+    },
+    {
+     "komoditas": "Beras",
+     "kode_komoditas": "BRS",
+     "kode_varian": "BRS03",
+     "nilai": 16550,
+     "satuan": "kg",
+     "peran_wilayah": "provinsi",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Dalam 30 hari terakhir, harga Beras Kualitas Medium I di Bengkulu naik 2,1%: dari Rp16.550/kg pada 9 November 2026 menjadi Rp16.900/kg.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "lama",
+      "lingkup": "provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga beras kualitas medium pada waktu lalu di Bengkulu.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-14"
+     }
+    },
+    {
+     "komoditas": "Beras",
+     "kode_komoditas": "BRS",
+     "kode_varian": "BRS03",
+     "nilai": 14450,
+     "satuan": "kg",
+     "peran_wilayah": "provinsi",
+     "pasar": null,
+     "arah": "",
+     "bukti": "Di tingkat produsen, Beras Kualitas Medium I di Bengkulu dihargai Rp14.450/kg, sedangkan di pasar tradisional Rp16.900/kg (selisih 17,0%).",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga beras kualitas medium di tingkat produsen Provinsi Bengkulu.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-14"
+     }
+    }
+   ],
+   "baru": true,
+   "penyedia_ai": "gemini"
   },
   {
    "id": "7809fe74f2dd",
@@ -7227,384 +7446,36 @@
    "tindak_lanjut": false,
    "harga": [],
    "baru": false
-  },
-  {
-   "id": "d6071fa1ab17",
-   "url": "https://prudensi.com/pasar-murah-bengkulu-digelar-13-oktober-2026-beras-hingga-daging-ayam-disiapkan",
-   "judul": "Pasar Murah Bengkulu Digelar 13 Oktober 2026, Beras hingga Daging Ayam Disiapkan",
-   "sumber": "prudensi.com",
-   "tanggal": "2026-10-14",
-   "diakses": "2026-10-17T03:42:34+07:00",
-   "via": [
-    "google_berita",
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 11,
-   "wilayah": {
-    "target": false,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Daging Ayam",
-    "Telur Ayam",
-    "Bawang Merah",
-    "Bawang Putih",
-    "Minyak Goreng",
-    "Gula Pasir",
-    "Tepung Terigu"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 4097,
-   "sidik_sha256": "b545414fd2d4abea50bc88d162847acdaea2b9e7dd288b3264fc9073f11fc3cb",
-   "kutipan": "BENGKULU – Pemerintah Kota (Pemkot) Bengkulu menggelar bazar pasar murah pada Selasa, 13 Oktober 2026, di halaman Kantor Wali Kota Bengkulu, Bentiring,",
-   "ringkasan": "Pemerintah Kota Bengkulu menggelar bazar pasar murah pada 13 Oktober 2026 di halaman Kantor Wali Kota Bengkulu, Bentiring, untuk membantu masyarakat memperoleh bahan pangan dengan harga lebih terjangkau dan menekan tekanan inflasi daerah. Bazar ini diselenggarakan bersama Tim Pengendalian Inflasi Daerah (TPID) dan menyediakan berbagai kebutuhan pokok seperti beras, minyak goreng, telur ayam, gula pasir, tepung terigu, daging ayam, bawang merah, dan bawang putih dengan harga yang diupayakan lebih rendah dibandingkan pasaran.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "turun",
-   "tindak_lanjut": true,
-   "harga": [],
-   "baru": false,
-   "penyedia_ai": "openrouter"
-  },
-  {
-   "id": "9b8b0b448cef",
-   "url": "https://bengkulu.antaranews.com/berita/482062/pemkot-bengkulu-gelar-bazar-pangan-murah-guna-tekan-inflasi",
-   "judul": "Pemkot Bengkulu gelar bazar pangan murah guna tekan inflasi - ANTARA News Bengkulu",
-   "sumber": "bengkulu.antaranews.com",
-   "tanggal": "2026-10-14",
-   "diakses": "2026-10-17T03:42:34+07:00",
-   "via": [
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 7,
-   "wilayah": {
-    "target": false,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Daging Ayam",
-    "Telur Ayam",
-    "Bawang Merah",
-    "Bawang Putih",
-    "Minyak Goreng",
-    "Gula Pasir",
-    "Tepung Terigu"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 9070,
-   "sidik_sha256": "88597be3dd31e527948a40ca789ad5984ffc796480c9105966195634b7ce2c6e",
-   "kutipan": "\"Kami dari pemerintah kota melaksanakan bazar pangan murah di halaman Kantor Wali Kota Bengkulu dan dilaksanakan minimal dua kali dalam satu bulan,\" kata Kepala Dinas Perdagangan dan Perindustrian (Disperindagrin) Kota B",
-   "ringkasan": "Pemerintah Kota Bengkulu, Provinsi Bengkulu, melaksanakan bazar pangan murah dua kali sebulan untuk menekan angka inflasi dan membantu masyarakat mendapatkan kebutuhan pokok dengan harga terjangkau sekaligus menjaga stabilitas harga bahan pangan di pasaran.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "turun",
-   "tindak_lanjut": true,
-   "harga": [],
-   "baru": false,
-   "penyedia_ai": "openrouter"
-  },
-  {
-   "id": "1010f18c0b37",
-   "url": "https://bengkulu.antaranews.com/amp/berita/482077/pemkot-bengkulu-bazar-murah-sediakan-pangan-harga-terjangkau-bagi-warga",
-   "judul": "Pemkot Bengkulu bazar murah sediakan pangan harga terjangkau bagi warga - ANTARA News Bengkulu",
-   "sumber": "bengkulu.antaranews.com",
-   "tanggal": "2026-10-14",
-   "diakses": "2026-10-16T07:12:16+07:00",
-   "via": [
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 7,
-   "wilayah": {
-    "target": false,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Telur Ayam",
-    "Cabai Merah",
-    "Minyak Goreng"
-   ],
-   "tag": [
-    "harga_turun"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 9548,
-   "sidik_sha256": "9ecaa0b0d22368bc85252fa33e5e9f932d4ca293021d5007e596de979f905108",
-   "kutipan": "Salah seorang pedagang telur, Novi (32), mengatakan harga telur yang dijual selama bazar dipatok Rp50.000 per 30 butir, lebih murah dibandingkan harga normal di pasaran yang mencapai Rp54.000 per 30 butir. Salah seorang ",
-   "ringkasan": "Pemerintah Kota Bengkulu menyelenggarakan bazar pangan murah guna menyediakan kebutuhan pangan dengan harga terjangkau bagi warga.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": true,
-   "harga": [
-    {
-     "komoditas": "Cabai Merah",
-     "kode_komoditas": "CMR",
-     "kode_varian": "CMR02",
-     "nilai": 75000,
-     "satuan": "kg",
-     "peran_wilayah": "pembanding",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Salah seorang warga Kota Bengkulu yang ikut berbelanja Defri (48) menyebutkan harga cabai merah keriting di bazar dijual seharga Rp75.000 per kilogram, sedangkan harga di pasaran saat ini berkisar Rp85.000 per kilogram.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga cabai merah keriting pada kegiatan bazar murah Kota Bengkulu.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Cabai Merah",
-     "kode_komoditas": "CMR",
-     "kode_varian": "CMR02",
-     "nilai": 85000,
-     "satuan": "kg",
-     "peran_wilayah": "pembanding",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Salah seorang warga Kota Bengkulu yang ikut berbelanja Defri (48) menyebutkan harga cabai merah keriting di bazar dijual seharga Rp75.000 per kilogram, sedangkan harga di pasaran saat ini berkisar Rp85.000 per kilogram.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "pasar",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga cabai merah keriting yang berlaku di pasaran umum saat ini.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    }
-   ],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "cb8c638e7dd9",
-   "url": "https://bengkulu.antaranews.com/berita/482077/pemkot-bengkulu-bazar-murah-sediakan-pangan-harga-terjangkau-bagi-warga",
-   "judul": "Pemkot Bengkulu bazar murah sediakan pangan harga terjangkau bagi warga - ANTARA News Bengkulu",
-   "sumber": "bengkulu.antaranews.com",
-   "tanggal": "2026-10-14",
-   "diakses": "2026-10-15T07:08:35+07:00",
-   "via": [
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 7,
-   "wilayah": {
-    "target": false,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Telur Ayam",
-    "Cabai Merah",
-    "Minyak Goreng"
-   ],
-   "tag": [
-    "harga_turun"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 8322,
-   "sidik_sha256": "11f4eea8eabe537b3b8bcf358f25488f4489932f694c3dac66dad16d7b556c42",
-   "kutipan": "\"Harganya Rp75.000 di sini, kalau di pasar sekitar Rp85.000. Memang itu tujuannya, untuk biar terjangkau oleh masyarakat,\" kata Defri. Selain menyediakan pasokan pangan murah, kegiatan ini dimanfaatkan para pelaku UMKM u",
-   "ringkasan": "Pemerintah Kota Bengkulu menyelenggarakan bazar pangan murah untuk membantu masyarakat mendapatkan bahan pokok dengan harga terjangkau. Kegiatan yang disambut antusias warga ini juga menjadi wadah promosi bagi pelaku UMKM lokal.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": true,
-   "harga": [
-    {
-     "komoditas": "Cabai Merah",
-     "kode_komoditas": "CMR",
-     "kode_varian": "CMR02",
-     "nilai": 75000,
-     "satuan": "kg",
-     "peran_wilayah": "pembanding",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Salah seorang warga Kota Bengkulu yang ikut berbelanja Defri (48) menyebutkan harga cabai merah keriting di bazar dijual seharga Rp75.000 per kilogram, sedangkan harga di pasaran saat ini berkisar Rp85.000 per kilogram.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga cabai merah keriting pada kegiatan bazar murah Kota Bengkulu.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    },
-    {
-     "komoditas": "Cabai Merah",
-     "kode_komoditas": "CMR",
-     "kode_varian": "CMR02",
-     "nilai": 85000,
-     "satuan": "kg",
-     "peran_wilayah": "pembanding",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Salah seorang warga Kota Bengkulu yang ikut berbelanja Defri (48) menyebutkan harga cabai merah keriting di bazar dijual seharga Rp75.000 per kilogram, sedangkan harga di pasaran saat ini berkisar Rp85.000 per kilogram.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "pasar",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga cabai merah keriting yang berlaku di pasaran umum saat ini.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-17"
-     }
-    }
-   ],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "f94463302112",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX05QNkVfazF5TjdFeTd6NXhZamwwZUkySlZmSVBqUVVZN3hiUDd0Mnk5N0tFcVg0OEtMOC0wOWVIdm1GS0twZ0JHR2xUd1ZVVy1NVWMzN2RpYjdIQ00wZ2xJSkVESlhNbWhNRzVJbHNvcW1tS0dUbWw3WWdmU1pQUVVsa0l3UVhZVExLR0xCN2ZneEViRDNiTUVTQV9ybng1M1otNndPN0NCeDVxaU5oUk1mVTk4dFhIY2p2bDN3Y9IBxAFBVV95cUxOcmZGUTAwbzE0eFFTSDdVenZtWTZBa3VFdDl4VFRzLXVoMmJGanFkMjBZM21qZWpJNnhCUU5XMTZOVEhJR2Y2b0xWRndCTnJMaEJtVTc5OFY5NjV4bUFDcHZ6ajlFRjFFSW5iZkozS2hyRW44bE5lOXZ5Y0w1VGV0V0lhc1FoTUx4OEw0YWx0MjFoenU4RDNjbnU5ekVsV1ZiVHFVa2xEdTdLLTY4STN6dmZFa2ZxWlRXSUxGQ3dGRkJhWDFp?oc=5",
-   "judul": "Harga cabai merah di pasar Kota Bengkulu berada di Rp70-85 ribu per kilogram",
-   "sumber": "ANTARA News",
-   "tanggal": "2026-10-14",
-   "diakses": "2026-10-15T07:08:35+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 6,
-   "wilayah": {
-    "target": false,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Cabai Merah"
-   ],
-   "tag": [],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
-  },
-  {
-   "id": "7d5542f46255",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQazAxTjVFLVlpcDVuLU5nMWRiTEdxS2hhVHpZa0w4ODhEeUhlQXhBSExLZHkxbVRmdG4xM3NtdGVhUlVjdTVUdlFJZDBSYVpWUHh5MjVESlBBY2NFYXN0Q1RCNjlCLWtiTFJob2VqSWJDdjNub0JNVGlOVm9odEZWOVctOGcyVWRNVUtQY05mU2hOYTBUSWQtZ0xJSWxnaDRPQUFDMVBpWjlpQmF1TDZEd0stcEdDTXZ4NEHSAb8BQVVfeXFMUHNkYkc5eFZ6Zl9PZDF3UFpGZ0pFb0NkdnpOdlIwNXlsWDloTHhPTUsxY0xUSjAwX0hjVlJLTnprRy1qOUZuUmd1eEVVY3U2blkwQ2NMUDhsQVozMW8tRUg2bUFKdHpudFZEVGhPc1RMenhRaFZaNXA5aVNGRnZXYzVnLUR5SHRGSGt5UndvdTdjSlk4MUxXMmJjV2dyTzEtamNGMWxTVXZPcS1ZUTJGaVB0MnFOSTdpRG95Sm9TV1k?oc=5",
-   "judul": "Pedagang sebut kemarau diduga pengaruhi kenaikan harga beras di Bengkulu",
-   "sumber": "ANTARA News",
-   "tanggal": "2026-10-14",
-   "diakses": "2026-10-18T07:08:49+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 5,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras"
-   ],
-   "tag": [
-    "harga_naik",
-    "cuaca"
-   ],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "naik",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
-  },
-  {
-   "id": "3482d435ca0e",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2RiRzl4VnpmX09kMXdQWkZnSkVvQ2R2ek52UjA1eWxYOWhMeE9NSzFjTFRKMDBfSGNWUktOemtHLWo5Rm5SZ3V4RVVjdTZuWTBDY0xQOGxBWjMxby1FSDZtQUp0em50VkRUaE9zVEx6eFFoVlo1cDlpU0ZGdldjNWctRHlIdEZIa3lSd291N2NKWTgxTFcyYmNXZ3JPMS1qY0YxbFNVdk9xLVlRMkZpUHQycU5JN2lEb3lKb1NXWdIBvwFBVV95cUxQc2RiRzl4VnpmX09kMXdQWkZnSkVvQ2R2ek52UjA1eWxYOWhMeE9NSzFjTFRKMDBfSGNWUktOemtHLWo5Rm5SZ3V4RVVjdTZuWTBDY0xQOGxBWjMxby1FSDZtQUp0em50VkRUaE9zVEx6eFFoVlo1cDlpU0ZGdldjNWctRHlIdEZIa3lSd291N2NKWTgxTFcyYmNXZ3JPMS1qY0YxbFNVdk9xLVlRMkZpUHQycU5JN2lEb3lKb1NXWQ?oc=5",
-   "judul": "Pedagang sebut kemarau diduga pengaruhi kenaikan harga beras di Bengkulu",
-   "sumber": "ANTARA News Bengkulu",
-   "tanggal": "2026-10-14",
-   "diakses": "2026-10-15T07:08:35+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 5,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras"
-   ],
-   "tag": [
-    "harga_naik",
-    "cuaca"
-   ],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "naik",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
   }
  ],
  "statistik": {
-  "hasil_pencarian": 230,
-  "setelah_duplikat": 199,
-  "berita_baru": 1,
-  "total_arsip": 110,
-  "kandidat_harga_baru": 0,
-  "harga_dinilai_ai": 0,
-  "isi_tidak_terbaca": 1,
-  "penyedia_ai": "",
-  "model_ai": ""
+  "hasil_pencarian": 33,
+  "setelah_duplikat": 30,
+  "berita_baru": 3,
+  "total_arsip": 106,
+  "kandidat_harga_baru": 5,
+  "harga_dinilai_ai": 5,
+  "isi_tidak_terbaca": 0,
+  "penyedia_ai": "gemini",
+  "model_ai": "gemini-3.8-flash"
  },
- "galat": []
+ "galat": [
+  "Google Berita: harga pangan Bengkulu Tengah: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga cabai bawang Bengkulu: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga beras telur daging ayam Bengkulu: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga minyak goreng gula pasir Bengkulu: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: operasi pasar pasar murah TPID Bengkulu Tengah: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: banjir gagal panen distribusi pangan Bengkulu: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga LPG 3 kg Bengkulu Tengah: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga susu kental manis garam Bengkulu: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga pasar Taba Penanjung: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga pasar Karang Tinggi Bengkulu Tengah: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga sembako Lebaran Bengkulu Tengah: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga bahan pokok site:bengkulu.antaranews.com: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga pangan site:bengkulu.tribunnews.com: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga pangan site:radarbengkulu.bacakoran.co: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga pangan site:rakyatbengkulu.bacakoran.co: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga pangan site:bengkuluekspress.disway.id: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga pangan site:bengkulutengahkab.go.id: HTTPError: HTTP Error 503: Service Unavailable"
+ ]
 }
