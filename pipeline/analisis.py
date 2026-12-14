@@ -166,11 +166,34 @@ def model_naif_musiman7(y: np.ndarray, asal: date, h: int, _k: dict) -> np.ndarr
     return np.array([y[n - 1 + j - 7 * math.ceil(j / 7)] for j in range(1, h + 1)])
 
 
-def profil_hari_raya(seri: SeriHarian, acara: list[Acara], sebelum: int, sesudah: int) -> dict[int, float] | None:
-    """Rasio harga pada H-k terhadap acuan normal (median H-44..H-15), dirata-rata antar hari raya historis."""
+KATA_JENIS_HARI_RAYA = (("fitri", "Idul Fitri"), ("adha", "Idul Adha"), ("natal", "Natal"))
+
+
+def jenis_hari_raya(nama: str) -> str:
+    """Kelompokkan nama acara lintas tahun (mis. 'Idul Fitri 1446 H' -> 'Idul Fitri') agar pola tidak tercampur."""
+    n = nama.lower()
+    for kata, jenis in KATA_JENIS_HARI_RAYA:
+        if kata in n:
+            return jenis
+    return " ".join(tok for tok in nama.strip().split() if not (tok.isdigit() or tok.upper() == "H")) or nama.strip()
+
+
+def profil_hari_raya(
+    seri: SeriHarian,
+    acara: list[Acara],
+    sebelum: int,
+    sesudah: int,
+    jenis: str | None = None,
+    minimal_kejadian: int = 1,
+) -> dict[int, float] | None:
+    """Rasio harga pada H-k terhadap acuan normal (median H-44..H-15), dipisahkan per jenis hari raya bila diminta."""
     terisi = isi_celah(seri.nilai, 7)
+    target_jenis = jenis_hari_raya(jenis) if jenis else None
     rasio: dict[int, list[float]] = {}
+    kejadian = 0
     for a in acara:
+        if target_jenis is not None and jenis_hari_raya(a.nama) != target_jenis:
+            continue
         i0 = seri.indeks(a.tanggal)
         if i0 - 44 < 0 or i0 + sesudah >= seri.n:
             continue
@@ -179,13 +202,54 @@ def profil_hari_raya(seri: SeriHarian, acara: list[Acara], sebelum: int, sesudah
         if len(acuan_blok) < 10:
             continue
         acuan = float(np.median(acuan_blok))
+        ada_titik = False
         for k in range(-sebelum, sesudah + 1):
             v = terisi[i0 + k]
             if not np.isnan(v):
                 rasio.setdefault(k, []).append(v / acuan)
-    if len(rasio) < sebelum:  # data tidak cukup
+                ada_titik = True
+        if ada_titik:
+            kejadian += 1
+    if kejadian < minimal_kejadian or len(rasio) < sebelum:  # data tidak cukup
         return None
     return {k: float(np.median(v)) for k, v in rasio.items()}
+
+
+def profil_hari_raya_per_jenis(
+    seri: SeriHarian,
+    acara: list[Acara],
+    sebelum: int,
+    sesudah: int,
+    minimal_kejadian: int = 2,
+) -> dict[str, dict[int, float]]:
+    """Hitung profil hari raya terpisah untuk tiap jenis acara (Natal, Idul Fitri, Idul Adha) agar pola tidak saling mencemari."""
+    hasil: dict[str, dict[int, float]] = {}
+    for jenis in dict.fromkeys(jenis_hari_raya(a.nama) for a in acara):
+        prof = profil_hari_raya(seri, acara, sebelum, sesudah, jenis=jenis, minimal_kejadian=minimal_kejadian)
+        if prof:
+            hasil[jenis] = prof
+    return hasil
+
+
+def _profil_acara_aktif(
+    tgl: date,
+    acara: list[Acara],
+    profil_per_jenis: dict[str, dict[int, float]],
+    sebelum: int,
+    sesudah: int,
+) -> dict[int, float] | None:
+    """Pilih profil hari raya yang sedang aktif atau terdekat mendatang pada tanggal `tgl`."""
+    if not profil_per_jenis:
+        return None
+    o = offset_hari_raya(tgl, acara, sebelum, sesudah)
+    if o:
+        return profil_per_jenis.get(jenis_hari_raya(o[1].nama))
+    mendatang = sorted((a for a in acara if a.tanggal >= tgl), key=lambda a: a.tanggal)
+    for a in mendatang:
+        p = profil_per_jenis.get(jenis_hari_raya(a.nama))
+        if p:
+            return p
+    return next(iter(profil_per_jenis.values()), None)
 
 
 def offset_hari_raya(tgl: date, acara: list[Acara], sebelum: int, sesudah: int) -> tuple[int, Acara] | None:
@@ -198,16 +262,28 @@ def offset_hari_raya(tgl: date, acara: list[Acara], sebelum: int, sesudah: int) 
 
 def model_hari_raya(y: np.ndarray, asal: date, h: int, k: dict) -> np.ndarray:
     profil, acara, sebelum, sesudah = k.get("profil", {}), k.get("acara", []), k.get("sebelum", 14), k.get("sesudah", 3)
+    profil_per_jenis = k.get("profil_per_jenis")
     if k.get("_seri") is not None:
         seri = k["_seri"]
         n = min(seri.n, seri.indeks(asal) + 1)
-        profil = profil_hari_raya(SeriHarian(seri.tanggal[:n], seri.nilai[:n]), acara, sebelum, sesudah) or {}
-    if not profil:
+        min_kej = int(k.get("minimal_kejadian_hari_raya", 2))
+        profil_per_jenis = profil_hari_raya_per_jenis(
+            SeriHarian(seri.tanggal[:n], seri.nilai[:n]), acara, sebelum, sesudah, minimal_kejadian=min_kej
+        )
+    if profil_per_jenis is not None:
+        if not profil_per_jenis:
+            return model_naif(y, asal, h, k)
+    elif not profil:
         return model_naif(y, asal, h, k)
 
     def faktor(tgl: date) -> float:
         o = offset_hari_raya(tgl, acara, sebelum, sesudah)
-        return profil.get(o[0], 1.0) if o else 1.0
+        if not o:
+            return 1.0
+        if profil_per_jenis is not None:
+            p = profil_per_jenis.get(jenis_hari_raya(o[1].nama))
+            return p.get(o[0], 1.0) if p else 1.0
+        return profil.get(o[0], 1.0)
 
     f_asal = faktor(asal)
     return np.array([y[-1] * faktor(asal + timedelta(days=j)) / f_asal for j in range(1, h + 1)])
@@ -1109,8 +1185,16 @@ def analisis_varian(seri: SeriHarian, kelompok: str, acara: list[Acara], pengatu
     baseline = baseline_bergulir(seri, a["jendela_baseline_hari"])
     rata7 = rata_bergerak(seri)
     anomali, dievaluasi = deteksi_anomali(seri, a["jendela_baseline_hari"], s["z_ambang"], s["ambang_persen"][kelompok])
-    profil = profil_hari_raya(seri, acara, jhr["sebelum"], jhr["sesudah"])
-    konteks = {"profil": profil or {}, "acara": acara, "sebelum": jhr["sebelum"], "sesudah": jhr["sesudah"], "kelompok": kelompok}
+    profil_per_jenis = profil_hari_raya_per_jenis(seri, acara, jhr["sebelum"], jhr["sesudah"])
+    profil = _profil_acara_aktif(seri.tanggal[-1], acara, profil_per_jenis, jhr["sebelum"], jhr["sesudah"]) if seri.n else None
+    konteks = {
+        "profil": profil or {},
+        "profil_per_jenis": profil_per_jenis,
+        "acara": acara,
+        "sebelum": jhr["sebelum"],
+        "sesudah": jhr["sesudah"],
+        "kelompok": kelompok,
+    }
     konteks["_seri"] = seri
     konteks["_musim"] = musiman.siapkan(seri, kalender or acara, cuaca or {}, terisi, regional) if seri.n >= 730 else None
     kelas = kelas_volatilitas(kelompok, kode)
@@ -1156,7 +1240,7 @@ def analisis_varian(seri: SeriHarian, kelompok: str, acara: list[Acara], pengatu
         if any(m in MODEL_ML for m in kandidat) and "_fitur" not in konteks:
             konteks["_fitur"] = simpanan_fitur(terisi, seri.tanggal, acara)
         for nama in kandidat:
-            if nama == "hari_raya" and not profil:
+            if nama == "hari_raya" and not profil_per_jenis:
                 continue
             bt = backtest(seri, terisi, nama, konteks, horizon, jumlah_origin,
                           jarak_sel, a["minimal_hari_riwayat"], ambang_gejolak, geser)
@@ -1191,6 +1275,11 @@ def analisis_varian(seri: SeriHarian, kelompok: str, acara: list[Acara], pengatu
             menang, total = _menang(hasil_bt[m], naif_bt)
             # Rancangan (Tabel 5): tidak boleh memburuk terhadap pembanding. Selain menang di 2/3 titik uji, rata-rata
             # melesetnya secara keseluruhan juga tidak boleh lebih besar dari harga terakhir.
+            if m == "hari_raya":
+                seg_m = smape_segmen(hasil_bt[m], acara, jhr["sebelum"], jhr["sesudah"]).get("hari_raya")
+                seg_n = smape_segmen(naif_bt, acara, jhr["sebelum"], jhr["sesudah"]).get("hari_raya")
+                if seg_m is None or (seg_n is not None and seg_m > seg_n):
+                    continue
             if total and menang >= math.ceil(total * 2 / 3) and hasil_bt[m].metrik["smape"] <= naif_bt.metrik["smape"]:
                 lolos_base.append(m)
         if not lolos_base:
