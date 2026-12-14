@@ -221,10 +221,11 @@ class BankPrediksi:
 
     def kalibrasi(self, model, origin):
         from . import analisis
-        count = 52+math.ceil(30/7)+analisis.MINGGU_KALIBRASI
+        jarak = analisis.JARAK_KALIBRASI_HARI
+        count = 52 + math.ceil(30 / jarak) + analisis.MINGGU_KALIBRASI
         predictions, actual, horizons, origins, dates = [], [], [], [], []
         for j in range(count):
-            o = origin-30-j*7
+            o = origin - 30 - j * analisis.JARAK_KALIBRASI_HARI
             if o < self.minimal:
                 break
             p = self.prediksi(model, o)
