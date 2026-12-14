@@ -282,3 +282,41 @@ def test_isi_celah_hanya_menghitung_hari_pencatatan():
     assert np.isnan(tanpa_libur[4]) and np.isnan(tanpa_libur[5])
     panjang = np.array([100.0] + [np.nan] * 5 + [110.0])
     assert np.isnan(analisis.isi_celah(panjang, 3, np.ones(7, dtype=bool))[4])
+
+
+def test_profil_hari_raya_per_jenis_tidak_mencampur_natal_dan_idul_fitri():
+    """Pola turun pada Idul Fitri/Adha tidak boleh mencemari proyeksi Natal."""
+    mulai = date(2024, 1, 1)
+    hari = [mulai + timedelta(days=i) for i in range(1100)]
+    acara = [
+        Acara(date(2024, 4, 10), "Idul Fitri 1445 H", "hari_raya", "pasti"),
+        Acara(date(2024, 6, 17), "Idul Adha 1445 H", "hari_raya", "pasti"),
+        Acara(date(2024, 12, 25), "Hari Raya Natal", "hari_raya", "pasti"),
+        Acara(date(2025, 3, 31), "Idul Fitri 1446 H", "hari_raya", "pasti"),
+        Acara(date(2025, 6, 6), "Idul Adha 1446 H", "hari_raya", "pasti"),
+        Acara(date(2025, 12, 25), "Hari Raya Natal", "hari_raya", "pasti"),
+        Acara(date(2026, 3, 21), "Idul Fitri 1447 H", "hari_raya", "pasti"),
+        Acara(date(2026, 12, 25), "Hari Raya Natal", "hari_raya", "pasti"),
+    ]
+    nilai = []
+    for d in hari:
+        v = 50000.0
+        for a in acara:
+            k = (d - a.tanggal).days
+            if -14 <= k <= 3:
+                if "Natal" in a.nama:
+                    v = 70000.0  # Natal selalu naik +40%
+                else:
+                    v = 40000.0  # Idul Fitri / Adha turun -20%
+        nilai.append(v)
+    seri = analisis.SeriHarian(hari, np.array(nilai))
+    per_jenis = analisis.profil_hari_raya_per_jenis(seri, acara, 14, 3)
+    assert per_jenis["Natal"][0] == pytest.approx(1.4)
+    assert per_jenis["Idul Fitri"][0] == pytest.approx(0.8)
+    # Proyeksi menjelang Natal 2026 dari 8 Des 2026 harus naik (+40%), bukan turun mengikuti Idul Fitri/Adha
+    asal = date(2026, 12, 8)
+    idx = seri.indeks(asal)
+    k = {"_seri": seri, "acara": acara, "sebelum": 14, "sesudah": 3}
+    f = analisis.model_hari_raya(seri.nilai[:idx + 1], asal, 14, k)
+    assert f[2] == pytest.approx(70000.0)   # 11 Des = H-14 Natal -> naik
+    assert f[5] == pytest.approx(70000.0)   # 14 Des = H-11 Natal -> naik
