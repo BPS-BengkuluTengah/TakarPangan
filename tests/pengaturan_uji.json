@@ -1,0 +1,134 @@
+{
+  "ai": {
+    "penyedia": "otomatis",
+    "urutan_otomatis": [
+      "gemini",
+      "groq",
+      "cerebras",
+      "openrouter",
+      "mistral"
+    ],
+    "harian_aktif": true,
+    "harian_jumlah": 10,
+    "model_gemini": "gemini-flash-latest",
+    "model_groq": "openai/gpt-oss-120b",
+    "model_cerebras": "gpt-oss-120b",
+    "model_openrouter": "openrouter/free",
+    "model_mistral": "mistral-small-latest",
+    "model_anthropic": "claude-opus-5-5"
+  },
+  "berita": {
+    "aktif": true,
+    "jam_mulai": 7,
+    "umur_maks_hari": 14,
+    "maks_diringkas": 12,
+    "maks_nilai_harga": 60,
+    "pakai_ai": true
+  },
+  "notifikasi": {
+    "aktif": true,
+    "keparahan_minimal": "rendah",
+    "jenis": [
+      "anomali_harga",
+      "proyeksi_naik",
+      "risiko_hari_raya",
+      "data_terlambat",
+      "data_beku",
+      "drift"
+    ],
+    "maks_sinyal_per_pesan": 10,
+    "email_ke_pengguna": true,
+    "buletin_mingguan": true,
+    "jam_periksa": "07.30, 11.45, 15.45",
+    "ringkasan_harian": true,
+    "jam_ringkasan": "07.30, 15.45",
+    "kirim_saat_demo": false
+  },
+  "tindak_lanjut": {
+    "github_issues": true,
+    "keparahan_minimal_issue": "rendah",
+    "maks_issue_baru_per_jalan": 5
+  },
+  "analisis": {
+    "horizon_hari": 30,
+    "tingkat_interval": 0.8,
+    "wajib_persetujuan_model": false,
+    "jendela_baseline_hari": 28,
+    "minimal_hari_riwayat": 60,
+    "jumlah_origin_backtest": 12,
+    "jarak_origin_hari": 7,
+    "maks_celah_isi_hari": 3
+  },
+  "jendela_hari_raya": {
+    "sebelum": 14,
+    "sesudah": 3
+  },
+  "sinyal": {
+    "z_ambang": 3.5,
+    "ambang_persen": {
+      "volatil": 15,
+      "protein": 10,
+      "pokok": 5,
+      "pabrikan": 5
+    },
+    "hari_kerja_terlambat": 3,
+    "jendela_publikasi_hari": 60,
+    "psi_ambang": 0.25,
+    "rasio_volatilitas_batas": [
+      0.5,
+      2
+    ],
+    "alfa_uji_drift": 0.01
+  },
+  "mode_demo": "tidak",
+  "hari_pencatatan": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "jam_batas_tepat_waktu": 14,
+  "kualitas": {
+    "beku": {
+      "aktif": true
+    },
+    "ambang_perubahan_harian_persen": {
+      "volatil": 30,
+      "protein": 15,
+      "pokok": 10,
+      "pabrikan": 10
+    },
+    "z_pencilan": 5,
+    "toleransi_konfirmasi_persen": 10,
+    "selisih_rekonsiliasi_persen": 15,
+    "sumber_resmi": [
+      "BD-SP2KP",
+      "BD-PIHPS",
+      "BD-BAPANAS"
+    ],
+    "jendela_evaluasi_ketepatan_hari": 30
+  },
+  "kinerja": {
+    "jumlah_acuan_respons": 10,
+    "hari_uptime": 30
+  },
+  "layanan": {
+    "url_pengaduan_eksternal": "https://test.com",
+    "url_survei_eksternal": "https://test.com"
+  },
+  "target_kinerja": {
+    "ketepatan_waktu_persen": 95,
+    "smape_median_maks_persen": 5,
+    "perbaikan_smape_persen": 10,
+    "bias_absolut_maks_persen": 5,
+    "cakupan_interval_min_persen": 75,
+    "cakupan_interval_maks_persen": 85,
+    "porsi_varian_cakupan_min_persen": 85,
+    "f1_min": 0.88,
+    "recall_min": 0.88,
+    "fpr_maks": 0.1,
+    "tindak_lanjut_sinyal_persen": 75,
+    "penurunan_metrik_drift_maks_persen": 10
+  }
+}

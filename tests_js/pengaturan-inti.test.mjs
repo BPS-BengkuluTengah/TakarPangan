@@ -7,16 +7,36 @@ import {
 
 const baca = (p) => JSON.parse(readFileSync(new URL(`../config/${p}`, import.meta.url), "utf-8"));
 const skema = baca("skema_pengaturan.json");
-const pengaturan = baca("pengaturan.json");
+// Pengaturan yang sedang berlaku (bisa diubah admin dari situs kapan saja): hanya diperiksa keabsahannya.
+const pengaturanBerlaku = baca("pengaturan.json");
+// Uji lainnya memakai isian admin yang dipatok ke tests/pengaturan_uji.json (sama dengan uji Python di tests/conftest.py),
+// supaya perubahan pengaturan dari situs tidak membuat uji gagal dan menghentikan pembaruan dashboard.
+const timpa = (dasar, timpaan) => {
+  for (const [kunci, nilai] of Object.entries(timpaan)) {
+    if (nilai && typeof nilai === "object" && !Array.isArray(nilai) && dasar[kunci] && typeof dasar[kunci] === "object" && !Array.isArray(dasar[kunci])) {
+      timpa(dasar[kunci], nilai);
+    } else {
+      dasar[kunci] = structuredClone(nilai);
+    }
+  }
+  return dasar;
+};
+const nilaiUji = JSON.parse(readFileSync(new URL("../tests/pengaturan_uji.json", import.meta.url), "utf-8"));
+const pengaturan = timpa(structuredClone(pengaturanBerlaku), nilaiUji);
 const kolom = (jalur) => skema.kolom.find((k) => k.jalur === jalur);
 
 test("pengaturan yang berlaku sekarang sah menurut skema", () => {
+  assert.deepEqual(periksa(pengaturanBerlaku, skema), []);
+});
+
+test("nilai uji tetap (tests/pengaturan_uji.json) mencakup semua isian skema dan sah", () => {
+  for (const k of skema.kolom) assert.ok(ambil(nilaiUji, k.jalur).ada, `${k.jalur} belum dipatok di tests/pengaturan_uji.json`);
   assert.deepEqual(periksa(pengaturan, skema), []);
 });
 
 test("setiap isian skema punya nilai bawaan di pengaturan.json dan label yang jelas", () => {
   for (const k of skema.kolom) {
-    assert.ok(ambil(pengaturan, k.jalur).ada, `${k.jalur} tidak ada di pengaturan.json`);
+    assert.ok(ambil(pengaturanBerlaku, k.jalur).ada, `${k.jalur} tidak ada di pengaturan.json`);
     assert.ok(k.label && k.label.length > 3, `${k.jalur} tanpa label`);
     assert.ok(skema.kelompok.some((g) => g.kode === k.kelompok), `${k.jalur}: kelompok tidak dikenal`);
   }

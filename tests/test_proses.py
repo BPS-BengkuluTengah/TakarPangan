@@ -148,9 +148,11 @@ def test_mode_data_asli_tanpa_data_tidak_gagal_dan_tidak_memakai_data_contoh(tmp
     """Pengaturan sungguhan: selalu data asli. Bila berkas harga belum ada, pipeline tetap selesai tanpa mengarang angka."""
     import shutil
     from pipeline import konfigurasi
-    from tests.conftest import AKAR, HARI_INI
+    from tests.conftest import AKAR, HARI_INI, patok_nilai_uji
 
     shutil.copytree(AKAR / "config", tmp_path / "config")
+    p = tmp_path / "config/pengaturan.json"
+    p.write_text(json.dumps(patok_nilai_uji(json.loads(p.read_text(encoding="utf-8")))), encoding="utf-8")
     (tmp_path / "data/masuk/harga").mkdir(parents=True)
     konf = konfigurasi.muat(tmp_path, hari_ini=HARI_INI)
     assert konf.pengaturan["mode_demo"] == "tidak"
