@@ -9,7 +9,7 @@ from datetime import date, timedelta
 
 from pipeline import konfigurasi, masukan, pihps_harga, proses
 
-from .conftest import AKAR, HARI_INI
+from .conftest import AKAR, HARI_INI, patok_nilai_uji
 
 KOLOM = ["tanggal", "kode_wilayah", "indikator", "nilai", "satuan", "kode_varian", "kode_sumber"]
 
@@ -88,7 +88,7 @@ def test_dashboard_bengkulu_tengah_dengan_cadangan_provinsi_per_varian(tmp_path)
     (PIHPS) dengan penanda jelas. Kedua deret tidak disambung."""
     shutil.copytree(AKAR / "config", tmp_path / "config")
     p = tmp_path / "config/pengaturan.json"
-    d = json.loads(p.read_text(encoding="utf-8"))
+    d = patok_nilai_uji(json.loads(p.read_text(encoding="utf-8")))
     d["analisis"]["model_pohon"] = False
     p.write_text(json.dumps(d), encoding="utf-8")
     (tmp_path / "data/masuk/harga").mkdir(parents=True)

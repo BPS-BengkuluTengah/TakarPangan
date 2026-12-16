@@ -27,10 +27,10 @@ def seri_hari_kerja(fungsi, n_hari):
 
 
 def pengaturan_uji():
-    """Pengaturan sungguhan di config/ (horizon 30 hari, interval 80%)."""
-    from tests.conftest import AKAR
+    """Pengaturan di config/ dengan isian yang bisa diubah admin dipatok ke nilai uji (horizon 30 hari, interval 80%)."""
+    from tests.conftest import pengaturan_uji as dipatok
 
-    return json.loads((AKAR / "config/pengaturan.json").read_text(encoding="utf-8"))
+    return dipatok()
 
 
 # ---------------------------------------------------------------- metrik
