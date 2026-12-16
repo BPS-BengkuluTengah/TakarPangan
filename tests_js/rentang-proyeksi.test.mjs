@@ -16,3 +16,15 @@ test('hari ini memakai tanggal kalender dan tidak menyebut observasi sebagai pre
   assert.deepEqual(hargaHariIni(v,'2026-11-12','2026-11-11',(_,h)=> h===1?p:null),p);
   assert.equal(hargaHariIni(v,'2026-12-31','2026-11-11',()=>null),null);
 });
+test('varian yang belum dicatat hari ini memakai harga terakhir, bukan kosong', () => {
+  // Data terbaru semua varian 16 Des (asal proyeksi), varian ini terakhir dicatat 15 Des: proyeksi baru mulai 17 Des.
+  const v = {tanggal_aktual:'2026-12-15',harga_aktual:33000};
+  const kini = hargaHariIni(v,'2026-12-16','2026-12-16',()=>null);
+  assert.deepEqual(kini,{prediksi:33000,bawah:33000,atas:33000,terakhir:true,tanggal:'2026-12-15'});
+  // proyeksi tetap diutamakan bila hari ini sudah masuk jangkauannya
+  const p = {prediksi:34000,bawah:32000,atas:36000};
+  assert.deepEqual(hargaHariIni(v,'2026-12-17','2026-12-16',(_,h)=> h===1?p:null),p);
+  // harga terakhir yang terlalu lama tidak dipakai sebagai harga hari ini
+  assert.equal(hargaHariIni({tanggal_aktual:'2026-12-01',harga_aktual:33000},'2026-12-16','2026-12-16',()=>null),null);
+  assert.equal(hargaHariIni({tanggal_aktual:null,harga_aktual:null},'2026-12-16','2026-12-16',()=>null),null);
+});
