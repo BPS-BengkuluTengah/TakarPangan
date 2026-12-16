@@ -317,7 +317,9 @@ export async function pasangDasborInternal(wadah, meta) {
         <td class="angka k-no">${A.varian.indexOf(v) + 1}</td>
         <td class="dsb-nama" title="${esc(v.nama)} · cara perkiraan: ${esc(v.nama_model)}${v.sumber?.pengganti ? ` · ${esc(v.sumber.catatan || "")}` : ""}">${esc(singkat(v.nama))}${v.sumber?.pengganti ? '<sup class="dsb-prov">prov</sup>' : ""}</td>
         <td class="angka">${angkaRp(v.harga_aktual)}</td>
-        <td class="angka">${(() => { const kini = hargaHariIni(v, hariIni, A.dibuat_untuk, proy); return kini?.tercatat ? `${angkaRp(kini.prediksi)}<div class="dsb-interval">Harga tercatat</div>` : selRentang(kini); })()}</td>
+        <td class="angka">${(() => { const kini = hargaHariIni(v, hariIni, A.dibuat_untuk, proy); return kini?.tercatat ? `${angkaRp(kini.prediksi)}<div class="dsb-interval">Harga tercatat</div>`
+          : kini?.terakhir ? `<span title="Harga hari ini belum dicatat. Dipakai harga terakhir tanggal ${esc(tgl(kini.tanggal))}.">${angkaRp(kini.prediksi)}<div class="dsb-interval">Harga terakhir ${esc(tglPendek(kini.tanggal))}</div></span>`
+          : selRentang(kini); })()}</td>
         ${kolomH.map((h) => { const q = proy(v, h); return `<td class="angka${h === S.h ? " dipilih" : ""}">${selRentang(q)}</td>`; }).join("")}
         <td class="angka dsb-rentang">${!p ? "–" : Math.round(p.bawah) === Math.round(p.atas) ? `<span>tetap</span> ${angkaRp(p.bawah)}` : `${angkaRp(p.bawah)}<span>–</span>${angkaRp(p.atas)}`}</td>
         <td class="angka"><span class="dsb-ubah-sel"><span class="dsb-ubah-batang ${kelasUbah(x)}" style="--lebar:${lebar.toFixed(1)}%"></span><b class="dsb-ubah ${kelasUbah(x)}">${persen(x, 1, true)}</b></span></td>
@@ -343,7 +345,7 @@ export async function pasangDasborInternal(wadah, meta) {
       const pp = proy(v, S.h);
       const kini = hargaHariIni(v, hariIni, A.dibuat_untuk, proy);
       const o = { kode: v.kode, varian: v.nama, kelompok: v.kelompok, satuan: v.satuan, tanggal_harga: v.tanggal_aktual, harga_aktual: v.harga_aktual,
-        tanggal_hari_ini: hariIni, jenis_harga_hari_ini: kini ? (kini.tercatat ? "tercatat" : "proyeksi") : "belum_tersedia", prediksi_hari_ini: kini?.prediksi, bawah_hari_ini: kini?.bawah, atas_hari_ini: kini?.atas,
+        tanggal_hari_ini: hariIni, jenis_harga_hari_ini: kini ? (kini.tercatat ? "tercatat" : kini.terakhir ? "harga_terakhir" : "proyeksi") : "belum_tersedia", prediksi_hari_ini: kini?.prediksi, bawah_hari_ini: kini?.bawah, atas_hari_ini: kini?.atas,
         tanggal_pilihan: S.tanggal, prediksi_pilihan: pp?.prediksi, bawah_pilihan: pp?.bawah, atas_pilihan: pp?.atas, perubahan_pilihan_persen: pp?.perubahan_persen,
         cara_prakiraan: v.nama_model, status_validasi: v.status, keyakinan_persen: skor(v),
         smape_uji_akhir: v.holdout?.smape, cakupan_uji_akhir: v.holdout?.cakupan_persen, ...kolomTrustCabai(v.trust_cabai) };
