@@ -3,7 +3,7 @@
   "wilayah_target": "1709",
   "wilayah_cadangan": "17",
   "mode_demo": "tidak",
-  "hari_pencatatan": [0, 1, 2, 3, 4, 5, 6],
+  "hari_pencatatan": [0, 1, 2, 3, 4],
   "jam_batas_tepat_waktu": 20,
   "jendela_hari_raya": {"sebelum": 14, "sesudah": 3},
   "analisis": {
@@ -22,7 +22,7 @@
     "toleransi_konfirmasi_persen": 10,
     "selisih_rekonsiliasi_persen": 15,
     "jendela_evaluasi_ketepatan_hari": 90,
-    "sumber_resmi": ["BD-SP2KP", "BD-PIHPS", "BD-BAPANAS", "BPS-HRG", "PMD-DISDAG"],
+    "sumber_resmi": ["BD-SP2KP", "BD-PIHPS", "BPS-HRG", "PMD-DISDAG"],
     "beku": {
       "aktif": true,
       "min_hari": {"volatil": 14, "protein": 30, "pokok": 30, "pabrikan": 30},
