@@ -289,6 +289,48 @@ def model_hari_raya(y: np.ndarray, asal: date, h: int, k: dict) -> np.ndarray:
     return np.array([y[-1] * faktor(asal + timedelta(days=j)) / f_asal for j in range(1, h + 1)])
 
 
+def model_dinamis_musiman(y: np.ndarray, asal: date, h: int, k: dict) -> np.ndarray:
+    """Gabungan transparan point-in-time: Damped Holt (tren melandai) + profil hari raya + ritme mingguan ringan.
+
+    Dirancang untuk komoditas yang terbukti berfluktuasi (Opsi A) agar proyeksi menangkap arah tren dan
+    lonjakan menjelang hari raya secara terukur tanpa ekstrapolasi liar.
+    """
+    p = parameter_holt(y)
+    if p is not None:
+        _, _, phi, level, tren = p
+        phi_eff = min(phi, 0.90)
+        langkah = np.cumsum(phi_eff ** np.arange(1, h + 1))
+        pred_holt = np.exp(level + langkah * tren)
+    else:
+        pred_holt = np.full(h, float(y[-1]))
+
+    # Komponen hari raya secara point-in-time (hanya memakai data <= asal)
+    profil = k.get("profil", {})
+    acara = k.get("acara", [])
+    sebelum, sesudah = k.get("sebelum", 14), k.get("sesudah", 3)
+    if k.get("_seri") is not None:
+        seri = k["_seri"]
+        n = min(seri.n, seri.indeks(asal) + 1)
+        profil = profil_hari_raya(SeriHarian(seri.tanggal[:n], seri.nilai[:n]), acara, sebelum, sesudah) or {}
+
+    if profil:
+        def faktor(tgl: date) -> float:
+            o = offset_hari_raya(tgl, acara, sebelum, sesudah)
+            return float(np.clip(profil.get(o[0], 1.0), 0.80, 1.30)) if o else 1.0
+
+        f_asal = faktor(asal)
+        rasio_hr = np.array([faktor(asal + timedelta(days=j)) / f_asal for j in range(1, h + 1)])
+        pred = pred_holt * rasio_hr
+    else:
+        pred = pred_holt.copy()
+
+    # Ritme mingguan ringan (bobot 20%) bila riwayat >= 14 hari agar pola pasar pekan tetap terbaca
+    if len(y) >= 14:
+        s7 = model_naif_musiman7(y, asal, h, k)
+        pred = 0.80 * pred + 0.20 * s7
+    return pred
+
+
 def _model_ml(jenis: str) -> Callable:
     def prakira(y: np.ndarray, asal: date, h: int, konteks: dict) -> np.ndarray:
         p = model_ml.prediksi_direct(y, asal, h, jenis, konteks.get("acara"), konteks.get("_fitur"))
@@ -314,6 +356,7 @@ MODEL: dict[str, Callable] = {
     "holt_redam": model_holt_redam,
     "ses": model_ses,
     "hari_raya": model_hari_raya,
+    "dinamis_musiman": model_dinamis_musiman,
     "musiman_kalender": partial(musiman.prediksi, tahap="kalender"),
     "musiman_regional": partial(musiman.prediksi, tahap="regional"),
     "musiman_cuaca": musiman.prediksi,
@@ -330,6 +373,7 @@ NAMA_MODEL = {
     "holt_redam": "Tren melandai (Damped Holt)",
     "ses": "Penghalusan eksponensial (SES)",
     "hari_raya": "Harga terakhir ditambah pola hari raya sebelumnya",
+    "dinamis_musiman": "Tren melandai & pola hari raya (Damped Holt + Musiman)",
     "musiman_kalender": "Ridge kalender tahunan dan per jenis hari raya",
     "musiman_regional": "Ridge kalender, cuaca, dan spread wilayah pembanding",
     "musiman_cuaca": "Ridge musiman tahunan, hari raya, dan cuaca historis",
@@ -339,10 +383,10 @@ NAMA_MODEL = {
     "ensemble": "Gabungan cara statistik dan machine learning (Dynamic Ensemble)",
 }
 
-MODEL_BASELINE = {"naif", "naif_musiman7", "rata7", "holt_redam", "ses", "hari_raya"}
+MODEL_BASELINE = {"naif", "naif_musiman7", "rata7", "holt_redam", "ses", "hari_raya", "dinamis_musiman"}
 MODEL_ML = ("musiman_kalender", "musiman_cuaca", "musiman_regional", "ml_challenger", "ml_hgb", "ml_rf")
 MODEL_CHALLENGER = set(MODEL_ML) | {"ensemble"}
-URUT_BASELINE = ("naif", "naif_musiman7", "rata7", "ses", "holt_redam", "hari_raya")  # urutan kesederhanaan bila seri
+URUT_BASELINE = ("naif", "naif_musiman7", "rata7", "ses", "holt_redam", "hari_raya", "dinamis_musiman")  # urutan kesederhanaan bila seri
 # Kandidat per kelas volatilitas (laporan: "Alur Pemilihan Model Berdasarkan Volatilitas").
 KANDIDAT_KELAS = {
     "rendah": URUT_BASELINE + ("musiman_kalender", "musiman_cuaca", "musiman_regional", "ml_challenger",),
@@ -1405,6 +1449,43 @@ def analisis_varian(seri: SeriHarian, kelompok: str, acara: list[Acara], pengatu
                         rekomendasi = "ensemble"
                     catatan.append(f"Dynamic Ensemble {'diterima' if rekomendasi == 'ensemble' else 'belum lolos validasi beberapa periode'}: {round(w * 100)}% '{baseline_champion}' + {round((1 - w) * 100)}% "
                                    f"'{ml_terbaik}' memperbaiki sMAPE {perbaikan_ens:.1f}% (target >= 2%).")
+
+        # 4. Opsi A (seri terbukti berfluktuasi secara pola): bila seluruh kandidat gagal melampaui gerbang ketat
+        # sehingga rekomendasi jatuh ke 'naif', pilih model dinamis terbaik (non-datar) yang selisih sMAPE-nya
+        # masih dalam toleransi wajar terhadap naif (<= +2% relatif atau <= +0,5 poin persentase) dan bias terkendali.
+        # Untuk rezim_stabil (atau bila seleksi_pola tidak diberikan), 'naif' tetap dipertahankan apa adanya.
+        if rekomendasi == "naif" and seri_berfluktuasi and naif_bt is not None and len(y_akhir) >= 14:
+            kandidat_dinamis = (
+                "dinamis_musiman", "holt_redam", "hari_raya", "naif_musiman7",
+                "musiman_kalender", "musiman_cuaca", "musiman_regional",
+                "ml_challenger", "ml_hgb", "ml_rf", "ensemble",
+            )
+            sm_naif = naif_bt.metrik["smape"]
+            batas_bias_a = 3.0 if kelas == "rendah" else 5.0
+            batas_smape_a = max(sm_naif * 1.02, sm_naif + 0.5)
+            calon_dinamis = []
+            asal_uji = seri.tanggal[-1]
+            for m in kandidat_dinamis:
+                if m not in hasil_bt:
+                    continue
+                bt_m = hasil_bt[m]
+                sm_m = bt_m.metrik["smape"]
+                bias_m = abs(bt_m.metrik.get("bias_persen", 0.0))
+                if sm_m <= batas_smape_a + 1e-9 and bias_m <= batas_bias_a:
+                    try:
+                        f_cek = MODEL[m](y_akhir, asal_uji, horizon, konteks)
+                        if float(np.std(f_cek)) > 1e-3:
+                            calon_dinamis.append((sm_m, m))
+                    except Exception:  # noqa: BLE001
+                        continue
+            if calon_dinamis:
+                sm_terbaik, m_din = min(calon_dinamis, key=lambda x: x[0])
+                rekomendasi = m_din
+                catatan.append(
+                    f"Opsi A (seri berfluktuasi): memilih model dinamis '{m_din}' "
+                    f"(sMAPE {sm_terbaik:.2f}% vs naif {sm_naif:.2f}%, dalam toleransi <= 2% / 0,5 poin) "
+                    f"agar proyeksi menampilkan arah gerak tren dan musiman."
+                )
 
     # Persetujuan manusia: model baseline (naif) selalu boleh; model lain perlu disetujui bila diwajibkan.
     if rekomendasi is None:

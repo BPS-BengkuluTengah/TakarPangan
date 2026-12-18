@@ -127,3 +127,34 @@ def test_masukan_sigahada_dan_kanonikalisasi_jalur(tmp_path, konf):
     assert len(hasil.observasi) == 1
     assert hasil.observasi[0].kode_sumber == "BD-SIGAHADA"
     assert hasil.observasi[0].harga == 78000.0
+
+
+def test_model_dinamis_musiman_dan_opsi_a(konf):
+    # Buat seri berfluktuasi 300 hari yang tidak datar
+    n = 300
+    tgl = [date(2026, 1, 1) + timedelta(days=i) for i in range(n)]
+    nilai = np.array([50000.0 + 3000.0 * np.sin(i / 4.0) + 15.0 * i for i in range(n)], dtype=float)
+    seri = analisis.SeriHarian(tgl, nilai)
+    p = dict(konf.pengaturan)
+    p["analisis"] = {**p["analisis"], "model_pohon": False}
+
+    # Uji model_dinamis_musiman menghasilkan kurva dinamis (tidak datar)
+    pred = analisis.model_dinamis_musiman(nilai, tgl[-1], 30, {"acara": [], "_seri": seri})
+    assert len(pred) == 30 and float(np.std(pred)) > 1.0
+
+    # Opsi A aktif pada seri berfluktuasi -> memilih model non-naif dengan kurva dinamis
+    hv_fluk = analisis.analisis_varian(
+        seri, "volatil", [], p,
+        seleksi_pola={"status_rezim": "multi_sumber_berfluktuasi"},
+    )
+    assert hv_fluk.model_terpilih != "naif"
+    assert float(np.std([x["prediksi"] for x in hv_fluk.proyeksi])) > 0.0
+
+    # Pada rezim_stabil dengan harga tetap -> tetap memilih naif (tidak dipaksa dinamis)
+    seri_datar = analisis.SeriHarian(tgl, np.full(n, 20000.0))
+    hv_stab = analisis.analisis_varian(
+        seri_datar, "pokok", [], p,
+        seleksi_pola={"status_rezim": "rezim_stabil"},
+    )
+    assert hv_stab.model_terpilih == "naif"
+    assert float(np.std([x["prediksi"] for x in hv_stab.proyeksi])) == 0.0
