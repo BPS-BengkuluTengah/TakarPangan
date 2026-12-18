@@ -1,6 +1,22 @@
 {
- "diperbarui": "2026-12-17T07:11:48+07:00",
+ "diperbarui": "2026-12-18T07:12:09+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-18",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Laporan harian tidak memuat berita spesifik mengenai Kabupaten Bengkulu Tengah, melainkan berfokus pada wilayah Kota Bengkulu. Di Kota Bengkulu, harga daging sapi segar di Pasar Minggu dilaporkan mengalami kenaikan hingga menembus Rp150 ribu per kilogram, meski informasi detailnya terbatas. Sementara itu, Disperdagrin Kota Bengkulu menggelar operasi pasar bahan kebutuhan pokok di Kecamatan Selebar dan Singaran Pati untuk menjaga stabilitas harga menjelang akhir tahun. Perkembangan harga daging sapi dan pasokan bahan kebutuhan pokok perlu terus dipantau.",
+   "poin": [
+    "Tidak ada pemberitaan yang secara khusus menyebutkan wilayah Kabupaten Bengkulu Tengah.",
+    "Harga daging sapi segar di Pasar Minggu Kota Bengkulu naik hingga mencapai Rp150 ribu per kilogram (detail berita terbatas).",
+    "Disperdagrin Kota Bengkulu mengadakan operasi pasar kebutuhan pokok di Kecamatan Selebar dan Singaran Pati pada 18 Desember 2026 untuk stabilitas harga."
+   ],
+   "perlu_dipantau": [
+    "Perkembangan harga komoditas daging sapi segar.",
+    "Ketersediaan pasokan dan stabilitas harga bahan kebutuhan pokok menjelang akhir tahun."
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2026-12-17",
    "metode": "ekstraktif",
@@ -373,25 +389,90 @@
     "Perkembangan dan dampak masalah proyek pasar terhadap sarana perdagangan di Bengkulu Tengah."
    ],
    "kalimat_dibuang": 0
-  },
-  {
-   "tanggal": "2026-11-18",
-   "metode": "ai",
-   "penyedia": "openrouter",
-   "ringkas": "Harga cabai merah di Pasar Panorama, Kota Bengkulu turun menjadi Rp60 ribu per kg, lebih rendah dari harga pasar sebelumnya. Berbagai laporan menyebutkan peningkatan harga cabai hingga Rp100 ribu per kg di berbagai wilayah Bengkulu, dengan dampak harga yang tidak jelas atau naik. Pasokan cabai tidak secara eksplisit diatur, tetapi operasi pasar dilakukan untuk mengatasi lonjakan harga. Perlu dipantau perubahan harga cabai dan ketersediaan pasokan di pasar.",
-   "poin": [
-    "Harga cabai merah turun di Pasar Panorama, Kota Bengkulu",
-    "Harga cabai di berbagai wilayah Bengkulu naik hingga Rp100 ribu per kg",
-    "Dampak harga tidak jelas pada beberapa laporan"
-   ],
-   "perlu_dipantau": [
-    "peningkatan harga cabai",
-    "ketersediaan pasokan di pasar"
-   ],
-   "kalimat_dibuang": 0
   }
  ],
  "berita": [
+  {
+   "id": "f3abdcd611e1",
+   "url": "https://www.teropongpublik.co.id/disperdagrin-kota-bengkulu-gelar-operasi-pasar-di-dua-kecamatan-ini-lokasi-dan-komoditasnya",
+   "judul": "Disperdagrin Kota Bengkulu Gelar Operasi Pasar di Dua Kecamatan, Ini Lokasi dan Komoditasnya",
+   "sumber": "teropongpublik.co.id",
+   "tanggal": "2026-12-17",
+   "diakses": "2026-12-18T07:12:09+07:00",
+   "via": [
+    "google_berita",
+    "tavily"
+   ],
+   "relevansi": "sedang",
+   "skor": 7,
+   "wilayah": {
+    "target": false,
+    "pembanding": [
+     "kota bengkulu"
+    ],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Beras",
+    "Telur Ayam",
+    "Bawang Merah",
+    "Bawang Putih",
+    "Cabai Merah",
+    "Minyak Goreng",
+    "Gula Pasir"
+   ],
+   "tag": [
+    "harga_naik",
+    "intervensi"
+   ],
+   "isi_terbaca": true,
+   "catatan_baca": "",
+   "panjang_teks": 4404,
+   "sidik_sha256": "2cf7fbec145618c442de8e8b743c9bd532d20ad8ac841e1e88f3e5a2d099ded0",
+   "kutipan": "Disperdagrin Kota Bengkulu Gelar Operasi Pasar di Dua Kecamatan, Ini Lokasi dan Komoditasnya",
+   "ringkasan": "Disperdagrin Kota Bengkulu menggelar operasi pasar di Kecamatan Selebar dan Singaran Pati pada 18 Desember 2026. Program ini bertujuan membantu masyarakat mendapatkan bahan kebutuhan pokok dengan harga lebih terjangkau sekaligus menjaga stabilitas harga menjelang akhir tahun.",
+   "metode_ringkas": "ai",
+   "dampak_harga": "stabil",
+   "tindak_lanjut": true,
+   "harga": [],
+   "baru": true,
+   "penyedia_ai": "gemini"
+  },
+  {
+   "id": "0ef14e7b35a1",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObDVtWXJwSGhtYWxJYUlMUG9BeC1CMDAyR3ZZd1Vab3ZDQlpMU3VpVjF3cEZhNGsyVU5oWGhkbFJSdGo2UWwtd3pvZVF5ek12bnpTYWQ4WTZyZDZqVDRHbEVUWEFtd19uU2ZnenpyTFkwYjNWbDZaQ2daWWJEMkF6RDlEZDdxNTVUSVc0S2RRRkVVQkwwUWFuSUVpakZveUdZV3ZCZjlRbklHbXc2RGpSaDJrQU9uLVktWHRkS1pSQXI?oc=5",
+   "judul": "Harga Daging Sapi Segar di Pasar Minggu Bengkulu Tembus Rp150 Ribu per Kilogram",
+   "sumber": "RRI.co.id",
+   "tanggal": "2026-12-17",
+   "diakses": "2026-12-18T07:12:09+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Daging Sapi"
+   ],
+   "tag": [
+    "harga_naik"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "naik",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
   {
    "id": "3c1076842566",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX1hxajdvYzRndzBoVk1wVGRONC1uRWNxbnhVQTJ5TkJlN2h6NElBemZpcnpHMTRRSEFVNDM0eWtGZXNsM1RWTW9aUkJMWDNNbFlrYjRBenNoMlJ0QklodW15TVFfUXhPcFBtX1pCYVF2VUlmS1pBRjZGZGxLT2s5VHZBbTY0OXdwSDMxMnFFVGpQQ1BwY01Wem1jR3hwa2tXQXYxQU9FbWZsVHdCd1loLTA3RWtJSXlnakJSODVfN1ZORU5iNzZYbGhxVzZhMGV4R3JUb1lHR1E?oc=5",
@@ -6311,170 +6392,18 @@
    ],
    "baru": false,
    "penyedia_ai": "gemini"
-  },
-  {
-   "id": "039790dd096f",
-   "url": "https://bengkulu.antaranews.com/berita/482285/pedagang-sebut-kemarau-diduga-pengaruhi-kenaikan-harga-beras-di-bengkulu",
-   "judul": "Pedagang sebut kemarau diduga pengaruhi kenaikan harga beras di Bengkulu - ANTARA News Bengkulu",
-   "sumber": "bengkulu.antaranews.com",
-   "tanggal": "2026-10-18",
-   "diakses": "2026-10-21T07:13:17+07:00",
-   "via": [
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 7,
-   "wilayah": {
-    "target": false,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Cabai Merah"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun",
-    "cuaca"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 7897,
-   "sidik_sha256": "359e4c54a46d09a9f56293e9926f2ef9bf0253bd08d59e2e2e03eebd2aa31d77",
-   "kutipan": "Untuk beras program Stabilisasi Pasokan dan Harga Pangan (SPHP), Yobi menyebut harga di tingkat pedagang berkisar Rp60.000 hingga Rp65.000 per kemasan lima kilogram. Kenaikan harga turut mempengaruhi pola belanja masyara",
-   "ringkasan": "Pedagang di Kota Bengkulu menduga musim kemarau menjadi pemicu kenaikan harga beras di pasaran. Kenaikan harga tersebut juga dilaporkan terjadi pada komoditas pangan lainnya seperti ayam dan cabai.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "naik",
-   "tindak_lanjut": true,
-   "harga": [],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "60b465f7de65",
-   "url": "https://rri.co.id/bengkulu/regional/2820420/harga-ayam-potong-di-bengkulu-tengah-naik-jadi-rp45-ribu-per-kilogram",
-   "judul": "Harga Ayam Potong di Bengkulu tengah Naik Jadi Rp45 Ribu per Kilogram - RRI.co.id",
-   "sumber": "rri.co.id",
-   "tanggal": "2026-10-18",
-   "diakses": "2026-10-21T07:13:17+07:00",
-   "via": [
-    "tavily"
-   ],
-   "relevansi": "tinggi",
-   "skor": 7,
-   "wilayah": {
-    "target": true,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Daging Ayam"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 4204,
-   "sidik_sha256": "263e6c2abb50e2515e3fd9f813b11963043278716664a22e0e555ac96e68033d",
-   "kutipan": "RRI.CO.ID, Bengkulu - Harga ayam potong di Kabupaten Bengkulu Tengah mengalami kenaikan dalam sepekan terakhir, dari Rp38 ribu menjadi Rp45 ribu per kilogram. Kenaikan ini menambah beban belanja masyarakat di tengah meni",
-   "ringkasan": "Harga ayam potong di Kabupaten Bengkulu Tengah mengalami kenaikan dalam sepekan terakhir. Kenaikan tersebut menyebabkan harga ayam potong mencapai Rp45 ribu per kilogram.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "naik",
-   "tindak_lanjut": true,
-   "harga": [
-    {
-     "komoditas": "Daging Ayam",
-     "kode_komoditas": "DAY",
-     "kode_varian": null,
-     "nilai": 45000,
-     "satuan": "kg",
-     "peran_wilayah": "target",
-     "pasar": null,
-     "arah": "naik",
-     "bukti": "# Harga Ayam Potong di Bengkulu tengah Naik Jadi Rp45 Ribu per Kilogram",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "pasar",
-      "lingkup": "bengkulu tengah",
-      "komoditas_cocok": true,
-      "alasan": "Harga pasar ayam potong terkini di Kabupaten Bengkulu Tengah.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-21"
-     }
-    },
-    {
-     "komoditas": "Daging Ayam",
-     "kode_komoditas": "DAY",
-     "kode_varian": null,
-     "nilai": 40000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "turun",
-     "bukti": "Pedagang berharap harga ayam potong dapat kembali turun ke kisaran Rp40 ribu per kilogram agar lebih terjangkau bagi konsumen.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "bukan_harga",
-      "lingkup": "bengkulu tengah",
-      "komoditas_cocok": true,
-      "alasan": "Merupakan harga harapan pedagang bukan harga transaksi saat ini.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-21"
-     }
-    }
-   ],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "b5ffdfba04b0",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQzhvZ2tmMjg1SF9GMW13b21FQUNGZnpMazNVLW1WaHM5SEZRVl9lSjhBOHIxd18xSUdyQjhvbGFadm9QeEhfeThiRXQyRDhlVDBZNGt5OENLbFZYSUFvS1JId29xaTd1NkIxdDFxUVJZdUxseHBucGdVQl9pWUdtdlk5XzdpSm9EY3d0aWpkaw?oc=5",
-   "judul": "Harga Cabai Merah di Bengkulu Masih Tinggi",
-   "sumber": "RRI.co.id",
-   "tanggal": "2026-10-18",
-   "diakses": "2026-10-20T07:10:58+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 5,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Cabai Merah"
-   ],
-   "tag": [],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
   }
  ],
  "statistik": {
-  "hasil_pencarian": 312,
-  "setelah_duplikat": 272,
-  "berita_baru": 0,
-  "total_arsip": 98,
+  "hasil_pencarian": 308,
+  "setelah_duplikat": 252,
+  "berita_baru": 2,
+  "total_arsip": 97,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
-  "isi_tidak_terbaca": 0,
-  "penyedia_ai": "",
-  "model_ai": ""
+  "isi_tidak_terbaca": 1,
+  "penyedia_ai": "gemini",
+  "model_ai": "gemini-3.8-flash"
  },
  "galat": []
 }
