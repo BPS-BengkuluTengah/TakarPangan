@@ -1462,7 +1462,12 @@ def analisis_varian(seri: SeriHarian, kelompok: str, acara: list[Acara], pengatu
             )
             sm_naif = naif_bt.metrik["smape"]
             batas_bias_a = 3.0 if kelas == "rendah" else 5.0
-            batas_smape_a = max(sm_naif * 1.02, sm_naif + 0.5)
+            if kelas == "tinggi":
+                # Komoditas volatilitas tinggi (cabai, bawang merah): toleransi <= +1,5 poin / +12% relatif
+                # dengan pagar keras tetap di bawah ambang sMAPE kelas tinggi (15%) dan bias <= 5%.
+                batas_smape_a = min(AMBANG_SMAPE_KELAS["tinggi"], max(sm_naif * 1.12, sm_naif + 1.5))
+            else:
+                batas_smape_a = max(sm_naif * 1.02, sm_naif + 0.5)
             calon_dinamis = []
             asal_uji = seri.tanggal[-1]
             for m in kandidat_dinamis:
