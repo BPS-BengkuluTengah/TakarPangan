@@ -24,7 +24,7 @@ from . import (VERSI, agregasi, analisis, analitik, demo, proyeksi_acara, proyek
 from .konfigurasi import Konfigurasi
 from . import firebase as modul_firebase
 from . import firestore_sinkron
-from . import berita, sumber_harian, kebijakan_model, trust_cabai
+from . import berita, sumber_harian, kebijakan_model, trust_cabai, pola_sumber
 from . import ews as modul_ews
 from . import tata_data
 from . import konektor_resmi
@@ -59,8 +59,8 @@ def _nilai_list(arr: np.ndarray, pembulatan: int = 0) -> list:
     return [None if np.isnan(x) else round(float(x), pembulatan) for x in arr]
 
 
-LABEL_SUMBER = {"BD-SP2KP": "SP2KP Kemendag", "BD-PIHPS": "PIHPS Bank Indonesia", "BPS-HRG": "Survei harga BPS",
-                "PSR-ENUM": "Pencatatan petugas pasar", "PMD-DISDAG": "Dinas Perdagangan"}
+LABEL_SUMBER = {"BD-SP2KP": "SP2KP Kemendag", "BD-PIHPS": "PIHPS Bank Indonesia", "BD-SIGAHADA": "SIGAHADA Kota Bengkulu",
+                "BPS-HRG": "Survei harga BPS", "PSR-ENUM": "Pencatatan petugas pasar", "PMD-DISDAG": "Dinas Perdagangan"}
 
 
 def pilih_wilayah_seri(harian: dict, kode: str, target: str, cadangan: str | None, tanggal_data: date | None,
@@ -238,7 +238,17 @@ def jalankan(konf: Konfigurasi, keluaran: Path, mode_demo: str | None = None, si
                   pilih_wilayah_seri(harian, v.kode, target, cadangan, tanggal_data, minimal_hari))
         if w_seri is None:
             continue
+        meta_pola: dict = {}
         harga_model = riwayat_resmi if riwayat_resmi and not pakai_demo else harian[(w_seri, v.kode)]
+        if not pakai_demo and boleh:
+            seri_sumber = pola_sumber.kumpulkan_seri_per_sumber(
+                hasil_qc.observasi, v.kode, target, cadangan, konf.hari_ini)
+            deret_pola, meta_pola = pola_sumber.seleksi_sumber_pola(
+                seri_sumber, konf.hari_ini, target_wilayah=target,
+                maks_umur_hari=max(int(aturan_model['maks_umur_hari']), 14),
+                minimal_hari=int(aturan_model['minimal_hari_sumber']))
+            if deret_pola and meta_pola.get("status_rezim") != "rezim_stabil":
+                harga_model = deret_pola
         seri = analisis.bentuk_seri(harga_model, akhir=tanggal_data)
         pembanding_model, asal_regional = {}, {}
         for w in konf.wilayah:
@@ -253,7 +263,8 @@ def jalankan(konf: Konfigurasi, keluaran: Path, mode_demo: str | None = None, si
             model_disetujui=persetujuan.get(v.kode, {}).get("model"), wajib_persetujuan=wajib_setuju, kode=v.kode,
             libur_pasar=hasil_qc.libur, cuaca=cuaca_wilayah.get(w_seri, {}), kalender=konf.kalender,
             regional=pembanding_model, kebijakan=aturan_model, boleh_training=boleh,
-            kriteria_cabai=aturan_cabai if not pakai_demo and boleh else None, hari_penilaian=konf.hari_ini)
+            kriteria_cabai=aturan_cabai if not pakai_demo and boleh else None, hari_penilaian=konf.hari_ini,
+            seleksi_pola=meta_pola)
         observasi_asal = ([o for o in dipakai if o.kode_sumber == asal_model.get('kode_sumber')]
                            if riwayat_resmi and not pakai_demo else dipakai)
         hv.sumber_seri = keterangan_sumber(konf, observasi_asal, w_seri, v.kode, tanggal_data)
@@ -519,6 +530,7 @@ def publikasikan(konf, keluaran, pakai_demo, hasil_masuk, hasil_qc, harian, hari
             "deviasi_persen": round((terakhir / base - 1) * 100, 2) if terakhir and base else None,
             "perubahan": hv.perubahan, "harga_acuan": hv.harga_acuan, "proyeksi_h7": h7, "model": hv.model_terpilih,
             "sinyal": sinyal_aktif_per_varian.get(kode), "sumber": hv.sumber_seri,
+            "seleksi_pola": hv.seleksi_pola or None,
         })
 
     # ---------- sinyal.json
@@ -585,7 +597,7 @@ def publikasikan(konf, keluaran, pakai_demo, hasil_masuk, hasil_qc, harian, hari
             "persetujuan": {k: v for k, v in data_kinerja.get("persetujuan", {}).get(kode, {}).items() if k != "riwayat"},
             "segmen": hv.segmen,
             "holdout": hv.holdout, "validasi": hv.validasi, "diagnostik": hv.diagnostik,
-            "trust_cabai": hv.trust_cabai or None,
+            "trust_cabai": hv.trust_cabai or None, "seleksi_pola": hv.seleksi_pola or None,
             "kelengkapan_persen": hv.kelengkapan_persen, "jumlah_obs": hv.jumlah_obs,
         }
         if m:
@@ -615,6 +627,11 @@ def publikasikan(konf, keluaran, pakai_demo, hasil_masuk, hasil_qc, harian, hari
         "model_dipakai": Counter(hv.model_terpilih for hv in hasil_varian.values() if hv.model_terpilih),
         "varian_valid": sum(1 for hv in hasil_varian.values() if hv.validasi.get("status") == "valid"),
         "varian_eksperimen": sum(1 for hv in hasil_varian.values() if hv.validasi.get("status") != "valid"),
+        "seleksi_pola": {
+            "rezim": Counter((hv.seleksi_pola or {}).get("status_rezim", "tidak_dinilai") for hv in hasil_varian.values()),
+            "sumber_terpilih": Counter((hv.seleksi_pola or {}).get("sumber_terpilih", "-") for hv in hasil_varian.values()),
+            "sigahada_tersedia": any(((hv.seleksi_pola or {}).get("status_sigahada") or {}).get("tersedia") for hv in hasil_varian.values()),
+        },
     }
     sm, porsi = ringkasan_model["smape_median"], ringkasan_model["porsi_cakupan_persen"]
     ringkasan_model["target_smape_tercapai"] = None if sm is None else sm < tk.get("smape_median_maks_persen", 5)
@@ -769,6 +786,7 @@ def publikasikan(konf, keluaran, pakai_demo, hasil_masuk, hasil_qc, harian, hari
         "prioritas": [s["id"] for s in aktif[:8]],
         # Inflasi resmi BPS (Provinsi Bengkulu dan kota IHK); null bila deretnya belum pernah diambil (python -m pipeline ambil-bps).
         "inflasi_bps": konektor_bps.ringkas_untuk_situs(data_bps),
+        "seleksi_pola": ringkasan_model["seleksi_pola"],
     }
     _tulis_json(keluaran / "ringkasan.json", ringkasan)
 

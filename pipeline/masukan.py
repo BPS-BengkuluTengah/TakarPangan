@@ -315,7 +315,8 @@ def baca_berkas_harga(path: Path, relatif: str, konf: Konfigurasi, hasil: HasilM
             harga_asli = parse_harga(mentah_harga)
             satuan_asli = str(_nilai(baris, peta, "satuan") or varian.satuan).strip().lower()
             harga = harga_asli * faktor_konversi(satuan_asli, varian.satuan)
-            kode_sumber = str(_nilai(baris, peta, "kode_sumber") or "PSR-ENUM").strip().upper()
+            kode_sumber_bawaan = "BD-SIGAHADA" if path.name.lower().startswith("sigahada") else "PSR-ENUM"
+            kode_sumber = str(_nilai(baris, peta, "kode_sumber") or kode_sumber_bawaan).strip().upper()
             if kode_sumber not in konf.sumber:
                 raise ValueError(f"kode_sumber tidak dikenal: {kode_sumber}")
         except ValueError as e:
@@ -389,12 +390,34 @@ def baca_berkas_konteks(path: Path, relatif: str, konf: Konfigurasi, hasil: Hasi
         batch.diterima += 1
 
 
+def _jalur_aman(path: Path, akar: Path) -> bool:
+    """Pastikan jalur berkas yang dibaca tetap berada di dalam direktori akar (path canonicalization)."""
+    try:
+        path.resolve().relative_to(akar.resolve())
+        return True
+    except ValueError:
+        return False
+
+
 def _daftar_berkas(folder: Path) -> list[Path]:
     if not folder.exists():
         return []
+    akar = folder.resolve()
     return sorted(
         p for p in folder.rglob("*")
-        if p.is_file() and p.suffix.lower() in (".csv", ".xlsx", ".xlsm") and not p.name.startswith(("~$", "."))
+        if p.is_file() and _jalur_aman(p, akar) and p.suffix.lower() in (".csv", ".xlsx", ".xlsm") and not p.name.startswith(("~$", "."))
+    )
+
+
+def daftar_berkas_sigahada(folder_masuk: Path) -> list[Path]:
+    """Kembalikan berkas CSV/Excel Sigahada yang valid di data/masuk/harga/sigahada_*.csv (fallback kosong bila belum ada)."""
+    folder_harga = folder_masuk / "harga"
+    if not folder_harga.exists():
+        return []
+    akar = folder_harga.resolve()
+    return sorted(
+        p for p in folder_harga.rglob("sigahada_*")
+        if p.is_file() and _jalur_aman(p, akar) and p.suffix.lower() in (".csv", ".xlsx", ".xlsm") and not p.name.startswith(("~$", "."))
     )
 
 

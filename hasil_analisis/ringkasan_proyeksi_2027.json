@@ -1,0 +1,835 @@
+{
+  "sigahada_tersedia": false,
+  "varian": [
+    {
+      "kode": "BRS01",
+      "nama": "Beras Kualitas Bawah I",
+      "satuan": "kg",
+      "sp2kp": null,
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 15850,
+        "natal_2026": {
+          "prediksi": 15880,
+          "bawah": 15578,
+          "atas": 16187,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 15846,
+          "bawah": 15181,
+          "atas": 16541,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.4
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/BRS01_beras_kualitas_bawah_i.png"
+    },
+    {
+      "kode": "BRS02",
+      "nama": "Beras Kualitas Bawah II",
+      "satuan": "kg",
+      "sp2kp": null,
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 13250,
+        "natal_2026": {
+          "prediksi": 13250,
+          "bawah": 12957,
+          "atas": 13550,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 13341,
+          "bawah": 12690,
+          "atas": 14025,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.467
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/BRS02_beras_kualitas_bawah_ii.png"
+    },
+    {
+      "kode": "BRS03",
+      "nama": "Beras Kualitas Medium I",
+      "satuan": "kg",
+      "sp2kp": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 13750,
+        "natal_2026": {
+          "prediksi": 13750,
+          "bawah": 13375,
+          "atas": 14136,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 13969,
+          "bawah": 13130,
+          "atas": 14861,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.577
+      },
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 16950,
+        "natal_2026": {
+          "prediksi": 16986,
+          "bawah": 16663,
+          "atas": 17315,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 17002,
+          "bawah": 16288,
+          "atas": 17747,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.4
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/BRS03_beras_kualitas_medium_i.png"
+    },
+    {
+      "kode": "BRS04",
+      "nama": "Beras Kualitas Medium II",
+      "satuan": "kg",
+      "sp2kp": null,
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 17200,
+        "natal_2026": {
+          "prediksi": 17257,
+          "bawah": 16929,
+          "atas": 17591,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 17200,
+          "bawah": 16478,
+          "atas": 17953,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.4
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/BRS04_beras_kualitas_medium_ii.png"
+    },
+    {
+      "kode": "BRS05",
+      "nama": "Beras Kualitas Super I",
+      "satuan": "kg",
+      "sp2kp": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 16500,
+        "natal_2026": {
+          "prediksi": 16500,
+          "bawah": 16187,
+          "atas": 16820,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 16325,
+          "bawah": 15640,
+          "atas": 17040,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.4
+      },
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 18350,
+        "natal_2026": {
+          "prediksi": 18400,
+          "bawah": 18050,
+          "atas": 18756,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 18358,
+          "bawah": 17588,
+          "atas": 19163,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.4
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/BRS05_beras_kualitas_super_i.png"
+    },
+    {
+      "kode": "BRS06",
+      "nama": "Beras Kualitas Super II",
+      "satuan": "kg",
+      "sp2kp": null,
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 17900,
+        "natal_2026": {
+          "prediksi": 17975,
+          "bawah": 17634,
+          "atas": 18323,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 17859,
+          "bawah": 17109,
+          "atas": 18641,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.4
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/BRS06_beras_kualitas_super_ii.png"
+    },
+    {
+      "kode": "DAY01",
+      "nama": "Daging Ayam Ras Segar",
+      "satuan": "kg",
+      "sp2kp": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 33000,
+        "natal_2026": {
+          "prediksi": 33888,
+          "bawah": 29442,
+          "atas": 39005,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 36754,
+          "bawah": 26837,
+          "atas": 50336,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 2.933
+      },
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 35750,
+        "natal_2026": {
+          "prediksi": 37271,
+          "bawah": 34914,
+          "atas": 39786,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 38617,
+          "bawah": 33369,
+          "atas": 44689,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 1.362
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/DAY01_daging_ayam_ras_segar.png"
+    },
+    {
+      "kode": "TLR01",
+      "nama": "Telur Ayam Ras Segar",
+      "satuan": "kg",
+      "sp2kp": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 25600,
+        "natal_2026": {
+          "prediksi": 26105,
+          "bawah": 25400,
+          "atas": 26830,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 25260,
+          "bawah": 23759,
+          "atas": 26855,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.571
+      },
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 27400,
+        "natal_2026": {
+          "prediksi": 28366,
+          "bawah": 27458,
+          "atas": 29304,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 27737,
+          "bawah": 25792,
+          "atas": 29830,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.678
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/TLR01_telur_ayam_ras_segar.png"
+    },
+    {
+      "kode": "DSP01",
+      "nama": "Daging Sapi Kualitas I",
+      "satuan": "kg",
+      "sp2kp": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 160000,
+        "natal_2026": {
+          "prediksi": 160000,
+          "bawah": 154893,
+          "atas": 165276,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 164000,
+          "bawah": 152525,
+          "atas": 176338,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.677
+      },
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 160000,
+        "natal_2026": {
+          "prediksi": 160000,
+          "bawah": 156960,
+          "atas": 163099,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 164135,
+          "bawah": 157244,
+          "atas": 171328,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.4
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/DSP01_daging_sapi_kualitas_i.png"
+    },
+    {
+      "kode": "DSP02",
+      "nama": "Daging Sapi Kualitas II",
+      "satuan": "kg",
+      "sp2kp": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 160000,
+        "natal_2026": {
+          "prediksi": 160000,
+          "bawah": 154893,
+          "atas": 165276,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 164000,
+          "bawah": 152525,
+          "atas": 176338,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.677
+      },
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 150000,
+        "natal_2026": {
+          "prediksi": 150000,
+          "bawah": 147150,
+          "atas": 152905,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 153640,
+          "bawah": 147190,
+          "atas": 160374,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.4
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/DSP02_daging_sapi_kualitas_ii.png"
+    },
+    {
+      "kode": "BWM01",
+      "nama": "Bawang Merah Ukuran Sedang",
+      "satuan": "kg",
+      "sp2kp": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 35000,
+        "natal_2026": {
+          "prediksi": 33009,
+          "bawah": 30653,
+          "atas": 35545,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 31334,
+          "bawah": 26554,
+          "atas": 36975,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 1.544
+      },
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 43750,
+        "natal_2026": {
+          "prediksi": 42079,
+          "bawah": 39526,
+          "atas": 44797,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 40401,
+          "bawah": 35125,
+          "atas": 46470,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 1.305
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/BWM01_bawang_merah_ukuran_sedang.png"
+    },
+    {
+      "kode": "BWP01",
+      "nama": "Bawang Putih Ukuran Sedang/Bonggol",
+      "satuan": "kg",
+      "sp2kp": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 30000,
+        "natal_2026": {
+          "prediksi": 30000,
+          "bawah": 28282,
+          "atas": 31822,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 30000,
+          "bawah": 26295,
+          "atas": 34227,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 1.229
+      },
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 37500,
+        "natal_2026": {
+          "prediksi": 37039,
+          "bawah": 35770,
+          "atas": 38353,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 36103,
+          "bawah": 33396,
+          "atas": 39030,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.727
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/BWP01_bawang_putih_ukuran_sedang_bonggol.png"
+    },
+    {
+      "kode": "CMR01",
+      "nama": "Cabai Merah Besar",
+      "satuan": "kg",
+      "sp2kp": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 75000,
+        "natal_2026": {
+          "prediksi": 78961,
+          "bawah": 55275,
+          "atas": 112796,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 66921,
+          "bawah": 30146,
+          "atas": 148554,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 7.437
+      },
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 76250,
+        "natal_2026": {
+          "prediksi": 72396,
+          "bawah": 57983,
+          "atas": 90391,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 68118,
+          "bawah": 41465,
+          "atas": 111902,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 4.629
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/CMR01_cabai_merah_besar.png"
+    },
+    {
+      "kode": "CMR02",
+      "nama": "Cabai Merah Keriting",
+      "satuan": "kg",
+      "sp2kp": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 80000,
+        "natal_2026": {
+          "prediksi": 83454,
+          "bawah": 65570,
+          "atas": 106215,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 72195,
+          "bawah": 42102,
+          "atas": 123798,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 5.029
+      },
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 80000,
+        "natal_2026": {
+          "prediksi": 75132,
+          "bawah": 61434,
+          "atas": 91884,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 70150,
+          "bawah": 44726,
+          "atas": 110025,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 4.197
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/CMR02_cabai_merah_keriting.png"
+    },
+    {
+      "kode": "CRW01",
+      "nama": "Cabai Rawit Hijau",
+      "satuan": "kg",
+      "sp2kp": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 60000,
+        "natal_2026": {
+          "prediksi": 64306,
+          "bawah": 52477,
+          "atas": 78801,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 61111,
+          "bawah": 38790,
+          "atas": 96278,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 4.239
+      },
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 65000,
+        "natal_2026": {
+          "prediksi": 68948,
+          "bawah": 58911,
+          "atas": 80696,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 66282,
+          "bawah": 46624,
+          "atas": 94228,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 3.281
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/CRW01_cabai_rawit_hijau.png"
+    },
+    {
+      "kode": "CRW02",
+      "nama": "Cabai Rawit Merah",
+      "satuan": "kg",
+      "sp2kp": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 75000,
+        "natal_2026": {
+          "prediksi": 80527,
+          "bawah": 66423,
+          "atas": 97626,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 80527,
+          "bawah": 52355,
+          "atas": 123860,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 4.015
+      },
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 77500,
+        "natal_2026": {
+          "prediksi": 79472,
+          "bawah": 70475,
+          "atas": 89618,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 79509,
+          "bawah": 60777,
+          "atas": 104014,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 2.506
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/CRW02_cabai_rawit_merah.png"
+    },
+    {
+      "kode": "MGR01",
+      "nama": "Minyak Goreng Curah",
+      "satuan": "liter",
+      "sp2kp": null,
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 20000,
+        "natal_2026": {
+          "prediksi": 20071,
+          "bawah": 19689,
+          "atas": 20459,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 20071,
+          "bawah": 19228,
+          "atas": 20950,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.4
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/MGR01_minyak_goreng_curah.png"
+    },
+    {
+      "kode": "MGR02",
+      "nama": "Minyak Goreng Kemasan Bermerek I",
+      "satuan": "liter",
+      "sp2kp": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 22000,
+        "natal_2026": {
+          "prediksi": 22000,
+          "bawah": 21514,
+          "atas": 22497,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 22385,
+          "bawah": 21294,
+          "atas": 23532,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.466
+      },
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 24000,
+        "natal_2026": {
+          "prediksi": 24180,
+          "bawah": 23721,
+          "atas": 24649,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 24321,
+          "bawah": 23300,
+          "atas": 25387,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.4
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/MGR02_minyak_goreng_kemasan_bermerek_i.png"
+    },
+    {
+      "kode": "MGR03",
+      "nama": "Minyak Goreng Kemasan Bermerek II",
+      "satuan": "liter",
+      "sp2kp": null,
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 23500,
+        "natal_2026": {
+          "prediksi": 23702,
+          "bawah": 23252,
+          "atas": 24161,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 23763,
+          "bawah": 22765,
+          "atas": 24805,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.4
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/MGR03_minyak_goreng_kemasan_bermerek_ii.png"
+    },
+    {
+      "kode": "GLP01",
+      "nama": "Gula Pasir Lokal",
+      "satuan": "kg",
+      "sp2kp": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 18000,
+        "natal_2026": {
+          "prediksi": 18000,
+          "bawah": 17658,
+          "atas": 18349,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 18371,
+          "bawah": 17599,
+          "atas": 19176,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.4
+      },
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 19250,
+        "natal_2026": {
+          "prediksi": 19350,
+          "bawah": 18983,
+          "atas": 19725,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 19836,
+          "bawah": 19003,
+          "atas": 20705,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.4
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/GLP01_gula_pasir_lokal.png"
+    },
+    {
+      "kode": "GLP02",
+      "nama": "Gula Pasir Kualitas Premium",
+      "satuan": "kg",
+      "sp2kp": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 18000,
+        "natal_2026": {
+          "prediksi": 18000,
+          "bawah": 17658,
+          "atas": 18349,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 18000,
+          "bawah": 17244,
+          "atas": 18789,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.4
+      },
+      "pihps": {
+        "tanggal_akhir_aktual": "2026-12-11",
+        "harga_akhir_aktual": 20500,
+        "natal_2026": {
+          "prediksi": 20511,
+          "bawah": 20121,
+          "atas": 20908,
+          "sumber_titik": "proyeksi"
+        },
+        "idul_fitri_2027": {
+          "prediksi": 20567,
+          "bawah": 19704,
+          "atas": 21469,
+          "sumber_titik": "proyeksi"
+        },
+        "sigma_harian_persen": 0.4
+      },
+      "sigahada_tersedia": false,
+      "berkas_grafik": "hasil_analisis/grafik/GLP02_gula_pasir_kualitas_premium.png"
+    }
+  ],
+  "studi_kasus_crw02_panorama": {
+    "kode": "CRW02",
+    "nama": "Cabai Rawit Merah",
+    "satuan": "kg",
+    "sp2kp": {
+      "tanggal_akhir_aktual": "2026-12-11",
+      "harga_akhir_aktual": 78333,
+      "natal_2026": {
+        "prediksi": 82869,
+        "bawah": 66928,
+        "atas": 102607,
+        "sumber_titik": "proyeksi"
+      },
+      "idul_fitri_2027": {
+        "prediksi": 82870,
+        "bawah": 51396,
+        "atas": 133619,
+        "sumber_titik": "proyeksi"
+      },
+      "sigma_harian_persen": 4.455
+    },
+    "pihps": {
+      "tanggal_akhir_aktual": "2026-12-11",
+      "harga_akhir_aktual": 77500,
+      "natal_2026": {
+        "prediksi": 79472,
+        "bawah": 70475,
+        "atas": 89618,
+        "sumber_titik": "proyeksi"
+      },
+      "idul_fitri_2027": {
+        "prediksi": 79509,
+        "bawah": 60777,
+        "atas": 104014,
+        "sumber_titik": "proyeksi"
+      },
+      "sigma_harian_persen": 2.506
+    },
+    "sigahada_tersedia": false,
+    "berkas_grafik": "hasil_analisis/grafik/CRW02_studi_kasus_pasar_panorama.png",
+    "harga_aktual_sp2kp_panorama_2des": 78333.0,
+    "harga_jangkar_2des": 77000,
+    "selisih_natal_vs_2des_rp": 5869,
+    "selisih_natal_vs_2des_persen": 7.62,
+    "selisih_idul_fitri_vs_2des_rp": 5870,
+    "selisih_idul_fitri_vs_2des_persen": 7.62,
+    "historis_2025_2026_panorama": {
+      "awal_des_2025": {
+        "tanggal": "2025-12-01",
+        "harga": 73333
+      },
+      "puncak": {
+        "tanggal": "2026-02-06",
+        "harga": 90000
+      },
+      "terendah": {
+        "tanggal": "2026-03-16",
+        "harga": 51667
+      },
+      "sekitar_idul_fitri_2026": {
+        "tanggal": "2026-03-25",
+        "harga": 78333
+      }
+    }
+  }
+}

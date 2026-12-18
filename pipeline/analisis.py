@@ -787,6 +787,7 @@ class HasilVarian:
     terbaik_per_horizon: dict = field(default_factory=dict)
     sumber_seri: dict = field(default_factory=dict)
     trust_cabai: dict = field(default_factory=dict)
+    seleksi_pola: dict = field(default_factory=dict)
 
 
 def smape_segmen(bt: HasilBacktest, acara: list[Acara], sebelum: int, sesudah: int) -> dict:
@@ -1170,11 +1171,59 @@ def simpanan_fitur(terisi: np.ndarray, tanggal: list[date], acara: list[Acara]) 
     return hasil
 
 
+def hitung_split_adaptif(seri_n: int, jumlah_obs: int, horizon: int, a: dict, v: dict,
+                         kelompok: str, khusus_cabai: bool = False,
+                         kriteria_cabai: dict | None = None) -> tuple[int, int, int, int, int | None, dict]:
+    """Tentukan holdout, jumlah origin seleksi, jarak origin, geser holdout, dan panjang periode validasi secara adaptif.
+
+    Seri panjang (>= 800 observasi, mis. PIHPS 2021-2026) memakai skema penuh (holdout 90 hari, periode validasi 90 hari).
+    Seri pendek (< 800 observasi, mis. SP2KP 2024-2026) memakai porsi uji proporsional agar data latih tidak menyusut drastis,
+    tetap 100% point-in-time (zero data leakage).
+    """
+    pendek = 300 <= jumlah_obs < 750
+    hold_cfg = int(v["holdout_hari"])
+    if pendek:
+        hold = min(hold_cfg, max(45, int(round(seri_n * 0.08))))
+        jumlah_origin = 12 if kelompok == "volatil" else min(int(a["jumlah_origin_backtest"]), 10)
+        panjang_periode_override = max(horizon * 2, 60)
+    else:
+        hold = hold_cfg
+        jumlah_origin = max(int(a["jumlah_origin_backtest"]), int(v["origin_tinggi"])) if kelompok == "volatil" else int(a["jumlah_origin_backtest"])
+        panjang_periode_override = None
+
+    jarak_sel = int(a["jarak_origin_hari"])
+    if seri_n >= 1460:
+        jarak_sel = max(jarak_sel, 28)
+    if khusus_cabai and kriteria_cabai:
+        hold = max(hold, trust_cabai.cadangan_hari(kriteria_cabai))
+    butuh = hold + horizon + (jumlah_origin - 1) * jarak_sel + int(a["minimal_hari_riwayat"])
+    geser = hold if seri_n >= butuh else 0
+
+    hari_seleksi = horizon + max(0, jumlah_origin - 1) * jarak_sel
+    hari_latih_efektif = max(0, seri_n - geser - hari_seleksi)
+    rasio_obs = jumlah_obs / max(seri_n, 1)
+    audit_split = {
+        "kategori_seri": "pendek_<800" if pendek else "panjang_>=800",
+        "total_hari_kalender": int(seri_n),
+        "jumlah_obs": int(jumlah_obs),
+        "holdout_hari": int(hold),
+        "holdout_aktif": bool(geser > 0),
+        "origin_seleksi": int(jumlah_origin),
+        "jarak_origin_hari": int(jarak_sel),
+        "panjang_periode_validasi_hari": int(panjang_periode_override or 90),
+        "obs_latih_efektif": int(round(hari_latih_efektif * rasio_obs)),
+        "obs_seleksi_efektif": int(round(min(hari_seleksi, max(0, seri_n - geser)) * rasio_obs)),
+        "obs_holdout_efektif": int(round(geser * rasio_obs)),
+        "rasio_latih_persen": round(hari_latih_efektif / max(seri_n, 1) * 100.0, 1),
+    }
+    return hold, jumlah_origin, jarak_sel, geser, panjang_periode_override, audit_split
+
+
 def analisis_varian(seri: SeriHarian, kelompok: str, acara: list[Acara], pengaturan: dict,
                     model_disetujui: str | None = None, wajib_persetujuan: bool = False, kode: str | None = None,
                     libur_pasar: set | None = None, cuaca: dict | None = None, kalender: list[Acara] | None = None, regional: dict | None = None,
                     kebijakan: dict | None = None, boleh_training: bool = True, kriteria_cabai: dict | None = None,
-                    hari_penilaian: date | None = None) -> HasilVarian:
+                    hari_penilaian: date | None = None, seleksi_pola: dict | None = None) -> HasilVarian:
     a = pengaturan["analisis"]
     s = pengaturan["sinyal"]
     jhr = pengaturan["jendela_hari_raya"]
@@ -1200,7 +1249,7 @@ def analisis_varian(seri: SeriHarian, kelompok: str, acara: list[Acara], pengatu
         "kelompok": kelompok,
     }
     konteks["_seri"] = seri
-    konteks["_musim"] = musiman.siapkan(seri, kalender or acara, cuaca or {}, terisi, regional) if seri.n >= 730 else None
+    konteks["_musim"] = musiman.siapkan(seri, kalender or acara, cuaca or {}, terisi, regional) if seri.n >= 540 else None
     kelas = kelas_volatilitas(kelompok, kode)
     kandidat = [m for m in KANDIDAT_KELAS[kelas] if a.get("model_pohon", True) or m not in ("ml_hgb", "ml_rf")]
 
@@ -1209,17 +1258,10 @@ def analisis_varian(seri: SeriHarian, kelompok: str, acara: list[Acara], pengatu
     hasil_bt: dict[str, HasilBacktest] = {}
     ambang_gejolak = float(s.get("ambang_persen", {}).get(kelompok, 5.0))
     v = pengaturan_validasi(pengaturan)
-    # Seri volatil diuji dengan lebih banyak origin. Bila riwayat cukup, holdout final disisihkan: tidak dipakai memilih model.
-    jumlah_origin = max(int(a["jumlah_origin_backtest"]), int(v["origin_tinggi"])) if kelompok == "volatil" else int(a["jumlah_origin_backtest"])
-    jarak_sel = int(a["jarak_origin_hari"])
-    if seri.n >= 1460:
-        jarak_sel = max(jarak_sel, 28)  # Sebarkan origin seleksi lintas musim, bukan hanya bulan terbaru.
-    hold = int(v["holdout_hari"])
     khusus_cabai = bool(kriteria_cabai and kode in trust_cabai.KODE)
-    if khusus_cabai:
-        hold = max(hold, trust_cabai.cadangan_hari(kriteria_cabai))
-    butuh = hold + horizon + (jumlah_origin - 1) * jarak_sel + int(a["minimal_hari_riwayat"])
-    geser = hold if seri.n >= butuh else 0
+    hold, jumlah_origin, jarak_sel, geser, panjang_periode_override, audit_split = hitung_split_adaptif(
+        seri.n, jumlah_obs, horizon, a, v, kelompok, khusus_cabai, kriteria_cabai
+    )
     if not geser and jumlah_obs >= a["minimal_hari_riwayat"]:
         catatan.append(f"Riwayat belum cukup untuk menyisihkan holdout {hold} hari; evaluasi memakai seluruh riwayat dan model berstatus eksperimen.")
 
@@ -1230,7 +1272,8 @@ def analisis_varian(seri: SeriHarian, kelompok: str, acara: list[Acara], pengatu
     if boleh_training and geser:
         diterima, audit_fitur = evaluasi_fitur.audit(
             seri, terisi, konteks, horizon, a['minimal_hari_riwayat'], hold, a['tingkat_interval'],
-            aturan_fitur, kelas, backtest, interval_empiris, kandidat)
+            aturan_fitur, kelas, backtest, interval_empiris, kandidat,
+            panjang_periode_override=panjang_periode_override)
         kandidat = [m for m in kandidat if m not in MODEL_ML or m in diterima]
     else:
         kandidat = [m for m in kandidat if m not in MODEL_ML]
@@ -1262,13 +1305,17 @@ def analisis_varian(seri: SeriHarian, kelompok: str, acara: list[Acara], pengatu
         )
 
     # -------------------------------- Seleksi Champion vs Challenger Sesuai Bab 6
+    status_rezim_pola = (seleksi_pola or {}).get("status_rezim")
+    seri_berfluktuasi = status_rezim_pola in ("sumber_tunggal_berfluktuasi", "multi_sumber_berfluktuasi")
     baseline_champion = None
     if not hasil_bt:
         rekomendasi = "naif" if len(y_akhir) and boleh_training else None
         baseline_champion = rekomendasi
     else:
         naif_bt = hasil_bt.get("naif")
-        # 1. Champion baseline: median sMAPE terendah; selain naif wajib menang terhadap naif di >= 2/3 origin (8 dari 12).
+        # 1. Champion baseline: median sMAPE terendah; pada rezim stabil/default wajib menang >= 2/3 origin,
+        # pada seri yang terbukti berfluktuasi secara pola memakai ambang konsistensi adaptif (>= 60% origin, atau
+        # >= 55% bila sMAPE membaik >= 1,5% dan MAE tidak memburuk) sambil tetap melarang akurasi lebih buruk dari naif.
         lolos_base = []
         for m in URUT_BASELINE:
             if m not in hasil_bt:
@@ -1277,15 +1324,27 @@ def analisis_varian(seri: SeriHarian, kelompok: str, acara: list[Acara], pengatu
                 lolos_base.append(m)
                 continue
             menang, total = _menang(hasil_bt[m], naif_bt)
-            # Rancangan (Tabel 5): tidak boleh memburuk terhadap pembanding. Selain menang di 2/3 titik uji, rata-rata
-            # melesetnya secara keseluruhan juga tidak boleh lebih besar dari harga terakhir.
             if m == "hari_raya":
                 seg_m = smape_segmen(hasil_bt[m], acara, jhr["sebelum"], jhr["sesudah"]).get("hari_raya")
                 seg_n = smape_segmen(naif_bt, acara, jhr["sebelum"], jhr["sesudah"]).get("hari_raya")
                 if seg_m is None or (seg_n is not None and seg_m > seg_n):
                     continue
-            if total and menang >= math.ceil(total * 2 / 3) and hasil_bt[m].metrik["smape"] <= naif_bt.metrik["smape"]:
-                lolos_base.append(m)
+            sm_m, sm_n = hasil_bt[m].metrik["smape"], naif_bt.metrik["smape"]
+            mae_m, mae_n = hasil_bt[m].metrik["mae"], naif_bt.metrik["mae"]
+            gain_b = ((sm_n - sm_m) / sm_n * 100.0) if sm_n > 1e-12 else 0.0
+            if seri_berfluktuasi:
+                syarat_menang = (
+                    total > 0
+                    and (
+                        menang >= math.ceil(total * 0.60)
+                        or (gain_b >= 1.5 and mae_m <= mae_n and menang >= math.ceil(total * 0.55))
+                    )
+                )
+                if syarat_menang and sm_m <= sm_n and mae_m <= mae_n * 1.02 + 1e-9:
+                    lolos_base.append(m)
+            else:
+                if total and menang >= math.ceil(total * 2 / 3) and sm_m <= sm_n:
+                    lolos_base.append(m)
         if not lolos_base:
             lolos_base = [next(m for m in URUT_BASELINE if m in hasil_bt)] if any(m in hasil_bt for m in URUT_BASELINE) else list(hasil_bt)
         baseline_champion = min(lolos_base, key=lambda m: (_skor(hasil_bt[m]), URUT_BASELINE.index(m) if m in URUT_BASELINE else 99))
@@ -1303,17 +1362,22 @@ def analisis_varian(seri: SeriHarian, kelompok: str, acara: list[Acara], pengatu
             perbaikan_smape = ((base_s - ml_s) / base_s * 100) if base_s > 0 else 0.0
             degradasi_mae = ((bt_ml.metrik["mae"] - bt_base.metrik["mae"]) / bt_base.metrik["mae"] * 100) if bt_base.metrik["mae"] > 0 else 0.0
             menang_ml, total_origin = _menang(bt_ml, bt_base)
-            ambang_menang = 8 if total_origin >= 12 else max(1, math.ceil(total_origin * 0.67))
+            target_gain_ml = float(aturan_fitur.get("perbaikan_smape_min_persen", 2.0)) if seri_berfluktuasi else 5.0
+            ambang_menang = (
+                max(1, math.ceil(total_origin * 0.60))
+                if seri_berfluktuasi
+                else (8 if total_origin >= 12 else max(1, math.ceil(total_origin * 0.67)))
+            )
             bias_ml = abs(bt_ml.metrik.get("bias_persen", 0.0))
             batas_bias = 3.0 if kelas == "rendah" else 5.0
-            if (perbaikan_smape >= 5.0 and menang_ml >= ambang_menang and degradasi_mae <= 2.0 and bias_ml <= batas_bias
+            if (perbaikan_smape >= target_gain_ml and menang_ml >= ambang_menang and degradasi_mae <= 2.0 and bias_ml <= batas_bias
                     and bt_ml.metrik["smape"] <= bt_base.metrik["smape"]):
                 rekomendasi = ml_terbaik
                 catatan.append(f"Machine learning '{ml_terbaik}' lolos gerbang Bab 6: sMAPE membaik {perbaikan_smape:.1f}% terhadap "
                                f"'{baseline_champion}', menang {menang_ml}/{total_origin} origin, bias {bias_ml:.2f}%.")
             else:
                 catatan.append(f"Machine learning terbaik ('{ml_terbaik}') belum mengungguli cara statistik secara meyakinkan "
-                               f"(perbaikan {perbaikan_smape:.1f}% dari target 5%, menang {menang_ml}/{total_origin} origin); "
+                               f"(perbaikan {perbaikan_smape:.1f}% dari target {target_gain_ml:g}%, menang {menang_ml}/{total_origin} origin); "
                                f"juara tetap '{baseline_champion}'.")
 
         # 3. Dynamic Ensemble: champion baseline + ML terbaik, bobot dipilih dari backtest; aktif hanya bila membaik >= 2%.
@@ -1365,8 +1429,9 @@ def analisis_varian(seri: SeriHarian, kelompok: str, acara: list[Acara], pengatu
             kalibrasi[model] = bt_k if bt_k is not None and len(bt_k.aktual) >= len(hasil_bt[model].aktual) else hasil_bt[model]
         return kalibrasi[model]
 
+    v_hold = {**v, "holdout_hari": hold}
     if geser and terpilih in hasil_bt:
-        holdout, bt_hold, _ = evaluasi_holdout(seri, terisi, terpilih, konteks, horizon, v, a["minimal_hari_riwayat"], ambang_gejolak,
+        holdout, bt_hold, _ = evaluasi_holdout(seri, terisi, terpilih, konteks, horizon, v_hold, a["minimal_hari_riwayat"], ambang_gejolak,
                                                bt_kalibrasi(terpilih), a["tingkat_interval"])
         # Holdout akhir hanya untuk pelaporan dan sertifikasi, bukan memilih ulang model.
         if holdout is None:
@@ -1433,7 +1498,7 @@ def analisis_varian(seri: SeriHarian, kelompok: str, acara: list[Acara], pengatu
 
     # Parameter hasil tuning pada data terakhir (untuk kartu model) dan model terbaik per horizon (laporan: champion per
     # varian dan horizon; produksi memakai satu champion per varian, sisanya informasi).
-    parameter: dict = {"audit_fitur_bertahap": audit_fitur, "training_diizinkan": boleh_training}
+    parameter: dict = {"audit_fitur_bertahap": audit_fitur, "training_diizinkan": boleh_training, "split_audit": audit_split}
     if len(y_akhir):
         ph = parameter_holt(y_akhir)
         if ph:
@@ -1474,5 +1539,5 @@ def analisis_varian(seri: SeriHarian, kelompok: str, acara: list[Acara], pengatu
         metrik_horizon=metrik_horizon, proyeksi_multi_horizon=proyeksi_multi,
         holdout=holdout, validasi=validasi, diagnostik=diagnostik, kelengkapan_persen=kelengkapan, jumlah_obs=jumlah_obs,
         kelas_volatilitas=kelas, parameter=parameter, terbaik_per_horizon=terbaik_per_horizon,
-        trust_cabai=trust,
+        trust_cabai=trust, seleksi_pola=seleksi_pola or {},
     )

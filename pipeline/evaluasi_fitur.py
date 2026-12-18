@@ -54,14 +54,17 @@ def putuskan(blok, aturan, batas_bias):
                               'periode_menang': menang, 'syarat': cek}
 
 
-def audit(seri, terisi, konteks, horizon, minimal, hold, tingkat, aturan, kelas, backtest, interval, kandidat=None, acuan_awal="naif"):
+def audit(seri, terisi, konteks, horizon, minimal, hold, tingkat, aturan, kelas, backtest, interval, kandidat=None, acuan_awal="naif",
+          panjang_periode_override=None):
     hasil, diterima, acuan = [], [], acuan_awal
     cache = {}
-    panjang = max(horizon*3, aturan['panjang_periode_hari'])
+    panjang_dasar = panjang_periode_override if panjang_periode_override is not None else aturan['panjang_periode_hari']
+    panjang = max(horizon * 2 if panjang_periode_override is not None else horizon * 3, int(panjang_dasar))
+    n_origin_blok = max(2, min(3, panjang // max(horizon, 1)))
     def bt(model, offset):
         key = model, offset
         if key not in cache:
-            cache[key] = backtest(seri, terisi, model, konteks, horizon, 3, horizon, minimal, geser_akhir=offset)
+            cache[key] = backtest(seri, terisi, model, konteks, horizon, n_origin_blok, horizon, minimal, geser_akhir=offset)
         return cache[key]
     listes = TAHAP + [('ridge', 'ml_challenger'), ('random_forest', 'ml_rf'), ('boosting', 'ml_hgb'), ('ensemble', 'ensemble')]
     for tahap, model in listes:
