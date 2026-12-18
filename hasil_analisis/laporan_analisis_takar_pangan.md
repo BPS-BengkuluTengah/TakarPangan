@@ -105,7 +105,7 @@ Audit terhadap hasil eksekusi baseline (`hasil_uji/uji_sebelum`) mengungkap tiga
 
 ---
 
-## 5. Ringkasan Proyeksi 21 Komoditas (Natal 2026 & Idul Fitri 2027) dan Daftar Grafik
+## 5. Ringkasan Proyeksi & Analisis Grafik Lengkap 21 Komoditas (Natal 2026 – Idul Fitri 2027)
 
 | Kode | Komoditas / Varian | SP2KP Akhir Aktual | SP2KP Natal 25 Des 2026 | SP2KP Idul Fitri 10 Mar 2027 | PIHPS Akhir Aktual | PIHPS Natal 25 Des 2026 | PIHPS Idul Fitri 10 Mar 2027 | Berkas Grafik |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
@@ -130,6 +130,134 @@ Audit terhadap hasil eksekusi baseline (`hasil_uji/uji_sebelum`) mengungkap tiga
 | `MGR03` | Minyak Goreng Kemasan Bermerek II | — | — | — | Rp23.500 | Rp23.702 | Rp23.763 | `hasil_analisis/grafik/MGR03_minyak_goreng_kemasan_bermerek_ii.png` |
 | `GLP01` | Gula Pasir Lokal | Rp18.000 | Rp18.000 | Rp18.371 | Rp19.250 | Rp19.350 | Rp19.836 | `hasil_analisis/grafik/GLP01_gula_pasir_lokal.png` |
 | `GLP02` | Gula Pasir Kualitas Premium | Rp18.000 | Rp18.000 | Rp18.000 | Rp20.500 | Rp20.511 | Rp20.567 | `hasil_analisis/grafik/GLP02_gula_pasir_kualitas_premium.png` |
+
+### 5.1 Analisis Grafik Per Komoditas (21 Varian RAP21)
+
+#### 1. `BRS01` — Beras Kualitas Bawah I (kg)
+
+![BRS01 Beras Kualitas Bawah I](grafik/BRS01_beras_kualitas_bawah_i.png)
+
+Masuk dalam rezim sumber tunggal berfluktuasi (sumber aktif: BD-PIHPS) dengan model terpilih naif (sMAPE holdout 0,25%, cakupan interval 80% sebesar 82,3%). Varian ini tidak tercatat pada SP2KP Bengkulu Tengah sehingga pemantauan bertumpu pada PIHPS Provinsi Bengkulu. PIHPS Provinsi Bengkulu berada di Rp15.850/kg, diproyeksikan menjadi Rp15.880/kg pada Natal 2026 dan Rp15.846/kg (-0,0%) pada Idul Fitri 2027 (rentang 80%: Rp15.181–Rp16.541).
+
+#### 2. `BRS02` — Beras Kualitas Bawah II (kg)
+
+![BRS02 Beras Kualitas Bawah II](grafik/BRS02_beras_kualitas_bawah_ii.png)
+
+Masuk dalam rezim sumber tunggal berfluktuasi (sumber aktif: BD-PIHPS) dengan model terpilih naif (sMAPE holdout 1,81%, cakupan interval 80% sebesar 80,0%). Varian ini tidak tercatat pada SP2KP Bengkulu Tengah sehingga pemantauan bertumpu pada PIHPS Provinsi Bengkulu. PIHPS Provinsi Bengkulu berada di Rp13.250/kg, diproyeksikan menjadi Rp13.250/kg pada Natal 2026 dan Rp13.341/kg (+0,7%) pada Idul Fitri 2027 (rentang 80%: Rp12.690–Rp14.025).
+
+#### 3. `BRS03` — Beras Kualitas Medium I (kg)
+
+![BRS03 Beras Kualitas Medium I](grafik/BRS03_beras_kualitas_medium_i.png)
+
+Masuk dalam rezim sumber tunggal berfluktuasi (sumber aktif: BD-PIHPS) dengan model terpilih naif (sMAPE holdout 0,69%, cakupan interval 80% sebesar 75,0%). Pada SP2KP Bengkulu Tengah, harga aktual terakhir Rp13.750/kg diproyeksikan menjadi Rp13.750/kg saat Natal 25 Des 2026 dan Rp13.969/kg (+1,6%) pada Idul Fitri 10 Mar 2027 (rentang 80%: Rp13.130–Rp14.861). Sebagai pembanding, PIHPS Provinsi (Rp16.950/kg, bias level 10,0% vs SP2KP) diproyeksikan ke Rp16.986 (Natal) dan Rp17.002 (+0,3%) pada Idul Fitri 2027.
+
+#### 4. `BRS04` — Beras Kualitas Medium II (kg)
+
+![BRS04 Beras Kualitas Medium II](grafik/BRS04_beras_kualitas_medium_ii.png)
+
+Masuk dalam rezim sumber tunggal berfluktuasi (sumber aktif: BD-PIHPS) dengan model terpilih naif (sMAPE holdout 0,65%, cakupan interval 80% sebesar 79,3%). Varian ini tidak tercatat pada SP2KP Bengkulu Tengah sehingga pemantauan bertumpu pada PIHPS Provinsi Bengkulu. PIHPS Provinsi Bengkulu berada di Rp17.200/kg, diproyeksikan menjadi Rp17.257/kg pada Natal 2026 dan Rp17.200/kg (0,0%) pada Idul Fitri 2027 (rentang 80%: Rp16.478–Rp17.953).
+
+#### 5. `BRS05` — Beras Kualitas Super I (kg)
+
+![BRS05 Beras Kualitas Super I](grafik/BRS05_beras_kualitas_super_i.png)
+
+Masuk dalam rezim sumber tunggal berfluktuasi (sumber aktif: BD-PIHPS) dengan model terpilih naif (sMAPE holdout 0,48%, cakupan interval 80% sebesar 77,2%). Pada SP2KP Bengkulu Tengah, harga aktual terakhir Rp16.500/kg diproyeksikan menjadi Rp16.500/kg saat Natal 25 Des 2026 dan Rp16.325/kg (-1,1%) pada Idul Fitri 10 Mar 2027 (rentang 80%: Rp15.640–Rp17.040). Sebagai pembanding, PIHPS Provinsi (Rp18.350/kg, bias level -5,2% vs SP2KP) diproyeksikan ke Rp18.400 (Natal) dan Rp18.358 (+0,0%) pada Idul Fitri 2027.
+
+#### 6. `BRS06` — Beras Kualitas Super II (kg)
+
+![BRS06 Beras Kualitas Super II](grafik/BRS06_beras_kualitas_super_ii.png)
+
+Masuk dalam rezim sumber tunggal berfluktuasi (sumber aktif: BD-PIHPS) dengan model terpilih naif (sMAPE holdout 0,83%, cakupan interval 80% sebesar 78,3%). Varian ini tidak tercatat pada SP2KP Bengkulu Tengah sehingga pemantauan bertumpu pada PIHPS Provinsi Bengkulu. PIHPS Provinsi Bengkulu berada di Rp17.900/kg, diproyeksikan menjadi Rp17.975/kg pada Natal 2026 dan Rp17.859/kg (-0,2%) pada Idul Fitri 2027 (rentang 80%: Rp17.109–Rp18.641).
+
+#### 7. `DAY01` — Daging Ayam Ras Segar (kg)
+
+![DAY01 Daging Ayam Ras Segar](grafik/DAY01_daging_ayam_ras_segar.png)
+
+Masuk dalam rezim multi-sumber berfluktuasi (SP2KP dan PIHPS sama-sama aktif) dengan model terpilih rata7 (sMAPE holdout 8,73%, cakupan interval 80% sebesar 76,2%). Pada SP2KP Bengkulu Tengah, harga aktual terakhir Rp33.000/kg diproyeksikan menjadi Rp33.888/kg saat Natal 25 Des 2026 dan Rp36.754/kg (+11,4%) pada Idul Fitri 10 Mar 2027 (rentang 80%: Rp26.837–Rp50.336). Sebagai pembanding, PIHPS Provinsi (Rp35.750/kg, bias level 10,7% vs SP2KP) diproyeksikan ke Rp37.271 (Natal) dan Rp38.617 (+8,0%) pada Idul Fitri 2027.
+
+#### 8. `TLR01` — Telur Ayam Ras Segar (kg)
+
+![TLR01 Telur Ayam Ras Segar](grafik/TLR01_telur_ayam_ras_segar.png)
+
+Masuk dalam rezim sumber tunggal berfluktuasi (sumber aktif: BD-PIHPS) dengan model terpilih naif (sMAPE holdout 2,19%, cakupan interval 80% sebesar 77,0%). Pada SP2KP Bengkulu Tengah, harga aktual terakhir Rp25.600/kg diproyeksikan menjadi Rp26.105/kg saat Natal 25 Des 2026 dan Rp25.260/kg (-1,3%) pada Idul Fitri 10 Mar 2027 (rentang 80%: Rp23.759–Rp26.855). Sebagai pembanding, PIHPS Provinsi (Rp27.400/kg, bias level 5,8% vs SP2KP) diproyeksikan ke Rp28.366 (Natal) dan Rp27.737 (+1,2%) pada Idul Fitri 2027.
+
+#### 9. `DSP01` — Daging Sapi Kualitas I (kg)
+
+![DSP01 Daging Sapi Kualitas I](grafik/DSP01_daging_sapi_kualitas_i.png)
+
+Masuk dalam rezim stabil/datar (harga cenderung tetap di seluruh sumber) dengan model terpilih naif (sMAPE holdout 0,00%, cakupan interval 80% sebesar 79,0%). Pada SP2KP Bengkulu Tengah, harga aktual terakhir Rp160.000/kg diproyeksikan menjadi Rp160.000/kg saat Natal 25 Des 2026 dan Rp164.000/kg (+2,5%) pada Idul Fitri 10 Mar 2027 (rentang 80%: Rp152.525–Rp176.338). Sebagai pembanding, PIHPS Provinsi (Rp160.000/kg, bias level -3,1% vs SP2KP) diproyeksikan ke Rp160.000 (Natal) dan Rp164.135 (+2,6%) pada Idul Fitri 2027.
+
+#### 10. `DSP02` — Daging Sapi Kualitas II (kg)
+
+![DSP02 Daging Sapi Kualitas II](grafik/DSP02_daging_sapi_kualitas_ii.png)
+
+Masuk dalam rezim stabil/datar (harga cenderung tetap di seluruh sumber) dengan model terpilih naif (sMAPE holdout 0,00%, cakupan interval 80% sebesar 79,2%). Pada SP2KP Bengkulu Tengah, harga aktual terakhir Rp160.000/kg diproyeksikan menjadi Rp160.000/kg saat Natal 25 Des 2026 dan Rp164.000/kg (+2,5%) pada Idul Fitri 10 Mar 2027 (rentang 80%: Rp152.525–Rp176.338). Sebagai pembanding, PIHPS Provinsi (Rp150.000/kg, bias level -3,6% vs SP2KP) diproyeksikan ke Rp150.000 (Natal) dan Rp153.640 (+2,4%) pada Idul Fitri 2027.
+
+#### 11. `BWM01` — Bawang Merah Ukuran Sedang (kg)
+
+![BWM01 Bawang Merah Ukuran Sedang](grafik/BWM01_bawang_merah_ukuran_sedang.png)
+
+Masuk dalam rezim multi-sumber berfluktuasi (SP2KP dan PIHPS sama-sama aktif) dengan model terpilih naif (sMAPE holdout 3,88%, cakupan interval 80% sebesar 82,8%). Pada SP2KP Bengkulu Tengah, harga aktual terakhir Rp35.000/kg diproyeksikan menjadi Rp33.009/kg saat Natal 25 Des 2026 dan Rp31.334/kg (-10,5%) pada Idul Fitri 10 Mar 2027 (rentang 80%: Rp26.554–Rp36.975). Sebagai pembanding, PIHPS Provinsi (Rp43.750/kg, bias level 11,4% vs SP2KP) diproyeksikan ke Rp42.079 (Natal) dan Rp40.401 (-7,7%) pada Idul Fitri 2027.
+
+#### 12. `BWP01` — Bawang Putih Ukuran Sedang/Bonggol (kg)
+
+![BWP01 Bawang Putih Ukuran Sedang/Bonggol](grafik/BWP01_bawang_putih_ukuran_sedang_bonggol.png)
+
+Masuk dalam rezim sumber tunggal berfluktuasi (sumber aktif: BD-PIHPS) dengan model terpilih naif (sMAPE holdout 1,38%, cakupan interval 80% sebesar 82,4%). Pada SP2KP Bengkulu Tengah, harga aktual terakhir Rp30.000/kg diproyeksikan menjadi Rp30.000/kg saat Natal 25 Des 2026 dan Rp30.000/kg (0,0%) pada Idul Fitri 10 Mar 2027 (rentang 80%: Rp26.295–Rp34.227). Sebagai pembanding, PIHPS Provinsi (Rp37.500/kg, bias level 10,0% vs SP2KP) diproyeksikan ke Rp37.039 (Natal) dan Rp36.103 (-3,7%) pada Idul Fitri 2027.
+
+#### 13. `CMR01` — Cabai Merah Besar (kg)
+
+![CMR01 Cabai Merah Besar](grafik/CMR01_cabai_merah_besar.png)
+
+Masuk dalam rezim multi-sumber berfluktuasi (SP2KP dan PIHPS sama-sama aktif) dengan model terpilih holt_redam (sMAPE holdout 15,60%, cakupan interval 80% sebesar 80,9%). Pada SP2KP Bengkulu Tengah, harga aktual terakhir Rp75.000/kg diproyeksikan menjadi Rp78.961/kg saat Natal 25 Des 2026 dan Rp66.921/kg (-10,8%) pada Idul Fitri 10 Mar 2027 (rentang 80%: Rp30.146–Rp148.554). Sebagai pembanding, PIHPS Provinsi (Rp76.250/kg, bias level 0,9% vs SP2KP) diproyeksikan ke Rp72.396 (Natal) dan Rp68.118 (-10,7%) pada Idul Fitri 2027.
+
+#### 14. `CMR02` — Cabai Merah Keriting (kg)
+
+![CMR02 Cabai Merah Keriting](grafik/CMR02_cabai_merah_keriting.png)
+
+Masuk dalam rezim multi-sumber berfluktuasi (SP2KP dan PIHPS sama-sama aktif) dengan model terpilih holt_redam (sMAPE holdout 13,26%, cakupan interval 80% sebesar 80,1%). Pada SP2KP Bengkulu Tengah, harga aktual terakhir Rp80.000/kg diproyeksikan menjadi Rp83.454/kg saat Natal 25 Des 2026 dan Rp72.195/kg (-9,8%) pada Idul Fitri 10 Mar 2027 (rentang 80%: Rp42.102–Rp123.798). Sebagai pembanding, PIHPS Provinsi (Rp80.000/kg, bias level 1,9% vs SP2KP) diproyeksikan ke Rp75.132 (Natal) dan Rp70.150 (-12,3%) pada Idul Fitri 2027.
+
+#### 15. `CRW01` — Cabai Rawit Hijau (kg)
+
+![CRW01 Cabai Rawit Hijau](grafik/CRW01_cabai_rawit_hijau.png)
+
+Masuk dalam rezim multi-sumber berfluktuasi (SP2KP dan PIHPS sama-sama aktif) dengan model terpilih naif (sMAPE holdout 11,93%, cakupan interval 80% sebesar 81,8%). Pada SP2KP Bengkulu Tengah, harga aktual terakhir Rp60.000/kg diproyeksikan menjadi Rp64.306/kg saat Natal 25 Des 2026 dan Rp61.111/kg (+1,9%) pada Idul Fitri 10 Mar 2027 (rentang 80%: Rp38.790–Rp96.278). Sebagai pembanding, PIHPS Provinsi (Rp65.000/kg, bias level 4,8% vs SP2KP) diproyeksikan ke Rp68.948 (Natal) dan Rp66.282 (+2,0%) pada Idul Fitri 2027.
+
+#### 16. `CRW02` — Cabai Rawit Merah (kg)
+
+![CRW02 Cabai Rawit Merah](grafik/CRW02_cabai_rawit_merah.png)
+
+Masuk dalam rezim multi-sumber berfluktuasi (SP2KP dan PIHPS sama-sama aktif) dengan model terpilih naif (sMAPE holdout 13,47%, cakupan interval 80% sebesar 82,2%). Pada SP2KP Bengkulu Tengah, harga aktual terakhir Rp75.000/kg diproyeksikan menjadi Rp80.527/kg saat Natal 25 Des 2026 dan Rp80.527/kg (+7,4%) pada Idul Fitri 10 Mar 2027 (rentang 80%: Rp52.355–Rp123.860). Sebagai pembanding, PIHPS Provinsi (Rp77.500/kg, bias level -15,6% vs SP2KP) diproyeksikan ke Rp79.472 (Natal) dan Rp79.509 (+2,6%) pada Idul Fitri 2027.
+
+#### 17. `MGR01` — Minyak Goreng Curah (liter)
+
+![MGR01 Minyak Goreng Curah](grafik/MGR01_minyak_goreng_curah.png)
+
+Masuk dalam rezim stabil/datar (harga cenderung tetap di seluruh sumber) dengan model terpilih naif (sMAPE holdout 0,00%, cakupan interval 80% sebesar 81,8%). Varian ini tidak tercatat pada SP2KP Bengkulu Tengah sehingga pemantauan bertumpu pada PIHPS Provinsi Bengkulu. PIHPS Provinsi Bengkulu berada di Rp20.000/liter, diproyeksikan menjadi Rp20.071/liter pada Natal 2026 dan Rp20.071/liter (+0,4%) pada Idul Fitri 2027 (rentang 80%: Rp19.228–Rp20.950).
+
+#### 18. `MGR02` — Minyak Goreng Kemasan Bermerek I (liter)
+
+![MGR02 Minyak Goreng Kemasan Bermerek I](grafik/MGR02_minyak_goreng_kemasan_bermerek_i.png)
+
+Masuk dalam rezim stabil/datar (harga cenderung tetap di seluruh sumber) dengan model terpilih naif (sMAPE holdout 0,00%, cakupan interval 80% sebesar 80,7%). Pada SP2KP Bengkulu Tengah, harga aktual terakhir Rp22.000/liter diproyeksikan menjadi Rp22.000/liter saat Natal 25 Des 2026 dan Rp22.385/liter (+1,8%) pada Idul Fitri 10 Mar 2027 (rentang 80%: Rp21.294–Rp23.532). Sebagai pembanding, PIHPS Provinsi (Rp24.000/liter, bias level 2,1% vs SP2KP) diproyeksikan ke Rp24.180 (Natal) dan Rp24.321 (+1,3%) pada Idul Fitri 2027.
+
+#### 19. `MGR03` — Minyak Goreng Kemasan Bermerek II (liter)
+
+![MGR03 Minyak Goreng Kemasan Bermerek II](grafik/MGR03_minyak_goreng_kemasan_bermerek_ii.png)
+
+Masuk dalam rezim stabil/datar (harga cenderung tetap di seluruh sumber) dengan model terpilih naif (sMAPE holdout 0,28%, cakupan interval 80% sebesar 76,4%). Varian ini tidak tercatat pada SP2KP Bengkulu Tengah sehingga pemantauan bertumpu pada PIHPS Provinsi Bengkulu. PIHPS Provinsi Bengkulu berada di Rp23.500/liter, diproyeksikan menjadi Rp23.702/liter pada Natal 2026 dan Rp23.763/liter (+1,1%) pada Idul Fitri 2027 (rentang 80%: Rp22.765–Rp24.805).
+
+#### 20. `GLP01` — Gula Pasir Lokal (kg)
+
+![GLP01 Gula Pasir Lokal](grafik/GLP01_gula_pasir_lokal.png)
+
+Masuk dalam rezim stabil/datar (harga cenderung tetap di seluruh sumber) dengan model terpilih naif (sMAPE holdout 0,00%, cakupan interval 80% sebesar 83,4%). Pada SP2KP Bengkulu Tengah, harga aktual terakhir Rp18.000/kg diproyeksikan menjadi Rp18.000/kg saat Natal 25 Des 2026 dan Rp18.371/kg (+2,1%) pada Idul Fitri 10 Mar 2027 (rentang 80%: Rp17.599–Rp19.176). Sebagai pembanding, PIHPS Provinsi (Rp19.250/kg, bias level 1,8% vs SP2KP) diproyeksikan ke Rp19.350 (Natal) dan Rp19.836 (+3,0%) pada Idul Fitri 2027.
+
+#### 21. `GLP02` — Gula Pasir Kualitas Premium (kg)
+
+![GLP02 Gula Pasir Kualitas Premium](grafik/GLP02_gula_pasir_kualitas_premium.png)
+
+Masuk dalam rezim stabil/datar (harga cenderung tetap di seluruh sumber) dengan model terpilih naif (sMAPE holdout 0,00%, cakupan interval 80% sebesar 80,0%). Pada SP2KP Bengkulu Tengah, harga aktual terakhir Rp18.000/kg diproyeksikan menjadi Rp18.000/kg saat Natal 25 Des 2026 dan Rp18.000/kg (0,0%) pada Idul Fitri 10 Mar 2027 (rentang 80%: Rp17.244–Rp18.789). Sebagai pembanding, PIHPS Provinsi (Rp20.500/kg, bias level 4,9% vs SP2KP) diproyeksikan ke Rp20.511 (Natal) dan Rp20.567 (+0,3%) pada Idul Fitri 2027.
 
 ---
 
