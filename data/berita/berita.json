@@ -1,6 +1,21 @@
 {
- "diperbarui": "2026-12-18T07:12:09+07:00",
+ "diperbarui": "2026-12-19T07:08:47+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-19",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Terdapat informasi mengenai rencana operasi pasar oleh Pemerintah Kota Bengkulu di Pendopo Merah Putih dan Singaran Pati, sehingga kegiatan ini terjadi di luar wilayah Kabupaten Bengkulu Tengah. Informasi mengenai kondisi pasokan dan dampak terhadap harga komoditas belum jelas karena isi berita tidak dapat dibaca secara otomatis. Oleh karena itu, perkembangan lanjutan terkait pelaksanaan kegiatan di wilayah tetangga tersebut tetap perlu dicermati.",
+   "poin": [
+    "Pemerintah Kota Bengkulu menggelar operasi pasar di Pendopo Merah Putih dan Singaran Pati (wilayah Kota Bengkulu, bukan Bengkulu Tengah).",
+    "Kondisi pasokan komoditas dan dampak terhadap harga tidak jelas karena data rincian berita tidak dapat diakses otomatis."
+   ],
+   "perlu_dipantau": [
+    "Rincian komoditas dan dampak harga dari pelaksanaan operasi pasar di Kota Bengkulu.",
+    "Potensi pengaruh ketersediaan pasokan dari kegiatan operasi pasar wilayah tetangga terhadap Kabupaten Bengkulu Tengah."
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2026-12-18",
    "metode": "ai",
@@ -373,25 +388,45 @@
    "ringkas": "Tidak ada berita baru yang relevan hari ini.",
    "poin": [],
    "perlu_dipantau": []
-  },
-  {
-   "tanggal": "2026-11-19",
-   "metode": "ai",
-   "penyedia": "gemini",
-   "ringkas": "Di tingkat wilayah Bengkulu, harga komoditas cabai melonjak hingga menembus lebih dari Rp100 ribu per kilogram sehingga TPID Provinsi Bengkulu menggelar operasi pasar. Sementara itu, berita khusus Bengkulu Tengah menyoroti proyek pasar yang diduga bermasalah dan kontraktornya ditahan, namun dampaknya terhadap harga maupun pasokan belum jelas. Sebagian besar isi ringkasan berita tidak dapat dibaca otomatis sehingga data terkait situasi pangan lokal sangat terbatas. Oleh karena itu, TPID Bengkulu Tengah perlu memantau perkembangan harga cabai lokal serta kejelasan kondisi pasar tersebut.",
-   "poin": [
-    "Harga cabai di wilayah Bengkulu melonjak di atas Rp100 ribu per kilogram dan memicu gelaran operasi pasar oleh TPID.",
-    "Proyek pasar di Bengkulu Tengah dilaporkan bermasalah hingga kontraktor ditahan, dengan dampak harga yang tidak jelas.",
-    "Bahan informasi sangat minim karena rincian mayoritas berita tidak dapat dibaca otomatis."
-   ],
-   "perlu_dipantau": [
-    "Pergerakan harga cabai di Bengkulu Tengah akibat lonjakan harga di tingkat regional Bengkulu.",
-    "Perkembangan dan dampak masalah proyek pasar terhadap sarana perdagangan di Bengkulu Tengah."
-   ],
-   "kalimat_dibuang": 0
   }
  ],
  "berita": [
+  {
+   "id": "e05e5107700b",
+   "url": "https://mediacenter.bengkulukota.go.id/pemkot-gelar-operasi-pasar-di-pendopo-merah-putih-dan-singaran-pati-besok",
+   "judul": "Pemkot Gelar Operasi Pasar di Pendopo Merah Putih dan Singaran Pati Besok",
+   "sumber": "mediacenter.bengkulukota.go.id",
+   "tanggal": "2026-12-18",
+   "diakses": "2026-12-19T07:08:47+07:00",
+   "via": [
+    "google_berita",
+    "tavily"
+   ],
+   "relevansi": "rendah",
+   "skor": 4,
+   "wilayah": {
+    "target": false,
+    "pembanding": [
+     "kota bengkulu"
+    ],
+    "provinsi": true
+   },
+   "komoditas": [],
+   "tag": [
+    "intervensi"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "gagal diunduh: HTTPError",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "Bengkulu, InfoPublik – Dinas Perdagangan dan Perindustrian (Disperdagrin) Kota Bengkulu kembali mengingatkan masyarakat terkait jadwal dan titik lokasi",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
   {
    "id": "f3abdcd611e1",
    "url": "https://www.teropongpublik.co.id/disperdagrin-kota-bengkulu-gelar-operasi-pasar-di-dua-kecamatan-ini-lokasi-dan-komoditasnya",
@@ -435,7 +470,7 @@
    "dampak_harga": "stabil",
    "tindak_lanjut": true,
    "harga": [],
-   "baru": true,
+   "baru": false,
    "penyedia_ai": "gemini"
   },
   {
@@ -471,7 +506,7 @@
    "dampak_harga": "naik",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "3c1076842566",
@@ -6306,104 +6341,18 @@
    "harga": [],
    "baru": false,
    "penyedia_ai": "openrouter"
-  },
-  {
-   "id": "0f91098d9405",
-   "url": "https://www.isbcenter.com/tpid-riau-dan-pt-riau-pangan-bertuah-gelar-operasi-pasar-murah-di-5-titik-pekanbaru-dan-kampa",
-   "judul": "TPID Riau dan PT Riau Pangan Bertuah Gelar Operasi Pasar Murah di 5 Titik Pekanbaru dan Kampa - ISBCenter.com",
-   "sumber": "isbcenter.com",
-   "tanggal": "2026-10-19",
-   "diakses": "2026-10-21T07:13:17+07:00",
-   "via": [
-    "google_berita",
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 6,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Telur Ayam",
-    "Cabai Merah",
-    "Minyak Goreng",
-    "Gula Pasir",
-    "Garam",
-    "Garam Beryodium"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 11917,
-   "sidik_sha256": "2ff46ad998027784e48c5e969f684794081e345a208004583bcc2a7e21a0d6f3",
-   "kutipan": "Riau||ISBCenter.com – Pemerintah Provinsi Riau melalui Tim Pengendalian Inflasi Daerah (TPID) bersama BUMD PT Riau Pangan Bertuah terus menjaga pasokan bahan kebutuhan pokok agar tetap tersedia dan terjangkau bagi masyar",
-   "ringkasan": "TPID Riau bersama PT Riau Pangan Bertuah mengadakan kegiatan operasi pasar murah di lima titik wilayah Pekanbaru dan Kampa.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": true,
-   "harga": [
-    {
-     "komoditas": "Cabai Merah",
-     "kode_komoditas": "CMR",
-     "kode_varian": null,
-     "nilai": 120000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "naik",
-     "bukti": "* [Cabai Merah Tembus Rp120 Ribu per Kg, TPID Pekanbaru Sidak Pasar Induk AKAP Tengah Malam](https://www.isbcenter.com/cabai-merah-tembus-rp120-ribu-per-kg-tpid-pekanbaru-sidak-pasar-induk-akap-tengah-malam/ \"Permalink ke: Cabai Merah Tembus Rp120 Ribu per Kg, TPID Pekanbaru Sidak Pasar Induk AKAP T",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "pasar",
-      "lingkup": "luar provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga cabai merah di pasar wilayah Pekanbaru luar Provinsi Bengkulu.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-21"
-     }
-    },
-    {
-     "komoditas": "Gula Pasir",
-     "kode_komoditas": "GLP",
-     "kode_varian": null,
-     "nilai": 18000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "> “Untuk gula pasir dibandrol dengan harga Rp18rb per kg, minyak goreng kemasan minyakita Rp15.500 per bungkus,” ungkapnya.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "luar provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga penjualan gula pasir pada kegiatan operasi pasar murah di Riau.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-21"
-     }
-    }
-   ],
-   "baru": false,
-   "penyedia_ai": "gemini"
   }
  ],
  "statistik": {
-  "hasil_pencarian": 308,
-  "setelah_duplikat": 252,
-  "berita_baru": 2,
+  "hasil_pencarian": 291,
+  "setelah_duplikat": 246,
+  "berita_baru": 1,
   "total_arsip": 97,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
   "isi_tidak_terbaca": 1,
-  "penyedia_ai": "gemini",
-  "model_ai": "gemini-3.8-flash"
+  "penyedia_ai": "",
+  "model_ai": ""
  },
  "galat": []
 }
