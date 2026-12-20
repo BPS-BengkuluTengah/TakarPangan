@@ -1862,7 +1862,7 @@
  ],
  "terkini": {
   "BRS01": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "hari_raya",
    "smape_uji_akhir": 0.166,
@@ -1871,7 +1871,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "BRS02": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "naif",
    "smape_uji_akhir": 1.451,
@@ -1880,7 +1880,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "BRS03": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "dinamis_musiman",
    "smape_uji_akhir": 0.741,
@@ -1889,7 +1889,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "BRS04": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "holt_redam",
    "smape_uji_akhir": 0.739,
@@ -1898,7 +1898,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "BRS05": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "dinamis_musiman",
    "smape_uji_akhir": 0.553,
@@ -1907,7 +1907,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "BRS06": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "holt_redam",
    "smape_uji_akhir": 0.856,
@@ -1916,7 +1916,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "BWM01": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "dinamis_musiman",
    "smape_uji_akhir": 3.88,
@@ -1925,7 +1925,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "BWP01": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "dinamis_musiman",
    "smape_uji_akhir": 1.626,
@@ -1934,7 +1934,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "CMR01": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "holt_redam",
    "smape_uji_akhir": 16.043,
@@ -1943,7 +1943,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "CMR02": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "holt_redam",
    "smape_uji_akhir": 13.522,
@@ -1952,7 +1952,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "CRW01": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "dinamis_musiman",
    "smape_uji_akhir": 12.158,
@@ -1961,7 +1961,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "CRW02": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "holt_redam",
    "smape_uji_akhir": 13.69,
@@ -1970,7 +1970,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "DAY01": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "hari_raya",
    "smape_uji_akhir": 6.951,
@@ -1979,7 +1979,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "DSP01": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "naif",
    "smape_uji_akhir": 0.0,
@@ -1988,7 +1988,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "DSP02": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "naif",
    "smape_uji_akhir": 0.0,
@@ -1997,7 +1997,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "GLP01": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "naif",
    "smape_uji_akhir": 0.0,
@@ -2006,7 +2006,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "GLP02": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "naif",
    "smape_uji_akhir": 0.0,
@@ -2015,7 +2015,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "MGR01": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "naif",
    "smape_uji_akhir": 0.0,
@@ -2024,7 +2024,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "MGR02": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "naif",
    "smape_uji_akhir": 0.0,
@@ -2033,7 +2033,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "MGR03": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "naif",
    "smape_uji_akhir": 0.239,
@@ -2042,7 +2042,7 @@
    "versi_konfigurasi": "6c5a04fe2c9d500d5da7d6605104037283f1761699b0cf91c6549368c6e611e6"
   },
   "TLR01": {
-   "commit": "21d87ec4bcc941983571add9da6bffc81896c003",
+   "commit": "f2f595d2c17b333fe908822c432068a8c0bb9219",
    "data_hingga": "2026-12-18",
    "model": "naif_musiman7",
    "smape_uji_akhir": 2.594,
