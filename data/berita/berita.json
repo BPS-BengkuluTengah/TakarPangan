@@ -1,6 +1,22 @@
 {
- "diperbarui": "2026-12-19T07:08:47+07:00",
+ "diperbarui": "2026-12-20T07:11:07+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-20",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Tidak ada berita yang secara spesifik menyebutkan kondisi harga maupun pasokan di wilayah Kabupaten Bengkulu Tengah. Laporan pasokan mencakup penyaluran 265 ton bantuan pangan oleh Bulog di Bengkulu Selatan serta persiapan 1.400 ton beras bantuan untuk Bengkulu Selatan dan Kaur. Dari sisi harga, tercatat kenaikan harga cabai merah yang menembus Rp95 ribu per kg di Pasar Minggu Bengkulu menjelang Natal dan Tahun Baru. Mengingat rincian berita tidak dapat dibaca otomatis dan informasi sangat terbatas, perkembangan komoditas tersebut perlu terus dipantau.",
+   "poin": [
+    "Tidak ada berita yang secara khusus memuat informasi mengenai Kabupaten Bengkulu Tengah.",
+    "Bulog menyalurkan 265 ton bantuan pangan di Bengkulu Selatan dan menyiapkan 1.400 ton beras bantuan untuk Bengkulu Selatan dan Kaur.",
+    "Harga cabai merah naik hingga tembus Rp95 ribu per kg di Pasar Minggu Bengkulu menjelang Natal dan Tahun Baru."
+   ],
+   "perlu_dipantau": [
+    "Potensi dampak kenaikan harga cabai merah di Pasar Minggu Bengkulu terhadap harga di pasar Kabupaten Bengkulu Tengah.",
+    "Ketersediaan pasokan beras dan bantuan pangan di Kabupaten Bengkulu Tengah."
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2026-12-19",
    "metode": "ai",
@@ -380,17 +396,114 @@
    "ringkas": "Tidak ada berita baru yang relevan hari ini.",
    "poin": [],
    "perlu_dipantau": []
-  },
-  {
-   "tanggal": "2026-11-20",
-   "metode": "ekstraktif",
-   "penyedia": "",
-   "ringkas": "Tidak ada berita baru yang relevan hari ini.",
-   "poin": [],
-   "perlu_dipantau": []
   }
  ],
  "berita": [
+  {
+   "id": "aa854b4abad8",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQjUxZ2ltV0tvdWpUMkprRjh3YlhwbDFOVG5SZjRUWmlwUzctWXN2endXU1Y4b0tjU2xvVGd0Vndoem9FaG5NdWxIdV9ZY0lSb3EzRjA0OHRMLThMdk5ibC1UVFZIM1pwbTJzcVdmamJUQTlTSzJqdkxBXzl6d0FtUEhPcXhSc0JhbndDSWlZekNYYS1rTVFEdldRTHRqOVI0MFItTHNhV0t6RzEwQ0ZGajRWaFNERGNwdXVFZGdVQ1ZoZW1YZEo0UjFwZVpuQW9Ecm1heWJFSjVVQzk1eXc?oc=5",
+   "judul": "Bulog Salurkan 265 Ton Bantuan Pangan di Bengkulu Selatan, Sisa Beras Belum Bisa Dibagikan",
+   "sumber": "Tribunbengkulu.com",
+   "tanggal": "2026-12-19",
+   "diakses": "2026-12-20T07:11:07+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Beras"
+   ],
+   "tag": [
+    "intervensi"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
+  {
+   "id": "057707da112f",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVHhWSENfUl9QdUQwMGhYc29BOUhabWZkV3dRR1d3X2VJSDJ0ZXFJcjBGS21hdHJLUW1ZQWdjbktfb2VpUDhZenFPdjVSVF8tTGtuX00xR2hCM1Z3ckdHUTVCZlZsMllkeFlqS1pYLUdrZmZaU3Z1TU40SEdNWkZnY3ZyMDZnWnB4Rk1ZR0RuTEgyWXhhUnpHMExkQ04tUUN3MUpqVmxxdE54WmEwLVNsZjJxbU16U3FwSXZUXzRybFNNRXBsNGVBVnJXdw?oc=5",
+   "judul": "Bulog Siapkan 1.400 Ton Beras Bantuan Pangan untuk Bengkulu Selatan dan Kaur",
+   "sumber": "Tribunbengkulu.com",
+   "tanggal": "2026-12-19",
+   "diakses": "2026-12-20T07:11:07+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Beras"
+   ],
+   "tag": [
+    "intervensi"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
+  {
+   "id": "52dee0054794",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSFF3R3Q4Q08wUW5ab0FDZkxPVUhrZmVPZDBsNkRHYmpmSzZKdDZpVkRYMllpVFlTWW5xeG9WOVIzUEpON3VXNjk4NDBlNDl3VFJlUjliOUFpa0VzMWZoWWo1anZaWTRVdkxXbDliQk91cEMwZDR2dFk5R2tMVFZTUHl4RXNEbnJXb2hrVm1rZGItMHJmYVFobFFsU3h6bW82ZGlodVdYTUlnTWFhbWdLbmQ1WWVGSUZ1NE1VclpmYjNnbm0xZlBiVHRtejNmQkpsMEU5bHc3bENjVzNqUlE2LXZR?oc=5",
+   "judul": "Jelang Natal dan Tahun Baru, Harga Cabai Merah di Pasar Minggu Bengkulu Tembus Rp 95 Ribu per Kg",
+   "sumber": "Tribunbengkulu.com",
+   "tanggal": "2026-12-19",
+   "diakses": "2026-12-20T07:11:07+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [
+    "harga_naik"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "naik",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
   {
    "id": "e05e5107700b",
    "url": "https://mediacenter.bengkulukota.go.id/pemkot-gelar-operasi-pasar-di-pendopo-merah-putih-dan-singaran-pati-besok",
@@ -425,7 +538,7 @@
    "dampak_harga": "tidak jelas",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "f3abdcd611e1",
@@ -6200,157 +6313,16 @@
    "tindak_lanjut": false,
    "harga": [],
    "baru": false
-  },
-  {
-   "id": "5600ce01b76e",
-   "url": "https://bengkulu.antaranews.com/amp/berita/482969/pemkot-bengkulu-anggarkan-rp200-juta-untuk-pasar-murah-di-67-titik",
-   "judul": "Pemkot Bengkulu anggarkan Rp200 juta untuk pasar murah di 67 titik",
-   "sumber": "bengkulu.antaranews.com",
-   "tanggal": "2026-10-20",
-   "diakses": "2026-10-21T07:13:17+07:00",
-   "via": [
-    "google_berita",
-    "tavily"
-   ],
-   "relevansi": "tinggi",
-   "skor": 8,
-   "wilayah": {
-    "target": true,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Daging Ayam",
-    "Telur Ayam",
-    "Daging Sapi",
-    "Bawang Merah",
-    "Bawang Putih",
-    "Cabai Merah",
-    "Minyak Goreng",
-    "Gula Pasir",
-    "Tepung Terigu"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 3023,
-   "sidik_sha256": "9cc50f9fb6b82faf268ff89fc0b10a8d04918b7abf926b45e2517c1f126982ce",
-   "kutipan": "Pemerintah Kota (Pemkot) Bengkulu, Provinsi Bengkulu, menganggarkan dana sebesar Rp200 juta dari anggaran pendapatan dan belanja daerah (APBD) perubahan",
-   "ringkasan": "Pemerintah Kota Bengkulu menganggarkan dana Rp200 juta melalui APBD Perubahan untuk menggelar operasi pasar murah keliling di 67 kelurahan menjelang Natal dan Tahun Baru. Pasar murah ini akan menjual komoditas pangan seperti beras, cabai, minyak goreng, dan daging di bawah harga pasar. Kegiatan ini bertujuan menjaga ketersediaan pasokan dan mencegah lonjakan harga bahan pokok di akhir tahun.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "stabil",
-   "tindak_lanjut": true,
-   "harga": [],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "272e555ff234",
-   "url": "https://www.teropongpublik.co.id/pemkot-bengkulu-anggarkan-rp200-juta-untuk-pasar-murah-akhir-tahun",
-   "judul": "Pemkot Bengkulu Anggarkan Rp200 Juta untuk Pasar Murah Akhir Tahun | Teropong Publik",
-   "sumber": "teropongpublik.co.id",
-   "tanggal": "2026-10-20",
-   "diakses": "2026-10-21T07:13:17+07:00",
-   "via": [
-    "tavily"
-   ],
-   "relevansi": "tinggi",
-   "skor": 8,
-   "wilayah": {
-    "target": true,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Daging Ayam",
-    "Telur Ayam",
-    "Daging Sapi",
-    "Bawang Merah",
-    "Bawang Putih",
-    "Cabai Merah",
-    "Minyak Goreng",
-    "Gula Pasir",
-    "Ikan",
-    "Tepung Terigu"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun",
-    "pasokan",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 15187,
-   "sidik_sha256": "b9d1bcbcef3ba20662e82fbde1b378cc9f899d0b13fc119210c47b25eb23a3fe",
-   "kutipan": "Dalam pelaksanaannya, pasar murah akan menghadirkan berbagai kebutuhan pangan sehari-hari. Komoditas yang disiapkan antara lain beras program Stabilisasi Pasokan dan Harga Pangan (SPHP), minyak goreng, telur ayam, gula p",
-   "ringkasan": "Pemerintah Kota Bengkulu menyiapkan anggaran Rp200 juta dari APBD Perubahan untuk melaksanakan operasi pasar murah di 67 kelurahan menjelang Natal 2026 dan Tahun Baru 2027. Program ini dilakukan untuk menjaga stabilitas harga kebutuhan pokok serta melindungi daya beli masyarakat.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "stabil",
-   "tindak_lanjut": true,
-   "harga": [],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "4b73ad2c7c74",
-   "url": "https://rri.co.id/bintuhan/regional/2827604/dkp-bengkulu-selatan-akan-gelar-pasar-murah",
-   "judul": "DKP Bengkulu Selatan Akan Gelar Pasar Murah - RRI.co.id",
-   "sumber": "rri.co.id",
-   "tanggal": "2026-10-20",
-   "diakses": "2026-10-21T13:36:09+07:00",
-   "via": [
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 6,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Telur Ayam",
-    "Minyak Goreng",
-    "Gula Pasir"
-   ],
-   "tag": [
-    "harga_turun",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 4098,
-   "sidik_sha256": "40dc2ac2fbbce33f6c40d8cdfafad47f529ce824b21dd0a166b882b085663459",
-   "kutipan": "‎Kepala Dinas DKP Bengkulu Selatan, Ir. Haroni mengatakan, berbagai komoditas pangan penting seperti beras, minyak goreng, gula pasir, dan telur ayam akan dijual dengan harga di bawah pasar. Seluruh produk yang disediaka",
-   "ringkasan": "DKP Bengkulu Selatan akan mengadakan Pasar Murah untuk menurunkan harga pangan.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "turun",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false,
-   "penyedia_ai": "openrouter"
   }
  ],
  "statistik": {
-  "hasil_pencarian": 291,
-  "setelah_duplikat": 246,
-  "berita_baru": 1,
+  "hasil_pencarian": 327,
+  "setelah_duplikat": 289,
+  "berita_baru": 3,
   "total_arsip": 97,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
-  "isi_tidak_terbaca": 1,
+  "isi_tidak_terbaca": 3,
   "penyedia_ai": "",
   "model_ai": ""
  },
