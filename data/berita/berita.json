@@ -1,6 +1,14 @@
 {
- "diperbarui": "2026-12-20T07:11:07+07:00",
+ "diperbarui": "2026-12-21T07:14:30+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-21",
+   "metode": "ekstraktif",
+   "penyedia": "",
+   "ringkas": "Tidak ada berita baru yang relevan hari ini.",
+   "poin": [],
+   "perlu_dipantau": []
+  },
   {
    "tanggal": "2026-12-20",
    "metode": "ai",
@@ -388,14 +396,6 @@
    "ringkas": "Tidak ada berita baru yang relevan hari ini.",
    "poin": [],
    "perlu_dipantau": []
-  },
-  {
-   "tanggal": "2026-11-21",
-   "metode": "ekstraktif",
-   "penyedia": "",
-   "ringkas": "Tidak ada berita baru yang relevan hari ini.",
-   "poin": [],
-   "perlu_dipantau": []
   }
  ],
  "berita": [
@@ -432,7 +432,7 @@
    "dampak_harga": "tidak jelas",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "057707da112f",
@@ -467,7 +467,7 @@
    "dampak_harga": "tidak jelas",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "52dee0054794",
@@ -502,7 +502,7 @@
    "dampak_harga": "naik",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "e05e5107700b",
@@ -6228,103 +6228,21 @@
    ],
    "baru": false,
    "penyedia_ai": "gemini"
-  },
-  {
-   "id": "fb89df8124e5",
-   "url": "https://rri.co.id/bengkulu/regional/2828891/pemkot-bengkulu-anggarkan-rp200-juta-untuk-pasar-murah",
-   "judul": "Pemkot Bengkulu Anggarkan Rp200 Juta untuk Pasar Murah - RRI.co.id",
-   "sumber": "rri.co.id",
-   "tanggal": "2026-10-21",
-   "diakses": "2026-10-22T07:09:51+07:00",
-   "via": [
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 7,
-   "wilayah": {
-    "target": false,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Daging Ayam",
-    "Telur Ayam",
-    "Daging Sapi",
-    "Bawang Merah",
-    "Bawang Putih",
-    "Cabai Merah",
-    "Minyak Goreng",
-    "Gula Pasir",
-    "Tepung Terigu"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 5255,
-   "sidik_sha256": "307f7bff323a409ba9adef170da7b8dae98f17f5829ae650710773879b04f589",
-   "kutipan": "Sejumlah kebutuhan pokok akan disediakan dengan harga terjangkau, bahkan di bawah harga pasar. Komoditas tersebut meliputi beras, cabai, minyak goreng, bawang merah, bawang putih, gula pasir, telur ayam, daging ayam poto",
-   "ringkasan": "Pemerintah Kota Bengkulu menganggarkan dana sebesar Rp200 juta untuk mengadakan pasar murah di 67 kelurahan.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": true,
-   "harga": [],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "c5e27c9efdac",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWVNtdy1WNmZhMjVXc1U0NC1HNWU4U21KdEdWOTEzTWg5ajZPWTZkQlpDTTdQakQ2a3c0enhYZHktY2FZSlFKMnlqbExaZWFOUFNMOXlielUwT2ZtTExhVmRfWWliVkZSZC02LWtZamliclBETnV4Tm1YeGs2UTdCbHh3OWZweW53d3VHcFdVRU5lM3pZN0V3UWZVYlF6bkRfa2loaGpja2pTdzZ0YzVTWUxnQ3FYT1liWlNoSElGLVNjUV9KcEFB?oc=5",
-   "judul": "Gerakan Pangan Murah di Bengkulu Utara, Beras SPHP Dijual Rp58 Ribu per 5 Kilogram",
-   "sumber": "RRI.co.id",
-   "tanggal": "2026-10-21",
-   "diakses": "2026-10-22T07:09:51+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 5,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras"
-   ],
-   "tag": [
-    "harga_turun",
-    "intervensi"
-   ],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "turun",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
   }
  ],
  "statistik": {
-  "hasil_pencarian": 327,
-  "setelah_duplikat": 289,
-  "berita_baru": 3,
-  "total_arsip": 97,
+  "hasil_pencarian": 193,
+  "setelah_duplikat": 177,
+  "berita_baru": 0,
+  "total_arsip": 95,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
-  "isi_tidak_terbaca": 3,
+  "isi_tidak_terbaca": 0,
   "penyedia_ai": "",
   "model_ai": ""
  },
- "galat": []
+ "galat": [
+  "Google Berita: harga cabai bawang Bengkulu: HTTPError: HTTP Error 429: Too Many Requests",
+  "Google Berita: harga pangan site:bengkulu.tribunnews.com: HTTPError: HTTP Error 429: Too Many Requests"
+ ]
 }
