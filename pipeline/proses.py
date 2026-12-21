@@ -27,7 +27,7 @@ from . import firestore_sinkron
 from . import berita, sumber_harian, kebijakan_model, trust_cabai, pola_sumber
 from . import ews as modul_ews
 from . import tata_data
-from . import konektor_resmi
+from . import konektor_resmi, publik
 from . import konektor_bps
 from . import kebijakan as modul_kebijakan
 
@@ -365,6 +365,7 @@ def jalankan(konf: Konfigurasi, keluaran: Path, mode_demo: str | None = None, si
     meta["pesan_notifikasi"] = pesan_notifikasi
     _tulis_json(keluaran / "meta.json", meta)
     ringkas["notifikasi"] = pesan_notifikasi
+    publik.tulis_publik(keluaran)
     if tmp:
         shutil.rmtree(tmp, ignore_errors=True)
     return ringkas

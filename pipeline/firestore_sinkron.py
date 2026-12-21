@@ -598,7 +598,7 @@ KOLEKSI_DATA = "lbp_data"
 DOK_DAFTAR = "_daftar"
 # Berkas yang tetap boleh terbuka di hosting: dibutuhkan sebelum login atau tidak memuat harga.
 BERKAS_PUBLIK = {"meta.json", "firebase.json", "pengguna.json", "pengaturan.json", "skema_pengaturan.json", "master.json",
-                 "ai_prompt.json"}
+                 "ai_prompt.json", "publik.json"}
 UKURAN_BAGIAN = 300_000  # karakter; paling banyak 3 bait per karakter, jadi tetap di bawah batas 1 MiB per dokumen
 
 
