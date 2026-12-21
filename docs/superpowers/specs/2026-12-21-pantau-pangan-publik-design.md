@@ -6,13 +6,15 @@ beranda TPID (`site/index.html`, `#beranda-tpid`), tetapi isinya dibuat umum dan
 
 ## Tujuan
 - Satu berkas baru `site/pantau-pangan.html`, tanpa login, tanpa tautan dari menu, dengan `noindex`.
-- Angka selalu terkini: membaca berkas data situs yang sama (`data/*.json`).
+- Angka selalu terkini: membaca satu berkas data khusus `data/publik.json` yang disusun pipeline dari daftar kolom
+  yang diizinkan (bukan menyaring di browser). Alasan: pada mode Firebase, berkas data lain hanya bisa dibaca setelah login,
+  dan berkas lain memuat kolom model/sinyal/sumber.
 - Rapi di laptop, proyektor, dan ponsel.
 
 ## Bukan tujuan
 - Tidak mengubah halaman lama, menu, atau aturan akses.
 - Bukan mode videotron atau slide. Tidak ada kontrol admin.
-- Tidak menutup berkas data di server (situs statis; berkas data tetap terbuka bagi yang tahu alamatnya).
+- Tidak mengubah akses berkas data lain. `publik.json` satu-satunya berkas data yang ditambahkan ke daftar terbuka.
 
 ## Isi
 Ditampilkan: harga utama, peta pasar, grafik pergerakan harga (30/90 hari), perbandingan perubahan harga,
