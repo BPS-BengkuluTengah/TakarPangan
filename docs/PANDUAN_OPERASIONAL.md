@@ -401,6 +401,17 @@ Finder harian (sekitar 180), totalnya sekitar 360 dari 1.000 kredit gratis per b
 **Yang belum terbukti.** Seluruh uji otomatis memakai berkas tiruan. Berapa banyak berita yang benar-benar terbaca dari Google Berita
 dan portal Bengkulu baru diketahui setelah beberapa hari berjalan; lihat "Catatan proses terakhir" di halaman Berita Lokal.
 
+## 5b. Halaman publik Pemantauan Harga Pangan
+
+`pantau-pangan.html` adalah halaman mandiri untuk pemda dan masyarakat umum: bisa dibuka tanpa login, tidak ada di menu mana
+pun, dan diberi `noindex` (alamatnya dibagikan langsung). Isinya harga terkini, peta pasar, grafik pergerakan harga,
+komoditas yang perlu dicermati, perbandingan perubahan harga, inflasi resmi BPS, dan situasi menjelang hari raya. Bagian
+dapur (kebijakan, sumber data, sinyal, model) tidak ditampilkan.
+
+Halaman hanya membaca `data/publik.json`, yang disusun pipeline dari daftar kolom yang diizinkan (`pipeline/publik.py`) dan
+satu-satunya berkas data tambahan yang terbuka pada mode Firebase. Mau menambah isi halaman? Tambahkan kolomnya di
+`susun_publik` lebih dulu, jangan membaca berkas data lain dari halaman.
+
 ## 6. Buletin, laporan, dan notifikasi
 
 - Halaman **Laporan**: buletin mingguan, analisis bulanan, bahan rapat TPID triwulanan, evaluasi semesteran, dan laporan tahunan. Pilih periode lalu

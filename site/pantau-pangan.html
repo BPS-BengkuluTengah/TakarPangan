@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Pemantauan Harga Pangan · Kabupaten Bengkulu Tengah</title>
+  <meta name="description" content="Pemantauan harga pangan Kabupaten Bengkulu Tengah oleh BPS untuk TPID dan masyarakat.">
+  <meta name="theme-color" content="#09121f">
+  <link rel="icon" href="assets/ikon-64.png" type="image/png">
+  <link rel="preload" href="vendor/font/plus-jakarta-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="vendor/font/plus-jakarta-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/app.css">
+  <script src="assets/tema-awal.js"></script>
+  <link rel="stylesheet" href="assets/dasbor.css">
+  <script src="vendor/chart.umd.js" defer></script>
+  <style>#baris-inflasi[hidden] { display: none; }</style>
+</head>
+<body class="halaman-dash">
+<main class="utama dash" id="beranda">
+
+  <header class="dash-banner">
+    <div class="dash-banner-teks">
+      <h1>Pemantauan Harga Pangan</h1>
+      <p class="dash-wilayah">Kabupaten Bengkulu Tengah · BPS Kabupaten Bengkulu Tengah</p>
+    </div>
+    <div class="baris-kontrol">
+      <div class="dash-periode" id="dash-ikon-kalender"><div><small>Periode data</small><strong id="periode">memuat…</strong></div></div>
+    </div>
+  </header>
+  <p class="hari-ini" id="hari-ini" hidden></p>
+
+  <section class="dash-panel" aria-labelledby="judul-utama">
+    <div class="dash-judul"><span class="dash-judul-ikon" data-ikon="keranjang"></span>
+      <div><h2 id="judul-utama">Harga Pangan Hari Ini</h2></div></div>
+    <div class="kartu-prioritas" id="utama"></div>
+  </section>
+
+  <div class="dash-baris dash-baris-1">
+    <section class="dash-panel" aria-labelledby="judul-peta">
+      <div class="dash-judul"><span class="dash-judul-ikon" data-ikon="peta"></span>
+        <div><h2 id="judul-peta">Peta Pasar yang Dipantau</h2><p>Kabupaten Bengkulu Tengah</p></div></div>
+      <div class="peta-bungkus"><div id="peta" aria-label="Peta lokasi pasar"></div></div>
+    </section>
+
+    <section class="dash-panel" aria-labelledby="judul-grafik">
+      <div class="dash-judul dash-judul-lebar"><span class="dash-judul-ikon" data-ikon="tren"></span>
+        <div><h2 id="judul-grafik">Pergerakan Harga</h2><p id="sub-grafik"></p></div>
+        <div class="dash-kontrol">
+          <label class="sr-only" for="pilih-varian">Pilih komoditas</label>
+          <select id="pilih-varian"></select>
+          <div class="segmen" role="group" aria-label="Jenis grafik" id="tipe-grafik">
+            <button type="button" data-tipe="garis" aria-pressed="true">Garis</button>
+            <button type="button" data-tipe="area" aria-pressed="false">Area</button>
+            <button type="button" data-tipe="batang" aria-pressed="false">Batang</button>
+          </div>
+          <div class="segmen" role="group" aria-label="Rentang waktu" id="rentang">
+            <button type="button" data-hari="30" aria-pressed="true">30 hari</button>
+            <button type="button" data-hari="90" aria-pressed="false">90 hari</button>
+          </div>
+        </div>
+      </div>
+      <div class="wadah-grafik dash-grafik"><canvas id="grafik-harga" role="img" aria-label="Grafik pergerakan harga"></canvas></div>
+    </section>
+
+    <section class="dash-panel" aria-labelledby="judul-cermati">
+      <div class="dash-judul"><span class="dash-judul-ikon" data-ikon="bendera"></span>
+        <div><h2 id="judul-cermati">Komoditas yang Perlu Dicermati <small>(kenaikan harga terbesar)</small></h2></div></div>
+      <div class="kartu-prioritas" id="cermati"></div>
+    </section>
+  </div>
+
+  <div class="dash-baris dash-baris-2">
+    <section class="dash-panel" aria-labelledby="judul-banding">
+      <div class="dash-judul"><span class="dash-judul-ikon" data-ikon="kalender"></span>
+        <div><h2 id="judul-banding">Perbandingan Perubahan Harga</h2><p>Rata-rata komoditas utama</p></div></div>
+      <div class="ubin-baris" id="banding"></div>
+    </section>
+
+    <section class="dash-panel" aria-labelledby="judul-hariraya">
+      <div class="dash-judul"><span class="dash-judul-ikon" data-ikon="kalender"></span>
+        <div><h2 id="judul-hariraya">Menjelang Hari Raya</h2></div></div>
+      <div class="hariraya" id="hariraya"></div>
+    </section>
+  </div>
+
+  <div class="dash-baris dash-baris-inflasi" id="baris-inflasi" hidden>
+    <section class="dash-panel" aria-labelledby="judul-inflasi">
+      <div class="dash-judul"><span class="dash-judul-ikon" data-ikon="denyut"></span>
+        <div><h2 id="judul-inflasi">Inflasi Resmi BPS</h2><p>Provinsi Bengkulu, acuan untuk Bengkulu Tengah</p></div></div>
+      <div id="inflasi"></div>
+    </section>
+  </div>
+
+  <footer class="dash-kaki" id="dash-kaki"></footer>
+</main>
+
+<script type="module">
+import { muatJSON, esc, rp, persen, tgl, angka, saatTemaBerubah, muatLeaflet } from "./assets/app.js";
+import { ikon, gambarKomoditas, bulanTahun, htmlSelisih, tglPendek, ringkasHariIni } from "./assets/dashboard.js";
+import { pilihPerhatian, hitungBanding, selisihBulanan, gambarGrafikPublik } from "./assets/pantau-publik.js";
+
+const KOSONG = `<p class="kosong">Data belum tersedia.</p>`;
+document.querySelectorAll("[data-ikon]").forEach((e) => { e.innerHTML = ikon(e.dataset.ikon, 20); });
+document.getElementById("dash-ikon-kalender").insertAdjacentHTML("afterbegin", ikon("kalender", 20));
+/** Tiap bagian gagal sendiri-sendiri: galat di satu bagian tidak mematikan bagian lain. */
+const aman = (id, fn) => { try { return fn(); } catch (e) { console.error(id, e); const el = document.getElementById(id); if (el) el.innerHTML = KOSONG; } };
+
+function kartu(v, label, kelas = "pantau") {
+  const s = selisihBulanan(v);
+  return `<a class="prio ${kelas}" href="#varian=${encodeURIComponent(v.kode)}" aria-label="${esc(v.nama)}: lihat grafik harga">
+    <span class="prio-gambar">${gambarKomoditas(v.kode)}</span>
+    <strong class="prio-nama">${esc(v.nama)}</strong>
+    <span class="prio-harga-dua">
+      <span class="prio-kini"><small>Sekarang</small><b>${v.harga_terakhir === null ? "–" : rp(v.harga_terakhir)}<i>/${esc(v.satuan)}</i></b></span>
+      <span class="prio-lalu"><small>${s ? `Sebulan lalu, ${tglPendek(s.tanggal)}` : "Sebulan lalu"}</small><b>${s ? `${rp(s.lalu)}<i>/${esc(v.satuan)}</i>` : "–"}</b></span>
+    </span>
+    ${htmlSelisih(s, { kelas: "prio-ubah" })}
+    ${label ? `<span class="prio-label">${label}</span>` : ""}</a>`;
+}
+
+function renderUtama(varian, komoditas) {
+  const urut = /cabai|beras|bawang|minyak|gula|telur|ayam/i;
+  const pilih = [...komoditas].sort((a, b) => urut.test(b.nama) - urut.test(a.nama))
+    .map((k) => k.varian.map((kode) => varian.find((v) => v.kode === kode)).find((v) => v && v.harga_terakhir !== null)).filter(Boolean).slice(0, 6);
+  document.getElementById("utama").innerHTML = pilih.length ? pilih.map((v) => kartu(v, "")).join("") : KOSONG;
+}
+
+function renderCermati(varian) {
+  const p = pilihPerhatian(varian);
+  document.getElementById("cermati").innerHTML = p.length ? p.map((v) => kartu(v, `Naik ${persen(v.perubahan.bulanan)} dalam sebulan`, "sedang")).join("") : KOSONG;
+}
+
+function renderBanding(varian, komoditas) {
+  document.getElementById("banding").innerHTML = hitungBanding(varian, komoditas).map((u) => {
+    const tanda = { naik: "▲", turun: "▼", datar: "▬" }[u.arah];
+    if (u.nilai === null) return `<div class="ubin"><div class="ubin-nama">${u.nama}</div><div class="ubin-nilai">–</div><div class="ubin-kecil">(${u.singkat})</div><span class="pil netral">${u.label}</span></div>`;
+    const pil = { naik: "perhatian", turun: "baik", datar: "netral" }[u.arah];
+    return `<div class="ubin"><div class="ubin-nama">${u.nama}</div><div class="ubin-nilai ${u.arah}"><span class="segitiga">${tanda}</span>${persen(u.nilai, 1, true)}</div>
+      <div class="ubin-kecil">(${u.singkat})</div><span class="pil ${pil}">${u.label}</span></div>`;
+  }).join("");
+}
+
+function renderHariRaya(h) {
+  const el = document.getElementById("hariraya");
+  const b = h?.berikutnya;
+  if (!b) { el.innerHTML = KOSONG; return; }
+  const daftar = h.profil_top?.length
+    ? `<ul>${h.profil_top.slice(0, 5).map((p) => `<li>${esc(p.nama)} <span class="hr-kecil">${persen(p.kenaikan_puncak_persen, 0, true)}</span></li>`).join("")}</ul>`
+    : `<p class="kosong">Data hari raya sebelumnya belum tersedia.</p>`;
+  el.innerHTML = `<div class="hr-kotak"><strong>H-${b.hari_menuju}</strong><span>${esc(b.nama)}</span><small>${esc(tgl(b.tanggal, true))}${b.status !== "pasti" ? " (perkiraan)" : ""}</small></div>
+    <div class="hr-tengah"><p>Komoditas yang biasanya naik menjelang hari raya:</p>${daftar}
+      <p class="hr-catatan">Angka di samping nama adalah kenaikan puncak pada hari raya sebelumnya.</p></div>
+    <div class="hr-risiko"><strong>Perlu diwaspadai</strong><ul>
+      <li>Kenaikan harga 1 sampai 3 minggu menjelang hari raya</li>
+      <li>Gangguan pasokan dari luar daerah</li>
+      <li>Peningkatan permintaan rumah tangga</li></ul></div>`;
+}
+
+async function renderInflasi(ib) {
+  if (!ib) return;
+  const m = await import("./assets/inflasi-bps.js");
+  document.getElementById("baris-inflasi").hidden = false;
+  document.getElementById("inflasi").innerHTML = m.panelInflasi(ib);
+  let grafik = null;
+  const gambar = () => { grafik?.destroy(); const k = document.getElementById("grafik-inflasi"); grafik = k ? m.gambarTrenInflasi(k, ib) : null; };
+  gambar();
+  saatTemaBerubah(gambar);
+}
+
+function renderPeta(daftar, varian) {
+  const el = document.getElementById("peta");
+  const ada = daftar.filter((p) => p.lat !== null && p.lat !== undefined && p.lon !== null && p.lon !== undefined);
+  if (!ada.length || !window.L) { el.innerHTML = `<div class="pesan">Peta belum tersedia.</div>`; return; }
+  const nama = Object.fromEntries(varian.map((v) => [v.kode, v.nama]));
+  const peta = L.map("peta", { scrollWheelZoom: false });
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18, attribution: "© kontributor OpenStreetMap" }).addTo(peta);
+  const batas = [];
+  for (const p of ada) {
+    const m = L.marker([p.lat, p.lon], { icon: L.divIcon({ className: "titik-pasar-bungkus", html: `<span class="titik-pasar hijau target"></span>`, iconSize: [18, 18] }), title: p.nama }).addTo(peta);
+    const isi = document.createElement("div");
+    const j = document.createElement("strong"); j.textContent = p.nama; isi.append(j);
+    const ul = document.createElement("ul");
+    ul.style.cssText = "margin:6px 0 0;padding-left:16px;font-size:12px";
+    p.terkini.slice(0, 6).forEach((t) => { const li = document.createElement("li"); li.textContent = `${nama[t.kode_varian] || t.kode_varian}: ${rp(t.harga)} (${tgl(t.tanggal)})`; ul.append(li); });
+    isi.append(ul);
+    m.bindPopup(isi);
+    batas.push([p.lat, p.lon]);
+  }
+  peta.fitBounds(batas, { padding: [34, 34], maxZoom: 12 });
+  setTimeout(() => peta.invalidateSize(), 200);
+}
+
+function siapkanGrafik(varian, komoditas) {
+  const pilih = document.getElementById("pilih-varian");
+  const ada = varian.filter((v) => v.seri?.harga?.length);
+  if (!ada.length) { document.querySelector(".wadah-grafik").innerHTML = `<div class="pesan">Data harga belum tersedia.</div>`; pilih.disabled = true; return; }
+  pilih.innerHTML = komoditas.map((k) => `<optgroup label="${esc(k.nama)}">` + k.varian.filter((kode) => ada.some((v) => v.kode === kode))
+    .map((kode) => `<option value="${esc(kode)}">${esc(varian.find((v) => v.kode === kode).nama)}</option>`).join("") + `</optgroup>`).join("");
+  const dariHash = () => decodeURIComponent((location.hash.match(/varian=([^&]+)/) || [])[1] || "");
+  pilih.value = ada.some((v) => v.kode === dariHash()) ? dariHash() : ada[0].kode;
+  let hari = 30, tipe = "garis", chart = null;
+  const gambar = () => {
+    const v = ada.find((x) => x.kode === pilih.value);
+    if (!v) return;
+    chart?.destroy();
+    chart = gambarGrafikPublik(document.getElementById("grafik-harga"), v, { hari, tipe });
+    document.getElementById("judul-grafik").textContent = `Pergerakan Harga ${v.nama}`;
+    document.getElementById("sub-grafik").textContent = `${bulanTahun(v.seri.tanggal[v.seri.tanggal.length - 1])} (Rp/${v.satuan})`;
+  };
+  pilih.addEventListener("change", gambar);
+  window.addEventListener("hashchange", () => { if (ada.some((v) => v.kode === dariHash())) { pilih.value = dariHash(); gambar(); document.getElementById("judul-grafik").scrollIntoView({ behavior: "smooth", block: "center" }); } });
+  const tombol = (sel, simpan) => document.querySelectorAll(sel).forEach((b) => b.addEventListener("click", () => {
+    document.querySelectorAll(sel).forEach((x) => x.setAttribute("aria-pressed", String(x === b))); simpan(b); gambar();
+  }));
+  tombol("#tipe-grafik button", (b) => { tipe = b.dataset.tipe; });
+  tombol("#rentang button", (b) => { hari = Number(b.dataset.hari); });
+  saatTemaBerubah(gambar);
+  gambar();
+}
+
+try {
+  const p = await muatJSON("publik.json");
+  document.getElementById("periode").textContent = bulanTahun(p.tanggal_data_terakhir);
+  const hari = document.getElementById("hari-ini");
+  aman("hari-ini", () => { hari.innerHTML = `${ikon("lampu", 20)}<span>${esc(ringkasHariIni(p.varian, "bulanan").kalimat)}</span>`; hari.hidden = false; });
+  aman("utama", () => renderUtama(p.varian, p.komoditas));
+  aman("cermati", () => renderCermati(p.varian));
+  aman("banding", () => renderBanding(p.varian, p.komoditas));
+  aman("hariraya", () => renderHariRaya(p.hari_raya));
+  renderInflasi(p.inflasi_bps).catch((e) => console.error(e));
+  aman("pilih-varian", () => siapkanGrafik(p.varian, p.komoditas));
+  muatLeaflet().catch(() => null).then(() => renderPeta(p.pasar, p.varian)).catch((e) => { console.error(e); document.getElementById("peta").innerHTML = `<div class="pesan">Peta belum tersedia.</div>`; });
+  document.getElementById("dash-kaki").innerHTML = `<span><strong>Data:</strong> pemantauan harga pasar oleh BPS Kabupaten Bengkulu Tengah.</span>
+    <strong class="dash-kaki-tengah">${p.mode_demo ? "DATA DEMO, BUKAN ANGKA RESMI" : `DATA PER ${esc(tgl(p.tanggal_data_terakhir, true)).toUpperCase()}`}</strong>
+    <span>Untuk Bengkulu Tengah yang lebih baik.</span>`;
+} catch (e) {
+  console.error(e);
+  for (const id of ["utama", "cermati", "banding", "hariraya", "peta"]) document.getElementById(id).innerHTML = KOSONG;
+  document.querySelector(".wadah-grafik").innerHTML = KOSONG;
+  document.getElementById("periode").textContent = "–";
+} finally {
+  // Layar pembuka situs memudar setelah halaman siap. Halaman lain menandainya lewat kerangka menu, yang tidak dipakai di sini.
+  document.body.classList.add("siap");
+  document.documentElement.classList.add("halaman-siap");
+}
+</script>
+</body>
+</html>

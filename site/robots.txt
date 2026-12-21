@@ -6,3 +6,4 @@ Allow: /tentang.html
 Disallow: /data/
 Disallow: /pengaturan.html
 Disallow: /pengguna.html
+Disallow: /pantau-pangan.html
