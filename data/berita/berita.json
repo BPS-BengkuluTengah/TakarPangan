@@ -1,6 +1,21 @@
 {
- "diperbarui": "2026-12-21T07:14:30+07:00",
+ "diperbarui": "2026-12-22T07:12:05+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-22",
+   "metode": "ai",
+   "penyedia": "openrouter",
+   "ringkas": "Harga cabai merah di Kota Bengkulu naik menjadi Rp100 ribu per kilogram. Pasokan menurun karena penurunan produksi petani lokal, sementara pedagang menambah stok dari luar daerah. Pemkot Bengkulu menyiapkan Rp200 juta untuk operasi pasar murah, sehingga harga dan pasokan perlu dipantau.",
+   "poin": [
+    "Harga cabai merah mencapai Rp100 ribu/kg",
+    "Pasokan menurun karena penurunan produksi petani",
+    "Pemkot menyiapkan dana Rp200 juta untuk operasi pasar"
+   ],
+   "perlu_dipantau": [
+    "stabilitas harga dan pasokan cabai merah"
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2026-12-21",
    "metode": "ekstraktif",
@@ -388,17 +403,322 @@
    "ringkas": "Tidak ada berita baru yang relevan hari ini.",
    "poin": [],
    "perlu_dipantau": []
-  },
-  {
-   "tanggal": "2026-11-22",
-   "metode": "ekstraktif",
-   "penyedia": "",
-   "ringkas": "Tidak ada berita baru yang relevan hari ini.",
-   "poin": [],
-   "perlu_dipantau": []
   }
  ],
  "berita": [
+  {
+   "id": "4a5ee98a550f",
+   "url": "https://bengkulu.antaranews.com/berita/490718/harga-cabai-merah-di-kota-bengkulu-capai-rp100-ribu-per-kilogram",
+   "judul": "Harga cabai merah di Kota Bengkulu capai Rp100 ribu per kilogram - ANTARA News Bengkulu",
+   "sumber": "bengkulu.antaranews.com",
+   "tanggal": "2026-12-21",
+   "diakses": "2026-12-22T07:12:05+07:00",
+   "via": [
+    "tavily"
+   ],
+   "relevansi": "sedang",
+   "skor": 9,
+   "wilayah": {
+    "target": false,
+    "pembanding": [
+     "kota bengkulu"
+    ],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah",
+    "Beras",
+    "Daging Ayam",
+    "Telur Ayam",
+    "Daging Sapi",
+    "Bawang Merah",
+    "Bawang Putih",
+    "Cabai Rawit",
+    "Minyak Goreng",
+    "Gula Pasir"
+   ],
+   "tag": [
+    "harga_naik",
+    "harga_turun",
+    "intervensi"
+   ],
+   "isi_terbaca": true,
+   "catatan_baca": "",
+   "panjang_teks": 2808,
+   "sidik_sha256": "97f466cdb512d3a1595ede1e95cc09e4b4dcaca40f258c5af9687f11e07ca780",
+   "kutipan": "Naiknya harga sejumlah komoditi cabai disebabkan karena berkurangnya stok cabai merah dari petani di wilayah Provinsi Bengkulu, menyebabkan sejumlah pedagang cabai merah di Kota Bengkulu mengambil stok cabai merah dari d",
+   "ringkasan": "Harga cabai merah di Kota Bengkulu naik mencapai Rp95 ribu hingga Rp100 ribu per kilogram, serta diikuti kenaikan harga cabai rawit merah dan cabai rawit hijau akibat berkurangnya pasokan dari petani lokal. Menanggapi kondisi tersebut, pedagang mendatangkan stok dari luar daerah dan Pemkot Bengkulu menganggarkan Rp200 juta untuk menggelar operasi pasar murah.",
+   "metode_ringkas": "ai",
+   "dampak_harga": "naik",
+   "tindak_lanjut": true,
+   "harga": [
+    {
+     "komoditas": "Cabai Merah",
+     "kode_komoditas": "CMR",
+     "kode_varian": null,
+     "nilai": 95000,
+     "satuan": "kg",
+     "peran_wilayah": "pembanding",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Kota Bengkulu (ANTARA) - Harga cabai merah jelang Perayaan Natal dan Tahun Baru 2027 di sejumlah pasar di Kota Bengkulu mengalami kenaikan Rp95 ribu hingga Rp100 ribu per kilogram yang sebelumnya Rp80 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "harga jual cabai merah saat ini di pasar Kota Bengkulu",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-22"
+     }
+    },
+    {
+     "komoditas": "Cabai Merah",
+     "kode_komoditas": "CMR",
+     "kode_varian": null,
+     "nilai": 100000,
+     "satuan": "kg",
+     "peran_wilayah": "pembanding",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Kota Bengkulu (ANTARA) - Harga cabai merah jelang Perayaan Natal dan Tahun Baru 2027 di sejumlah pasar di Kota Bengkulu mengalami kenaikan Rp95 ribu hingga Rp100 ribu per kilogram yang sebelumnya Rp80 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "harga jual cabai merah saat ini di pasar Kota Bengkulu",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-22"
+     }
+    },
+    {
+     "komoditas": "Cabai Merah",
+     "kode_komoditas": "CMR",
+     "kode_varian": null,
+     "nilai": 80000,
+     "satuan": "kg",
+     "peran_wilayah": "pembanding",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Kota Bengkulu (ANTARA) - Harga cabai merah jelang Perayaan Natal dan Tahun Baru 2027 di sejumlah pasar di Kota Bengkulu mengalami kenaikan Rp95 ribu hingga Rp100 ribu per kilogram yang sebelumnya Rp80 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "lama",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "harga cabai merah pada waktu sebelumnya di pasar Kota Bengkulu",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-22"
+     }
+    },
+    {
+     "komoditas": "Cabai Rawit",
+     "kode_komoditas": "CRW",
+     "kode_varian": "CRW02",
+     "nilai": 80000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Ia menyebut bahwa kenaikan harga juga terjadi pada komoditas cabai rawit merah yang mencapai Rp80 ribu per kilogram yang sebelumnya Rp70 ribu per kilogram dan cabai rawit hijau mencapai Rp60 ribu yang sebelumnya Rp55 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "harga jual cabai rawit merah saat ini di pasar Kota Bengkulu",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-22"
+     }
+    },
+    {
+     "komoditas": "Cabai Rawit",
+     "kode_komoditas": "CRW",
+     "kode_varian": "CRW02",
+     "nilai": 70000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Ia menyebut bahwa kenaikan harga juga terjadi pada komoditas cabai rawit merah yang mencapai Rp80 ribu per kilogram yang sebelumnya Rp70 ribu per kilogram dan cabai rawit hijau mencapai Rp60 ribu yang sebelumnya Rp55 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "lama",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "harga cabai rawit merah pada waktu sebelumnya di pasar Kota Bengkulu",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-22"
+     }
+    },
+    {
+     "komoditas": "Cabai Rawit",
+     "kode_komoditas": "CRW",
+     "kode_varian": "CRW01",
+     "nilai": 55000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Ia menyebut bahwa kenaikan harga juga terjadi pada komoditas cabai rawit merah yang mencapai Rp80 ribu per kilogram yang sebelumnya Rp70 ribu per kilogram dan cabai rawit hijau mencapai Rp60 ribu yang sebelumnya Rp55 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "lama",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "harga cabai rawit hijau pada waktu sebelumnya di pasar Kota Bengkulu",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-22"
+     }
+    }
+   ],
+   "baru": true,
+   "penyedia_ai": "gemini"
+  },
+  {
+   "id": "a5ae44927364",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX1I1eE03Sk02X2Njby1ZbDhTTnBEM2RSd2RVMU45RmFYRXVqQjRZQ094Z0hTUXdoYVdUVTBuQ0doTG5iT0JTR19NaHlnaUhtUk5MZ1laRGhSTHlheTRoTnV2d2F2N0YwNnRlOHRYZDRQaHAxM2lhLTdjMUQ4T2R5RjhfRXZBbnFTc2lnblBQMnp2VWxwNm5TZ2RzR0JrbFA0ZkRSU25GR3RrVDNaUVZ1TEhsakNoWTl0R1JIbDM0UDnSAcYBQVVfeXFMT0d4M3hfMzNNQWZOenJHVm1jTi1ZM1ppNkJFdExSOGRiSXFXaDJrR2pTTnNEZ2JRSlJpUllVYmVZbXR3b2tqUS1aLXRkTDhJZlJTcG9oWkpibnljZzFRNGdSYWVUcW9LTHNOYzFVTDhhR3o4SUNjNENQcGY5VVJYUG5pelpFUGlLYmxKR2pTbUFlZFBERjZvWXBpS1R2NlN4SDk4dURlWDhzX2l4RF8xMHl6Tm1WWWl4VGxOWHdRekozQjE4N213?oc=5",
+   "judul": "Disperdagrin Kota Bengkulu: Harga Cabai Merah di Bengkulu Capai Rp100 Ribu Per Kilogram",
+   "sumber": "Koran Jakarta",
+   "tanggal": "2026-12-21",
+   "diakses": "2026-12-22T07:12:05+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 6,
+   "wilayah": {
+    "target": false,
+    "pembanding": [
+     "kota bengkulu"
+    ],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
+  {
+   "id": "c46a962ae809",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXd2eW9rRE5VM3FEcTNPMVd6VzJsajFSRFRHb25GQ1pFclV0T3k2Si1KSlI4Y0tGVVdVWjJxQVVwNGwyMjdPOC1jLU5FRzJka2Q2LVNQc1pCSGhRYVE1Q0pfUC1hMllBaEhqbWg2MXRBb21seXdDYmE5M3FBSEZrTmlTdV8tTVhwU3NlRnNuaFlsc2tEanpiODdRbk9xY1UwYkc5TXhVZ0d1MnYz0gGsAUFVX3lxTE45d3Z5b2tETlUzcURxM08xV3pXMmxqMVJEVEdvbkZDWkVyVXRPeTZKLUpKUjhjS0ZVV1VaMnFBVXA0bDIyN084LWMtTkVHMmRrZDYtU1BzWkJIaFFhUTVDSl9QLWEyWUFoSGptaDYxdEFvbWx5d0NiYTkzcUFIRmtOaVN1Xy1NWHBTc2VGc25oWWxza0RqemI4N1FuT3FjVTBiRzlNeFVnR3UydjM?oc=5",
+   "judul": "Harga cabai merah di Kota Bengkulu capai Rp100 ribu per kilogram",
+   "sumber": "ANTARA News",
+   "tanggal": "2026-12-21",
+   "diakses": "2026-12-22T07:12:05+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 6,
+   "wilayah": {
+    "target": false,
+    "pembanding": [
+     "kota bengkulu"
+    ],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
+  {
+   "id": "7d76ce9f7531",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQemFrYXFfdzROVmJrRmlJeW9aMDJwVHVJQWg2eldtcW1FLTdUYXdNZG9pV3hmUzE3anU4LVlKWnlBNDJvZDQzTWtKOENNMkxmWG0zOFFaXzN3aW0ySTEyZmJEOVU3N21hSnhWVEFFazBGdlZoTmlUdXYtS1h0OHBTcGRnM19oeXUwaVVlNnpROHA0NnV5dVA2eGhhcEZuTGVXaHBUY3VuQnRsbXVaWW85MnA0emRpUmh6TmRnLXl3RFM2REliR0tBV0x0QVI2TldzbFpzR0Y5eGI0dw?oc=5",
+   "judul": "Harga Cabai Merah di Kota Bengkulu Tembus Rp100 Ribu per Kilogram Jelang Nataru, Pasokan Petani Berkurang",
+   "sumber": "pantau.com",
+   "tanggal": "2026-12-21",
+   "diakses": "2026-12-22T07:12:05+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 6,
+   "wilayah": {
+    "target": false,
+    "pembanding": [
+     "kota bengkulu"
+    ],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [
+    "harga_naik"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "naik",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
+  {
+   "id": "8f75fc26378c",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSFluM3FPVTh5WktVMEc5cDlCdVRzdFVjcHZwQnZrWjlPaGVxbnhPcFBuLTk5T0tSbmtQMWttNXNjR2h1RDQzSDhmelpIQVg0NzN3all6b3BDUjJLbUhORnp4UG5rS0tKN1hDZE9LSW9UdUVCZkhDRk1sdEx2Tnl1NXFiMDhMXzdkaGl6LVlYMTFRT1Z2MXo0OG9DeERfSG40UVJjNTBocXlSY3ZiTG5vVHhwTFl4UTRMdmFoczRUZG5RR2lucFBr0gHMAUFVX3lxTE53Ql9PR1NRdVh5aEl3WEM4WWpseXgxTVp0enF2bDNGd0RFakh1NFl1RzktenZ2SGYzOXRpNXZQaHY1bmhYcnhFMzZvV0g3b3JrY2ZwMndqSWcxQlRnWXV2S19DX2gydXdYM2hTdVhVSTBNTVRuTEY2VzhIZ3htQnRKU25wb3NyZDROX2NoUTlDbWNBOTJQVk1qbnpSNVE2WEl2Ri1xbXF1MkYyck9iZ3hOVUpnSkVJWGJGcjhFRVo4clFiNFJwVTVrUXlTYQ?oc=5",
+   "judul": "Harga Cabai Merah di Bengkulu Tembus Rp100 Ribu per Kilogram, Pemkot Siapkan Operasi Pasar",
+   "sumber": "tvOneNews",
+   "tanggal": "2026-12-21",
+   "diakses": "2026-12-22T07:12:05+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [
+    "harga_naik",
+    "intervensi"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "naik",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
   {
    "id": "aa854b4abad8",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQjUxZ2ltV0tvdWpUMkprRjh3YlhwbDFOVG5SZjRUWmlwUzctWXN2endXU1Y4b0tjU2xvVGd0Vndoem9FaG5NdWxIdV9ZY0lSb3EzRjA0OHRMLThMdk5ibC1UVFZIM1pwbTJzcVdmamJUQTlTSzJqdkxBXzl6d0FtUEhPcXhSc0JhbndDSWlZekNYYS1rTVFEdldRTHRqOVI0MFItTHNhV0t6RzEwQ0ZGajRWaFNERGNwdXVFZGdVQ1ZoZW1YZEo0UjFwZVpuQW9Ecm1heWJFSjVVQzk1eXc?oc=5",
@@ -6000,249 +6320,18 @@
    "tindak_lanjut": false,
    "harga": [],
    "baru": false
-  },
-  {
-   "id": "84f92db20cfa",
-   "url": "https://radarutara.disway.id/amp/685031/gpm-diserbu-warga-beras-sphp-hingga-cabai-merah-di-bawah-harga-pasar",
-   "judul": "GPM Diserbu Warga, Beras SPHP hingga Cabai Merah di Bawah Harga Pasar",
-   "sumber": "radarutara.disway.id",
-   "tanggal": "2026-10-22",
-   "diakses": "2026-10-25T07:04:44+07:00",
-   "via": [
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 10,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Cabai Merah",
-    "Daging Ayam",
-    "Telur Ayam",
-    "Bawang Merah",
-    "Bawang Putih",
-    "Minyak Goreng"
-   ],
-   "tag": [
-    "harga_turun",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 8048,
-   "sidik_sha256": "7368d767244d40d9e86e737b7559999f5ec515f1a8bbed64e19c0548c509d57f",
-   "kutipan": "Kegiatan ini menyediakan berbagai kebutuhan pokok dengan harga terjangkau, di antaranya beras SPHP Rp58 ribu per 5 kilogram, Minyak Kita Rp15.500 per kilogram, bawang merah Rp30 ribu per kilogram, bawang putih Rp29 ribu ",
-   "ringkasan": "Dinas Ketahanan Pangan Kabupaten Bengkulu Utara mengadakan Gerakan Pangan Murah (GPM) pada 21-22 Oktober 2026 untuk menstabilkan harga dan menjaga daya beli masyarakat. Berbagai kebutuhan pokok seperti beras SPHP, Minyak Kita, bawang, telur, daging ayam ras, dan cabai merah keriting dijual dengan harga di bawah harga pasar.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "stabil",
-   "tindak_lanjut": true,
-   "harga": [
-    {
-     "komoditas": "Beras",
-     "kode_komoditas": "BRS",
-     "kode_varian": null,
-     "nilai": 15500,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Kegiatan ini menyediakan berbagai kebutuhan pokok dengan harga terjangkau, di antaranya beras SPHP Rp58 ribu per 5 kilogram, Minyak Kita Rp15.500 per kilogram, bawang merah Rp30 ribu per kilogram, bawang putih Rp29 ribu per kilogram.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "provinsi bengkulu",
-      "komoditas_cocok": false,
-      "alasan": "Merupakan harga untuk Minyak Kita dalam program bukan beras.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-25"
-     }
-    },
-    {
-     "komoditas": "Bawang Merah",
-     "kode_komoditas": "BWM",
-     "kode_varian": null,
-     "nilai": 30000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Kegiatan ini menyediakan berbagai kebutuhan pokok dengan harga terjangkau, di antaranya beras SPHP Rp58 ribu per 5 kilogram, Minyak Kita Rp15.500 per kilogram, bawang merah Rp30 ribu per kilogram, bawang putih Rp29 ribu per kilogram.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga bawang merah yang dijual dalam kegiatan Gerakan Pangan Murah.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-25"
-     }
-    },
-    {
-     "komoditas": "Bawang Putih",
-     "kode_komoditas": "BWP",
-     "kode_varian": null,
-     "nilai": 29000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Kegiatan ini menyediakan berbagai kebutuhan pokok dengan harga terjangkau, di antaranya beras SPHP Rp58 ribu per 5 kilogram, Minyak Kita Rp15.500 per kilogram, bawang merah Rp30 ribu per kilogram, bawang putih Rp29 ribu per kilogram.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga bawang putih yang dijual dalam kegiatan Gerakan Pangan Murah.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-25"
-     }
-    },
-    {
-     "komoditas": "Telur Ayam",
-     "kode_komoditas": "TLR",
-     "kode_varian": null,
-     "nilai": 49000,
-     "satuan": "karpet",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Serta telur Rp49 ribu per karpet, daging ayam ras Rp35 ribu per kilogram, dan cabai merah keriting Rp68 ribu per kilogram.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga telur dalam kegiatan Gerakan Pangan Murah.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-25"
-     }
-    },
-    {
-     "komoditas": "Daging Ayam",
-     "kode_komoditas": "DAY",
-     "kode_varian": null,
-     "nilai": 35000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Serta telur Rp49 ribu per karpet, daging ayam ras Rp35 ribu per kilogram, dan cabai merah keriting Rp68 ribu per kilogram.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga daging ayam ras dalam kegiatan Gerakan Pangan Murah.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-25"
-     }
-    },
-    {
-     "komoditas": "Cabai Merah",
-     "kode_komoditas": "CMR",
-     "kode_varian": "CMR02",
-     "nilai": 68000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Serta telur Rp49 ribu per karpet, daging ayam ras Rp35 ribu per kilogram, dan cabai merah keriting Rp68 ribu per kilogram.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga cabai merah keriting dalam kegiatan Gerakan Pangan Murah.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-25"
-     }
-    }
-   ],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "875bdce11263",
-   "url": "https://beritaanda.net/adakan-pasar-murah-pemkab-oki-hadirkan-pangan-bersubsidi-untuk-warga",
-   "judul": "Adakan Pasar Murah, Pemkab OKI Hadirkan Pangan Bersubsidi untuk Warga - BERITAANDA.NET",
-   "sumber": "beritaanda.net",
-   "tanggal": "2026-10-22",
-   "diakses": "2026-10-24T07:11:38+07:00",
-   "via": [
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 6,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Daging Ayam",
-    "Telur Ayam",
-    "Bawang Merah",
-    "Cabai Merah",
-    "Minyak Goreng",
-    "Ikan"
-   ],
-   "tag": [
-    "harga_turun",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 30000,
-   "sidik_sha256": "3ee4fdf12403ded846058c1dc1775d3462b82449adb479245b046937ea4435ba",
-   "kutipan": "Sahrul menambahkan, operasi pasar murah tersebut dilaksanakan Pemkab OKI bersama TPID dan Bank Sumsel Babel sebagai upaya menjaga stabilitas harga pangan sekaligus meningkatkan daya beli masyarakat. Hasil sidak dan penin",
-   "ringkasan": "Pemerintah Kabupaten OKI mengadakan pasar murah untuk menyediakan pangan bersubsidi bagi warga.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": true,
-   "harga": [
-    {
-     "komoditas": "Minyak Goreng",
-     "kode_komoditas": "MGR",
-     "kode_varian": null,
-     "nilai": 11500,
-     "satuan": "liter",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "turun",
-     "bukti": "Adapun tujuh kelompok komoditas pangan yang dijual dengan harga subsidi terdiri atas minyak goreng Minyakita seharga Rp11.500 per liter, turun dari harga normal Rp15.500.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "luar provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga subsidi Minyakita dalam pasar murah di Kabupaten OKI Sumatera Selatan.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-24"
-     }
-    }
-   ],
-   "baru": false,
-   "penyedia_ai": "gemini"
   }
  ],
  "statistik": {
-  "hasil_pencarian": 193,
-  "setelah_duplikat": 177,
-  "berita_baru": 0,
-  "total_arsip": 95,
-  "kandidat_harga_baru": 0,
-  "harga_dinilai_ai": 0,
-  "isi_tidak_terbaca": 0,
-  "penyedia_ai": "",
-  "model_ai": ""
+  "hasil_pencarian": 276,
+  "setelah_duplikat": 232,
+  "berita_baru": 5,
+  "total_arsip": 98,
+  "kandidat_harga_baru": 6,
+  "harga_dinilai_ai": 6,
+  "isi_tidak_terbaca": 4,
+  "penyedia_ai": "gemini",
+  "model_ai": "gemini-3.8-flash"
  },
- "galat": [
-  "Google Berita: harga cabai bawang Bengkulu: HTTPError: HTTP Error 429: Too Many Requests",
-  "Google Berita: harga pangan site:bengkulu.tribunnews.com: HTTPError: HTTP Error 429: Too Many Requests"
- ]
+ "galat": []
 }
