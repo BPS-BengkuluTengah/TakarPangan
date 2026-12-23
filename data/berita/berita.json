@@ -1,6 +1,14 @@
 {
- "diperbarui": "2026-12-22T07:12:05+07:00",
+ "diperbarui": "2026-12-23T07:17:40+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-23",
+   "metode": "ekstraktif",
+   "penyedia": "",
+   "ringkas": "Tidak ada berita baru yang relevan hari ini.",
+   "poin": [],
+   "perlu_dipantau": []
+  },
   {
    "tanggal": "2026-12-22",
    "metode": "ai",
@@ -395,14 +403,6 @@
     "Kepastian distribusi stok Bulog ke pasaran lokal Bengkulu Tengah."
    ],
    "kalimat_dibuang": 0
-  },
-  {
-   "tanggal": "2026-11-23",
-   "metode": "ekstraktif",
-   "penyedia": "",
-   "ringkas": "Tidak ada berita baru yang relevan hari ini.",
-   "poin": [],
-   "perlu_dipantau": []
   }
  ],
  "berita": [
@@ -573,7 +573,7 @@
      }
     }
    ],
-   "baru": true,
+   "baru": false,
    "penyedia_ai": "gemini"
   },
   {
@@ -609,7 +609,7 @@
    "dampak_harga": "tidak jelas",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "c46a962ae809",
@@ -644,7 +644,7 @@
    "dampak_harga": "tidak jelas",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "7d76ce9f7531",
@@ -681,7 +681,7 @@
    "dampak_harga": "naik",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "8f75fc26378c",
@@ -717,7 +717,7 @@
    "dampak_harga": "naik",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "aa854b4abad8",
@@ -6022,316 +6022,18 @@
    "harga": [],
    "baru": false,
    "penyedia_ai": "gemini"
-  },
-  {
-   "id": "bdf4ddf95a97",
-   "url": "https://bengkulu.antaranews.com/amp/berita/483351/pemkab-rejang-lebong-gelar-pasar-murah-untuk-menekan-laju-inflasi",
-   "judul": "Pemkab Rejang Lebong gelar pasar murah untuk menekan laju inflasi - ANTARA News Bengkulu",
-   "sumber": "bengkulu.antaranews.com",
-   "tanggal": "2026-10-23",
-   "diakses": "2026-10-24T07:11:38+07:00",
-   "via": [
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 6,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Telur Ayam",
-    "Bawang Merah",
-    "Bawang Putih",
-    "Cabai Merah",
-    "Minyak Goreng",
-    "Gula Pasir",
-    "Tepung Terigu"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 9972,
-   "sidik_sha256": "eea4e67a6b30a22d070b2ff8170067769335fd6460317402ab483f39b2a9fd91",
-   "kutipan": "Selanjutnya, minyak goreng Fortune dijual Rp21.000 per liter, Minyakita Rp15.000 per liter, gula pasir Rp17.000 per kg, tepung terigu Rp10.000 per kg, dan mi instan Rp3.000 per bungkus. Selain itu, panitia menyediakan sa",
-   "ringkasan": "Pemerintah Kabupaten Rejang Lebong, Provinsi Bengkulu, menggelar pasar murah atau Gerakan Pangan Murah (GPM). Kegiatan ini dilakukan untuk menekan laju inflasi.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": true,
-   "harga": [
-    {
-     "komoditas": "Cabai Merah",
-     "kode_komoditas": "CMR",
-     "kode_varian": null,
-     "nilai": 65000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Sejumlah komoditas yang dijual antara lain cabai merah seharga Rp65.000 per kilogram dari harga pasaran yang mencapai Rp80.000 per kg, bawang merah Rp28.000 per kg, dan bawang putih Rp25.000 per kg.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga cabai merah yang dijual pada kegiatan pasar murah Pemkab Rejang Lebong.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-24"
-     }
-    },
-    {
-     "komoditas": "Cabai Merah",
-     "kode_komoditas": "CMR",
-     "kode_varian": null,
-     "nilai": 80000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Sejumlah komoditas yang dijual antara lain cabai merah seharga Rp65.000 per kilogram dari harga pasaran yang mencapai Rp80.000 per kg, bawang merah Rp28.000 per kg, dan bawang putih Rp25.000 per kg.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "pasar",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga cabai merah di pasaran umum wilayah Rejang Lebong saat berita dibuat.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-24"
-     }
-    },
-    {
-     "komoditas": "Bawang Merah",
-     "kode_komoditas": "BWM",
-     "kode_varian": null,
-     "nilai": 28000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Sejumlah komoditas yang dijual antara lain cabai merah seharga Rp65.000 per kilogram dari harga pasaran yang mencapai Rp80.000 per kg, bawang merah Rp28.000 per kg, dan bawang putih Rp25.000 per kg.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga bawang merah yang dijual dalam kegiatan operasi pasar murah Rejang Lebong.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-24"
-     }
-    },
-    {
-     "komoditas": "Bawang Putih",
-     "kode_komoditas": "BWP",
-     "kode_varian": null,
-     "nilai": 25000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Sejumlah komoditas yang dijual antara lain cabai merah seharga Rp65.000 per kilogram dari harga pasaran yang mencapai Rp80.000 per kg, bawang merah Rp28.000 per kg, dan bawang putih Rp25.000 per kg.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga bawang putih yang dijual dalam kegiatan operasi pasar murah Rejang Lebong.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-24"
-     }
-    },
-    {
-     "komoditas": "Minyak Goreng",
-     "kode_komoditas": "MGR",
-     "kode_varian": null,
-     "nilai": 21000,
-     "satuan": "liter",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Selanjutnya, minyak goreng Fortune dijual Rp21.000 per liter, Minyakita Rp15.000 per liter, gula pasir Rp17.000 per kg, tepung terigu Rp10.000 per kg, dan mi instan Rp3.000 per bungkus.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga minyak goreng Fortune pada pasar murah di Kabupaten Rejang Lebong.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-24"
-     }
-    },
-    {
-     "komoditas": "Minyak Goreng",
-     "kode_komoditas": "MGR",
-     "kode_varian": null,
-     "nilai": 15000,
-     "satuan": "liter",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Selanjutnya, minyak goreng Fortune dijual Rp21.000 per liter, Minyakita Rp15.000 per liter, gula pasir Rp17.000 per kg, tepung terigu Rp10.000 per kg, dan mi instan Rp3.000 per bungkus.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga Minyakita pada kegiatan operasi pasar murah di Kabupaten Rejang Lebong.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-24"
-     }
-    },
-    {
-     "komoditas": "Gula Pasir",
-     "kode_komoditas": "GLP",
-     "kode_varian": null,
-     "nilai": 17000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Selanjutnya, minyak goreng Fortune dijual Rp21.000 per liter, Minyakita Rp15.000 per liter, gula pasir Rp17.000 per kg, tepung terigu Rp10.000 per kg, dan mi instan Rp3.000 per bungkus.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga gula pasir pada kegiatan pasar murah Pemkab Rejang Lebong.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-24"
-     }
-    },
-    {
-     "komoditas": "Tepung Terigu",
-     "kode_komoditas": "TPG",
-     "kode_varian": "TPG01",
-     "nilai": 10000,
-     "satuan": "kg",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Selanjutnya, minyak goreng Fortune dijual Rp21.000 per liter, Minyakita Rp15.000 per liter, gula pasir Rp17.000 per kg, tepung terigu Rp10.000 per kg, dan mi instan Rp3.000 per bungkus.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga tepung terigu pada program pasar murah di Kabupaten Rejang Lebong.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-24"
-     }
-    },
-    {
-     "komoditas": "Telur Ayam",
-     "kode_komoditas": "TLR",
-     "kode_varian": null,
-     "nilai": 46000,
-     "satuan": "karpet",
-     "peran_wilayah": "tidak jelas",
-     "pasar": null,
-     "arah": "",
-     "bukti": "Selain itu, panitia menyediakan satu ton beras Stabilisasi Pasokan dan Harga Pangan (SPHP) seharga Rp58.000 per kemasan 5 kilogram, serta 100 karpet telur ayam yang dijual Rp46.000 per karpet.",
-     "status": "kandidat",
-     "cek_ai": {
-      "jenis": "program",
-      "lingkup": "wilayah lain di provinsi bengkulu",
-      "komoditas_cocok": true,
-      "alasan": "Harga telur ayam yang disediakan pada kegiatan pasar murah Rejang Lebong.",
-      "penyedia": "gemini",
-      "tanggal": "2026-10-24"
-     }
-    }
-   ],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "4d2d5ced8515",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb0R6YkFVWkxoUDQtNkx0MHZuWlNMajA4SlhhOGZGS0VYTDRxRjdOQS1NcWw5Y1ZuSFFvUkpCVy1sVUExRkliaXk5eGljRC1IQ1AwbWpCbTJFQU5KLXhpRU5ETlViR3lJMmpKTFFuekF0c0QzUXc1VjRJdUdGZFUxOGp4M3NnbW5CdHhQT2o2azVaWk5LMlFabEJKbllrWlF2SU90ZEE5MmJRbFVlWUxkdHFKWFczT0JPZHRjbmpNYlhQRGd5X2tGRlpYbkUya3o4QlHSAdcBQVVfeXFMTTVWSVU5X3l6bHdscFJMclF6el8tRW5ldGpiNm5XRGRGTV9VcW4xeTJyZVhJT3hzN3dIbmxMSVl5b1RzQkNzaDJEQy1PRUpockhxS2RvZ1hnOEJBcW1vU3U1Qlp0bDV1X2Z5VlRLSzAycGJhdFdRUHZMMFdLbVluYjdiQjNxUzY4OHRKVUpVR2pjYjhqSFViWFBTMzd1VkliX2F3NFJCZDRaWlNBV1hZcmUwVXhEVnVIQzBGNXZUcDdhdWMyNDZmMVhwc3NDSFZhWmprT0c3eFk?oc=5",
-   "judul": "BULOG Bengkulu Gelar Gerakan Pangan Murah, Beras SPHP Dijual Rp58 Ribu per 5 Kg - Bengkulu Network",
-   "sumber": "Bengkulu Network",
-   "tanggal": "2026-10-23",
-   "diakses": "2026-10-26T07:09:23+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 5,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras"
-   ],
-   "tag": [
-    "harga_turun",
-    "intervensi"
-   ],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "turun",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
-  },
-  {
-   "id": "8955f6be69a8",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNVZJVTlfeXpsd2xwUkxyUXp6Xy1FbmV0amI2bldEZEZNX1VxbjF5MnJlWElPeHM3d0hubExJWXlvVHNCQ3NoMkRDLU9FSmhySHFLZG9nWGc4QkFxbW9TdTVCWnRsNXVfZnlWVEtLMDJwYmF0V1FQdkwwV0ttWW5iN2JCM3FTNjg4dEpVSlVHamNiOGpIVWJYUFMzN3VWSWJfYXc0UkJkNFpaU0FXWFlyZTBVeERWdUhDMEY1dlRwN2F1YzI0NmYxWHBzc0NIVmFaamtPRzd4WdIB1wFBVV95cUxNNVZJVTlfeXpsd2xwUkxyUXp6Xy1FbmV0amI2bldEZEZNX1VxbjF5MnJlWElPeHM3d0hubExJWXlvVHNCQ3NoMkRDLU9FSmhySHFLZG9nWGc4QkFxbW9TdTVCWnRsNXVfZnlWVEtLMDJwYmF0V1FQdkwwV0ttWW5iN2JCM3FTNjg4dEpVSlVHamNiOGpIVWJYUFMzN3VWSWJfYXc0UkJkNFpaU0FXWFlyZTBVeERWdUhDMEY1dlRwN2F1YzI0NmYxWHBzc0NIVmFaamtPRzd4WQ?oc=5",
-   "judul": "BULOG Bengkulu Gelar Gerakan Pangan Murah, Beras SPHP Dijual Rp58 Ribu per 5 Kg - Bengkulu Network",
-   "sumber": "Bengkulu Network",
-   "tanggal": "2026-10-23",
-   "diakses": "2026-10-24T07:11:38+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 5,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras"
-   ],
-   "tag": [
-    "harga_turun",
-    "intervensi"
-   ],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "turun",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
   }
  ],
  "statistik": {
-  "hasil_pencarian": 276,
-  "setelah_duplikat": 232,
-  "berita_baru": 5,
-  "total_arsip": 98,
-  "kandidat_harga_baru": 6,
-  "harga_dinilai_ai": 6,
-  "isi_tidak_terbaca": 4,
-  "penyedia_ai": "gemini",
-  "model_ai": "gemini-3.8-flash"
+  "hasil_pencarian": 280,
+  "setelah_duplikat": 241,
+  "berita_baru": 0,
+  "total_arsip": 95,
+  "kandidat_harga_baru": 0,
+  "harga_dinilai_ai": 0,
+  "isi_tidak_terbaca": 0,
+  "penyedia_ai": "",
+  "model_ai": ""
  },
  "galat": []
 }
