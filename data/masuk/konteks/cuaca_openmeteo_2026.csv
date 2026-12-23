@@ -2129,3 +2129,9 @@ tanggal,kode_wilayah,indikator,nilai,satuan,kode_varian,kode_sumber
 2026-12-21,1709,suhu_rata_c,25.4,C,,BD-CUACA
 2026-12-21,1771,curah_hujan_mm,33.6,mm,,BD-CUACA
 2026-12-21,1771,suhu_rata_c,26.4,C,,BD-CUACA
+2026-12-22,1708,curah_hujan_mm,20.6,mm,,BD-CUACA
+2026-12-22,1708,suhu_rata_c,22.9,C,,BD-CUACA
+2026-12-22,1709,curah_hujan_mm,27.2,mm,,BD-CUACA
+2026-12-22,1709,suhu_rata_c,25.4,C,,BD-CUACA
+2026-12-22,1771,curah_hujan_mm,38.0,mm,,BD-CUACA
+2026-12-22,1771,suhu_rata_c,26.3,C,,BD-CUACA
