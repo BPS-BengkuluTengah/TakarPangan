@@ -1,6 +1,21 @@
 {
- "diperbarui": "2026-12-24T07:11:05+07:00",
+ "diperbarui": "2026-12-25T07:12:08+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-25",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Menjelang Nataru, harga sembako di Kabupaten Bengkulu Tengah dilaporkan mengalami kenaikan dengan komoditas cabai merah menembus Rp100 ribu. Sementara itu, di wilayah luar target yaitu Kota Bengkulu, harga cabai merah juga dilaporkan mencapai Rp100 ribu per kilogram dan pihak Disperdagrin setempat menyiapkan komoditas pangan berharga terjangkau. Keterangan mengenai kondisi ketersediaan pasokan secara rinci di Bengkulu Tengah tidak dijelaskan dalam laporan. Oleh karena itu, TPID perlu memantau perkembangan harga sembako khususnya cabai merah menjelang libur Nataru.",
+   "poin": [
+    "Di Kabupaten Bengkulu Tengah, harga sembako mengalami kenaikan menjelang Nataru dengan cabai merah menembus Rp100 ribu.",
+    "Di Kota Bengkulu, harga cabai merah tercatat mencapai Rp100 ribu per kilogram dan Disperdagrin setempat berencana menyediakan komoditas pangan dengan harga terjangkau."
+   ],
+   "perlu_dipantau": [
+    "Perkembangan kenaikan harga cabai merah di Bengkulu Tengah menjelang Nataru.",
+    "Kondisi pasokan sembako di Kabupaten Bengkulu Tengah yang belum terinci dalam data."
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2026-12-24",
    "metode": "ekstraktif",
@@ -381,24 +396,178 @@
     "Kesesuaian harga minyak goreng curah dan kemasan di pasar lokal Kabupaten Bengkulu Tengah dengan tingkat provinsi."
    ],
    "kalimat_dibuang": 0
-  },
-  {
-   "tanggal": "2026-11-25",
-   "metode": "ai",
-   "penyedia": "gemini",
-   "ringkas": "Berita tersebut tidak menyebutkan wilayah target secara khusus, termasuk tidak adanya informasi spesifik mengenai Kabupaten Bengkulu Tengah. Oleh karena itu, perkembangan harga dan pasokan di tingkat lokal Bengkulu Tengah perlu terus dipantau untuk melihat apakah tren penurunan nasional tersebut juga berdampak di daerah.",
-   "poin": [
-    "Harga cabai, daging sapi, dan daging ayam mengalami penurunan.",
-    "Penurunan harga terjadi secara nasional dan tidak menyebutkan wilayah Bengkulu Tengah."
-   ],
-   "perlu_dipantau": [
-    "Perkembangan harga pangan lokal di Kabupaten Bengkulu Tengah.",
-    "Ketersediaan pasokan komoditas cabai dan daging di pasar wilayah Bengkulu Tengah."
-   ],
-   "kalimat_dibuang": 1
   }
  ],
  "berita": [
+  {
+   "id": "cc04806b615b",
+   "url": "https://koran-jakarta.com/2026-12-21/disperdagrin-kota-bengkulu-harga-cabai-merah-di-bengkulu-capai-rp100-ribu-per-kilogram",
+   "judul": "Disperdagrin Kota Bengkulu: Harga Cabai Merah di Bengkulu Capai Rp100 Ribu Per Kilogram",
+   "sumber": "koran-jakarta.com",
+   "tanggal": "2026-12-21",
+   "diakses": "2026-12-25T07:12:08+07:00",
+   "via": [
+    "tavily"
+   ],
+   "relevansi": "sedang",
+   "skor": 9,
+   "wilayah": {
+    "target": false,
+    "pembanding": [
+     "kota bengkulu"
+    ],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah",
+    "Beras",
+    "Daging Ayam",
+    "Telur Ayam",
+    "Daging Sapi",
+    "Bawang Merah",
+    "Bawang Putih",
+    "Cabai Rawit",
+    "Minyak Goreng",
+    "Gula Pasir"
+   ],
+   "tag": [
+    "harga_naik",
+    "harga_turun",
+    "intervensi"
+   ],
+   "isi_terbaca": true,
+   "catatan_baca": "",
+   "panjang_teks": 10236,
+   "sidik_sha256": "8a7a893e3614a729dda315dcb70b673aa8ba87b4302520f4f6f9b6332de1f58a",
+   "kutipan": "# Disperdagrin Kota Bengkulu: Harga Cabai Merah di Bengkulu Capai Rp100 Ribu Per Kilogram \"Menjelang hari besar keagamaan Natal dan menjelang perayaan tahun baru, Pemkot Bengkulu telah mengalokasikan dana melalui APBD pe",
+   "ringkasan": "# Disperdagrin Kota Bengkulu: Harga Cabai Merah di Bengkulu Capai Rp100 Ribu Per Kilogram Untuk komoditas pangan yang akan disediakan dengan harga terjangkau atau di bawah harga pasar yaitu beras, cabai, minyak goreng, bawang merah, bawang putih, gula, telur ayam, daging ayam potong, daging sapi dan lainnya.",
+   "metode_ringkas": "ekstraktif",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": true,
+   "harga": [
+    {
+     "komoditas": "Cabai Merah",
+     "kode_komoditas": "CMR",
+     "kode_varian": null,
+     "nilai": 100000,
+     "satuan": "kg",
+     "peran_wilayah": "pembanding",
+     "pasar": null,
+     "arah": "",
+     "bukti": "# Disperdagrin Kota Bengkulu: Harga Cabai Merah di Bengkulu Capai Rp100 Ribu Per Kilogram",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga cabai merah di pasar Kota Bengkulu saat berita ditulis.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-25"
+     }
+    },
+    {
+     "komoditas": "Cabai Merah",
+     "kode_komoditas": "CMR",
+     "kode_varian": null,
+     "nilai": 95000,
+     "satuan": "kg",
+     "peran_wilayah": "pembanding",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "KOTA BENGKULU – Harga cabai merah jelang Perayaan Natal dan Tahun Baru 2027 di sejumlah pasar di Kota Bengkulu mengalami kenaikan Rp95 ribu hingga Rp100 ribu per kilogram yang sebelumnya Rp80 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Kisaran harga cabai merah di pasar Kota Bengkulu saat ini.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-25"
+     }
+    },
+    {
+     "komoditas": "Cabai Merah",
+     "kode_komoditas": "CMR",
+     "kode_varian": null,
+     "nilai": 80000,
+     "satuan": "kg",
+     "peran_wilayah": "pembanding",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "KOTA BENGKULU – Harga cabai merah jelang Perayaan Natal dan Tahun Baru 2027 di sejumlah pasar di Kota Bengkulu mengalami kenaikan Rp95 ribu hingga Rp100 ribu per kilogram yang sebelumnya Rp80 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "lama",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga cabai merah sebelum kenaikan di Kota Bengkulu.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-25"
+     }
+    },
+    {
+     "komoditas": "Cabai Rawit",
+     "kode_komoditas": "CRW",
+     "kode_varian": "CRW02",
+     "nilai": 80000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Ia menyebut bahwa kenaikan harga juga terjadi pada komoditas cabai rawit merah yang mencapai Rp80 ribu per kilogram yang sebelumnya Rp70 ribu per kilogram dan cabai rawit hijau mencapai Rp60 ribu yang sebelumnya Rp55 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga cabai rawit merah saat ini di Kota Bengkulu.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-25"
+     }
+    },
+    {
+     "komoditas": "Cabai Rawit",
+     "kode_komoditas": "CRW",
+     "kode_varian": "CRW02",
+     "nilai": 70000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Ia menyebut bahwa kenaikan harga juga terjadi pada komoditas cabai rawit merah yang mencapai Rp80 ribu per kilogram yang sebelumnya Rp70 ribu per kilogram dan cabai rawit hijau mencapai Rp60 ribu yang sebelumnya Rp55 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "lama",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga cabai rawit merah sebelum kenaikan di Kota Bengkulu.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-25"
+     }
+    },
+    {
+     "komoditas": "Cabai Rawit",
+     "kode_komoditas": "CRW",
+     "kode_varian": "CRW01",
+     "nilai": 55000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Ia menyebut bahwa kenaikan harga juga terjadi pada komoditas cabai rawit merah yang mencapai Rp80 ribu per kilogram yang sebelumnya Rp70 ribu per kilogram dan cabai rawit hijau mencapai Rp60 ribu yang sebelumnya Rp55 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "lama",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga cabai rawit hijau sebelumnya di Kota Bengkulu.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-25"
+     }
+    }
+   ],
+   "baru": true
+  },
   {
    "id": "4a5ee98a550f",
    "url": "https://bengkulu.antaranews.com/berita/490718/harga-cabai-merah-di-kota-bengkulu-capai-rp100-ribu-per-kilogram",
@@ -852,6 +1021,130 @@
    "tindak_lanjut": false,
    "harga": [],
    "baru": false
+  },
+  {
+   "id": "025098107947",
+   "url": "https://betv.disway.id/daerah/read/79935/jelang-nataru-segini-harga-sembako-di-bengkulu-tengah-cabai-merah-tembus-rp100-ribu",
+   "judul": "Jelang Nataru, Segini Harga Sembako di Bengkulu Tengah, Cabai Merah Tembus Rp100 Ribu",
+   "sumber": "betv.disway.id",
+   "tanggal": "2026-12-17",
+   "diakses": "2026-12-25T07:12:08+07:00",
+   "via": [
+    "tavily"
+   ],
+   "relevansi": "tinggi",
+   "skor": 11,
+   "wilayah": {
+    "target": true,
+    "pembanding": [
+     "kepahiang"
+    ],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah",
+    "Beras",
+    "Daging Ayam",
+    "Telur Ayam",
+    "Daging Sapi",
+    "Bawang Merah",
+    "Bawang Putih"
+   ],
+   "tag": [
+    "harga_naik"
+   ],
+   "isi_terbaca": true,
+   "catatan_baca": "",
+   "panjang_teks": 4325,
+   "sidik_sha256": "f5e6a828995d6381dd29b6248ab075d0032e5976628ffe1b6832c10126e32456",
+   "kutipan": "# Jelang Nataru, Segini Harga Sembako di Bengkulu Tengah, Cabai Merah Tembus Rp100 Ribu Bawang merah bervariasi, sebagian masih di bawah harga eceran tertinggi (HET), sementara telur ayam dan beras program Stabilisasi Pa",
+   "ringkasan": "# Jelang Nataru, Segini Harga Sembako di Bengkulu Tengah, Cabai Merah Tembus Rp100 Ribu ![Jelang Nataru, Segini Harga Sembako di Bengkulu Tengah, Cabai Merah Tembus Rp100 Ribu](https://betv.disway.id/upload/7770242126ff41b80546c039499d6987.jpg)",
+   "metode_ringkas": "ekstraktif",
+   "dampak_harga": "naik",
+   "tindak_lanjut": false,
+   "harga": [
+    {
+     "komoditas": "Daging Ayam",
+     "kode_komoditas": "DAY",
+     "kode_varian": null,
+     "nilai": 38000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "",
+     "bukti": "Dari hasil pemantauan, harga daging ayam berada di kisaran Rp38 ribu hingga Rp40 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "bengkulu tengah",
+      "komoditas_cocok": true,
+      "alasan": "Kisaran harga daging ayam di Bengkulu Tengah saat pemantauan.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-25"
+     }
+    },
+    {
+     "komoditas": "Daging Ayam",
+     "kode_komoditas": "DAY",
+     "kode_varian": null,
+     "nilai": 40000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "",
+     "bukti": "Dari hasil pemantauan, harga daging ayam berada di kisaran Rp38 ribu hingga Rp40 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "bengkulu tengah",
+      "komoditas_cocok": true,
+      "alasan": "Kisaran harga daging ayam di Bengkulu Tengah saat pemantauan.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-25"
+     }
+    },
+    {
+     "komoditas": "Daging Sapi",
+     "kode_komoditas": "DSP",
+     "kode_varian": null,
+     "nilai": 160000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "",
+     "bukti": "Sementara harga daging sapi masih bertahan di angka Rp160 ribu per kilogram dan beras premium sedikit melampaui HET.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "bengkulu tengah",
+      "komoditas_cocok": true,
+      "alasan": "Harga daging sapi yang bertahan di Bengkulu Tengah saat ini.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-25"
+     }
+    },
+    {
+     "komoditas": "Cabai Merah",
+     "kode_komoditas": "CMR",
+     "kode_varian": null,
+     "nilai": 100000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "",
+     "bukti": "Meski stok pangan secara umum masih terpantau aman, lonjakan harga cabai hingga Rp100 ribu per kilogram menunjukkan persoalan distribusi dan ketersediaan komoditas masih perlu mendapat perhatian.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "bengkulu tengah",
+      "komoditas_cocok": true,
+      "alasan": "Harga lonjakan cabai di Bengkulu Tengah saat ini.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-25"
+     }
+    }
+   ],
+   "baru": true
   },
   {
    "id": "f3abdcd611e1",
@@ -5435,57 +5728,36 @@
    "harga": [],
    "baru": false,
    "penyedia_ai": "gemini"
-  },
-  {
-   "id": "a0152117a085",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeWVoQUhfUWFqdmlCdERCMjBMYXgybGhmMGJVS09PSmdHYUJOWlVQcVRZbkx1N3pocl9ZeEdkY3YwTFZ2VUFfZUJmell6Q3BjMUFFMlBveFNiYVM2NlhGc01uVDdFbWlFV0ZFR2I4N2p3MUQ5OVBfUXg0QzdWOUtLR1NNRGJjWF9Da21qOHlJT0J4QnZqNldmVmZNSjRRelZ0bFVmbmNLWU9DZExxNUx0ZU02aFlyMmgzekdoVmlXa1hKTG5CVmhHSVBKX3dScjEwN1ktdm9ESlU2aVg0OWRTRmtuQlg?oc=5",
-   "judul": "Jaga Harga Beras Stabil, Bulog Bengkulu Targetkan Penyaluran 5.000 Ton Beras SPHP hingga Akhir 2026",
-   "sumber": "Tribunbengkulu.com",
-   "tanggal": "2026-10-25",
-   "diakses": "2026-10-26T07:09:23+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 5,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras"
-   ],
-   "tag": [],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
   }
  ],
  "statistik": {
-  "hasil_pencarian": 214,
-  "setelah_duplikat": 193,
-  "berita_baru": 0,
-  "total_arsip": 92,
-  "kandidat_harga_baru": 0,
-  "harga_dinilai_ai": 0,
+  "hasil_pencarian": 36,
+  "setelah_duplikat": 31,
+  "berita_baru": 2,
+  "total_arsip": 93,
+  "kandidat_harga_baru": 10,
+  "harga_dinilai_ai": 10,
   "isi_tidak_terbaca": 0,
-  "penyedia_ai": "",
-  "model_ai": ""
+  "penyedia_ai": "openrouter",
+  "model_ai": "nvidia/nemotron-3.5-lightning:free"
  },
  "galat": [
-  "Google Berita: harga cabai bawang Bengkulu: HTTPError: HTTP Error 429: Too Many Requests",
-  "Google Berita: harga LPG 3 kg Bengkulu Tengah: HTTPError: HTTP Error 429: Too Many Requests",
-  "Google Berita: harga pasar Taba Penanjung: HTTPError: HTTP Error 429: Too Many Requests",
-  "Google Berita: harga sembako Lebaran Bengkulu Tengah: HTTPError: HTTP Error 429: Too Many Requests",
-  "Google Berita: harga bahan pokok site:bengkulu.antaranews.com: HTTPError: HTTP Error 429: Too Many Requests"
+  "Google Berita: harga pangan Bengkulu Tengah: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga cabai bawang Bengkulu: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga beras telur daging ayam Bengkulu: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga minyak goreng gula pasir Bengkulu: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: operasi pasar pasar murah TPID Bengkulu Tengah: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: banjir gagal panen distribusi pangan Bengkulu: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga LPG 3 kg Bengkulu Tengah: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga susu kental manis garam Bengkulu: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga pasar Taba Penanjung: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga pasar Karang Tinggi Bengkulu Tengah: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga sembako Lebaran Bengkulu Tengah: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga bahan pokok site:bengkulu.antaranews.com: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga pangan site:bengkulu.tribunnews.com: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga pangan site:radarbengkulu.bacakoran.co: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga pangan site:rakyatbengkulu.bacakoran.co: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga pangan site:bengkuluekspress.disway.id: HTTPError: HTTP Error 503: Service Unavailable",
+  "Google Berita: harga pangan site:bengkulutengahkab.go.id: HTTPError: HTTP Error 503: Service Unavailable"
  ]
 }
