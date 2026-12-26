@@ -1,6 +1,23 @@
 {
- "diperbarui": "2026-12-25T07:12:08+07:00",
+ "diperbarui": "2026-12-26T07:16:33+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-26",
+   "metode": "ai",
+   "penyedia": "openrouter",
+   "ringkas": "Baznas Bengkulu salurkan paket sembako untuk korban banjir di Bengkulu Tengah, dampak harga belum jelas. Harga cabai merah keriting di Bengkulu naik hingga Rp106 Ribu. Harga cabai merah di pasar tradisional Bengkulu stabil di Rp96,25 Ribu, namun wilayah target beritanya tidak spesifik Bengkulu Tengah.",
+   "poin": [
+    "Distribusi paket sembako ke korban banjir di Bengkulu Tengah",
+    "Naiknya harga cabai merah keriting di Bengkulu",
+    "Stabilitas harga cabai merah di pasar tradisional Bengkulu"
+   ],
+   "perlu_dipantau": [
+    "Dampak harga sembako di Bengkulu Tengah",
+    "Pergerakan harga cabai merah di Bengkulu",
+    "Spesifikasi wilayah target berita harga cabai"
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2026-12-25",
    "metode": "ai",
@@ -381,24 +398,110 @@
    "ringkas": "Tidak ada berita baru yang relevan hari ini.",
    "poin": [],
    "perlu_dipantau": []
-  },
-  {
-   "tanggal": "2026-11-26",
-   "metode": "ai",
-   "penyedia": "gemini",
-   "ringkas": "Informasi perkembangan harga yang tersedia sangat terbatas dan hanya mencakup tingkat Provinsi Bengkulu tanpa menyebutkan kondisi spesifik di Kabupaten Bengkulu Tengah. Harga komoditas minyak goreng di tingkat provinsi dilaporkan stabil per 4 November 2026. Tercatat harga minyak goreng curah sebesar Rp20.000 per kg, serta kemasan bermerk 1 dan 2 masing-masing Rp24.000 dan Rp23.500 per kg. TPID perlu memantau apakah stabilitas harga minyak goreng di tingkat provinsi ini juga terjadi di pasar-pasar wilayah Bengkulu Tengah.",
-   "poin": [
-    "Berita tidak menyebutkan kondisi harga maupun pasokan di Kabupaten Bengkulu Tengah secara khusus.",
-    "Harga minyak goreng di tingkat Provinsi Bengkulu terpantau stabil.",
-    "Minyak goreng curah tercatat Rp20.000 per kg, kemasan bermerk 1 Rp24.000 per kg, dan kemasan bermerk 2 Rp23.500 per kg."
-   ],
-   "perlu_dipantau": [
-    "Kesesuaian harga minyak goreng curah dan kemasan di pasar lokal Kabupaten Bengkulu Tengah dengan tingkat provinsi."
-   ],
-   "kalimat_dibuang": 0
   }
  ],
  "berita": [
+  {
+   "id": "2dda8ecab3e7",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdkFYZWQxWUY5NWlHOG5mR0d0X1Y3cHRkRkFQZUhWMjdPd2RsWXNoR0ZoUmUwREpLUmF0ZUFRUTRFdWNEYjdGSFFhcURMWTNORjhla3B5MDliUDRkQ2dfa0JYMnpNRmxDcmJyd3lfUXgyT2dBLXZpRnRicmZ1MGZsS1ZSc1NMZVNfN0tiTWVZYzIzZ2NGalYwZ20zT2xsV1FIV3hUX2Y2TXEzVnR0V1FNODVOMzFtTzd2ZUUtRUxn?oc=5",
+   "judul": "Baznas Bengkulu Salurkan Paket Sembako untuk Korban Banjir di Bengkulu tengah",
+   "sumber": "RRI.co.id",
+   "tanggal": "2026-12-25",
+   "diakses": "2026-12-26T07:16:33+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": true,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [],
+   "tag": [
+    "cuaca"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
+  {
+   "id": "c25f64c1c9b3",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSzVuMWFwbW5JTXJIUFNWZHJZa1k3MmUyWS04VGJPX09GVVNkc093c2FxTWxDVnV2cW1nenlheTZSZDNydjdldllneGRZdFMyV0tNVUZlLUdhMV9hQkpoalg5M0NFaXRYN0tUeU56bmNNaDU2M0RJMURSYUI1NjRnN29JWWlqcjB0RDR0eXoycENtRS1nNGFneHBPdFVZSU9Nb1BKb3VVZE9YWWlIR1JsVjJGY9IBuAFBVV95cUxNcmRMVEJhZVZncFdGbWpDeHo1UGFVRlhSWTkwSk5BRXh2SjZtTDlFNUJTZmZCX3czNWg1UzJGRTJJQmt3cHZzTThscnNBUmpfazFqS2gtTFlhdldMeWNtc1EwanNqaTRnbEpzV09rOFZhMThrbUMzRnJQVkFLd09PMEFfVzNyWW9tV0NWbk5lOXljRVhtYzlaLVJlM29ld3BDaG9PRVgtejBLRVdWblVuMEZBX1JncDRs?oc=5",
+   "judul": "Harga Cabai Merah Keriting di Bengkulu Tembus Rp 106 Ribu per Kg",
+   "sumber": "detikcom",
+   "tanggal": "2026-12-25",
+   "diakses": "2026-12-26T07:16:33+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [
+    "harga_naik"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "naik",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
+  {
+   "id": "9d7444a5e90a",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc1hHdHpLVjVNNUVTV2NrTDF4Y3BYT1lrbHZXMnlSWGNzSkg1OGZGNENZQW1CWFdublhCWDktSGo1NnJpYlUxWHJuNS03V0JhR0FrYWNtdG1Fa3Rib3U4N1FvUElGbm9nWEJqMDRyMnRLR20zTERhTFVQWU9TaS0zSk9qOHNsLW9IbFVxTW4tM0tjdTFIeWFIeUNFVlZxbXktbnRRUXAxaU1oUlR5YjZiWTN1MmVUbnV6ZHUzZ3pJZUVoc05USFh5X2tR?oc=5",
+   "judul": "Harga Cabai Merah di Pasar Tradisional Bengkulu Hari Ini Stabil di Rp96,25 Ribu , Update 24 Desember 2026",
+   "sumber": "Databoks",
+   "tanggal": "2026-12-25",
+   "diakses": "2026-12-26T07:16:33+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
   {
    "id": "cc04806b615b",
    "url": "https://koran-jakarta.com/2026-12-21/disperdagrin-kota-bengkulu-harga-cabai-merah-di-bengkulu-capai-rp100-ribu-per-kilogram",
@@ -566,7 +669,7 @@
      }
     }
    ],
-   "baru": true
+   "baru": false
   },
   {
    "id": "4a5ee98a550f",
@@ -1144,7 +1247,7 @@
      }
     }
    ],
-   "baru": true
+   "baru": false
   },
   {
    "id": "f3abdcd611e1",
@@ -5644,120 +5747,18 @@
    "tindak_lanjut": false,
    "harga": [],
    "baru": false
-  },
-  {
-   "id": "5a57ff889f69",
-   "url": "https://bengkulu.antaranews.com/berita/482969/pemkot-bengkulu-anggarkan-rp200-juta-untuk-pasar-murah-di-67-titik",
-   "judul": "Pemkot Bengkulu anggarkan Rp200 juta untuk pasar murah di 67 titik - ANTARA News Bengkulu",
-   "sumber": "bengkulu.antaranews.com",
-   "tanggal": "2026-10-26",
-   "diakses": "2026-10-27T07:11:31+07:00",
-   "via": [
-    "tavily"
-   ],
-   "relevansi": "tinggi",
-   "skor": 8,
-   "wilayah": {
-    "target": true,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Daging Ayam",
-    "Telur Ayam",
-    "Daging Sapi",
-    "Bawang Merah",
-    "Bawang Putih",
-    "Cabai Merah",
-    "Minyak Goreng",
-    "Gula Pasir",
-    "Tepung Terigu"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 10289,
-   "sidik_sha256": "f59f0a7e59a142a731b06c96314bb14632f602e8a261b06309f1bac929a44390",
-   "kutipan": "Untuk komoditi pangan yang akan disediakan dengan harga terjangkau atau di bawah harga pasar yaitu beras, cabai, minyak goreng, bawang merah, bawang putih, gula, telur ayam, daging ayam potong, daging sapi dan lainnya. [",
-   "ringkasan": "Pemerintah Kota Bengkulu menganggarkan dana sebesar Rp200 juta dari APBD perubahan untuk menyelenggarakan operasi pasar murah. Kegiatan pasar murah tersebut rencananya akan diadakan di 67 kelurahan yang mencakup sembilan kecamatan di Kota Bengkulu.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": true,
-   "harga": [],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "b1d7a56b26bf",
-   "url": "https://repository.uinfasbengkulu.ac.id/view/year/2026.type.html",
-   "judul": "Items where Year is 2026 - Repository UIN FAS Bengkulu",
-   "sumber": "repository.uinfasbengkulu.ac.id",
-   "tanggal": "2026-10-26",
-   "diakses": "2026-10-28T07:12:14+07:00",
-   "via": [
-    "tavily"
-   ],
-   "relevansi": "sedang",
-   "skor": 5,
-   "wilayah": {
-    "target": true,
-    "pembanding": [
-     "kepahiang",
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [],
-   "tag": [],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 30000,
-   "sidik_sha256": "345b9f19fbeea5cf785afd8c408ef1b24f76eddcc72d96d04f5ca12b51645f34",
-   "kutipan": "Lestari,, Fitri Indah (2026) IMPLEMENTASI NILAI AL-MAS’ULIYYAH TERHADAP DAMPAK SOSIAL PETERNAKAN AYAM RAS PETELUR: STUDI PADA PT PADANG JAYA FARM KABUPATEN BENGKULU UTARA. Undergraduate (S1) thesis, UIN Fatmawati Sukarno",
-   "ringkasan": "Halaman repositori institusi yang memuat daftar karya ilmiah dan artikel dari tahun 2026.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false,
-   "penyedia_ai": "gemini"
   }
  ],
  "statistik": {
-  "hasil_pencarian": 36,
-  "setelah_duplikat": 31,
-  "berita_baru": 2,
-  "total_arsip": 93,
-  "kandidat_harga_baru": 10,
-  "harga_dinilai_ai": 10,
-  "isi_tidak_terbaca": 0,
-  "penyedia_ai": "openrouter",
-  "model_ai": "nvidia/nemotron-3.5-lightning:free"
+  "hasil_pencarian": 266,
+  "setelah_duplikat": 225,
+  "berita_baru": 3,
+  "total_arsip": 94,
+  "kandidat_harga_baru": 0,
+  "harga_dinilai_ai": 0,
+  "isi_tidak_terbaca": 3,
+  "penyedia_ai": "",
+  "model_ai": ""
  },
- "galat": [
-  "Google Berita: harga pangan Bengkulu Tengah: HTTPError: HTTP Error 503: Service Unavailable",
-  "Google Berita: harga cabai bawang Bengkulu: HTTPError: HTTP Error 503: Service Unavailable",
-  "Google Berita: harga beras telur daging ayam Bengkulu: HTTPError: HTTP Error 503: Service Unavailable",
-  "Google Berita: harga minyak goreng gula pasir Bengkulu: HTTPError: HTTP Error 503: Service Unavailable",
-  "Google Berita: operasi pasar pasar murah TPID Bengkulu Tengah: HTTPError: HTTP Error 503: Service Unavailable",
-  "Google Berita: banjir gagal panen distribusi pangan Bengkulu: HTTPError: HTTP Error 503: Service Unavailable",
-  "Google Berita: harga LPG 3 kg Bengkulu Tengah: HTTPError: HTTP Error 503: Service Unavailable",
-  "Google Berita: harga susu kental manis garam Bengkulu: HTTPError: HTTP Error 503: Service Unavailable",
-  "Google Berita: harga pasar Taba Penanjung: HTTPError: HTTP Error 503: Service Unavailable",
-  "Google Berita: harga pasar Karang Tinggi Bengkulu Tengah: HTTPError: HTTP Error 503: Service Unavailable",
-  "Google Berita: harga sembako Lebaran Bengkulu Tengah: HTTPError: HTTP Error 503: Service Unavailable",
-  "Google Berita: harga bahan pokok site:bengkulu.antaranews.com: HTTPError: HTTP Error 503: Service Unavailable",
-  "Google Berita: harga pangan site:bengkulu.tribunnews.com: HTTPError: HTTP Error 503: Service Unavailable",
-  "Google Berita: harga pangan site:radarbengkulu.bacakoran.co: HTTPError: HTTP Error 503: Service Unavailable",
-  "Google Berita: harga pangan site:rakyatbengkulu.bacakoran.co: HTTPError: HTTP Error 503: Service Unavailable",
-  "Google Berita: harga pangan site:bengkuluekspress.disway.id: HTTPError: HTTP Error 503: Service Unavailable",
-  "Google Berita: harga pangan site:bengkulutengahkab.go.id: HTTPError: HTTP Error 503: Service Unavailable"
- ]
+ "galat": []
 }
