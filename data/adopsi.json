@@ -1,5 +1,5 @@
 {
-  "aktif_30_hari": 15,
+  "aktif_30_hari": 14,
   "akun_aktif": 19,
   "mulai": "2026-10-02",
   "per_peran": {
@@ -12,7 +12,7 @@
       "akun": 3
     },
     "masyarakat": {
-      "aktif_30_hari": 6,
+      "aktif_30_hari": 5,
       "akun": 6
     },
     "tpid": {

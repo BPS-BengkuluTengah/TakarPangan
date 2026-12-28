@@ -1,6 +1,22 @@
 {
- "diperbarui": "2026-12-27T07:17:09+07:00",
+ "diperbarui": "2026-12-28T07:09:30+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-28",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Harga cabai merah keriting di Pasar Panorama, Kota Bengkulu, melonjak hingga Rp 106 ribu per kilogram menjelang pergantian tahun akibat kenaikan dari pemasok serta meningkatnya permintaan pembeli. Kondisi ini membebani warga sehingga harus mengurangi jumlah pembelian agar pengeluaran tetap terkendali. Berita ini tidak menyebutkan kondisi di Kabupaten Bengkulu Tengah.",
+   "poin": [
+    "Harga cabai merah keriting naik menjadi Rp 106 ribu per kg di Kota Bengkulu.",
+    "Penyebab kenaikan adalah harga dari pemasok dan pengepul serta meningkatnya permintaan jelang tahun baru.",
+    "Tidak ada informasi spesifik mengenai harga dan pasokan untuk wilayah Kabupaten Bengkulu Tengah."
+   ],
+   "perlu_dipantau": [
+    "Perkembangan harga cabai merah keriting dan tingkat permintaan menjelang pergantian tahun.",
+    "Kondisi harga dan pasokan bahan pokok secara langsung di wilayah Kabupaten Bengkulu Tengah."
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2026-12-27",
    "metode": "ai",
@@ -389,26 +405,297 @@
     "Dampak El Nino terhadap pasokan pangan di Bengkulu"
    ],
    "kalimat_dibuang": 0
-  },
-  {
-   "tanggal": "2026-11-28",
-   "metode": "ai",
-   "penyedia": "openrouter",
-   "ringkas": "Ringkasan berita hari ini tidak memuat informasi yang secara khusus menyebut Bengkulu Tengah. Di Bengkulu Selatan disebutkan harga cabai Rp 80 ribu per kilogram dan daging sapi Rp 140 ribu per kilogram, tetapi dampak harga tidak dijelaskan dan isi berita belum terbaca otomatis. Di Kota Bengkulu disebutkan tren harga tanah naik sepanjang 2026, namun ini bukan wilayah Bengkulu Tengah dan rinciannya belum terbaca. Karena bahan terbatas dan tidak jelas, kesimpulan untuk Bengkulu Tengah belum dapat ditarik; perlu verifikasi ke tautan berita.",
-   "poin": [
-    "Tidak ada berita yang secara khusus menyebut Bengkulu Tengah.",
-    "Berita Bengkulu Selatan menyebut harga cabai dan daging sapi, tetapi dampak harga tidak jelas dan isi berita belum terbaca.",
-    "Berita Kota Bengkulu menyebut tren harga tanah naik, tetapi bukan wilayah Bengkulu Tengah dan rinciannya belum terbaca."
-   ],
-   "perlu_dipantau": [
-    "Verifikasi isi tautan berita Bengkulu Selatan dan Kota Bengkulu.",
-    "Pantau informasi harga dan pasokan yang khusus menyebut Bengkulu Tengah.",
-    "Klarifikasi relevansi berita wilayah lain bagi TPID Bengkulu Tengah."
-   ],
-   "kalimat_dibuang": 0
   }
  ],
  "berita": [
+  {
+   "id": "7fab694fb91c",
+   "url": "https://www.detik.com/sumbagsel/berita/d-8813482/harga-cabai-merah-keriting-di-bengkulu-tembus-rp-106-ribu-per-kg",
+   "judul": "Harga Cabai Merah Keriting di Bengkulu Tembus Rp 106 Ribu per Kg",
+   "sumber": "detik.com",
+   "tanggal": "2026-12-25",
+   "diakses": "2026-12-28T07:09:30+07:00",
+   "via": [
+    "google_berita",
+    "tavily"
+   ],
+   "relevansi": "sedang",
+   "skor": 9,
+   "wilayah": {
+    "target": false,
+    "pembanding": [
+     "kota bengkulu"
+    ],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah",
+    "Beras",
+    "Daging Ayam",
+    "Daging Sapi",
+    "Cabai Rawit",
+    "Minyak Goreng",
+    "Gula Pasir",
+    "Ikan"
+   ],
+   "tag": [
+    "harga_naik",
+    "harga_turun"
+   ],
+   "isi_terbaca": true,
+   "catatan_baca": "",
+   "panjang_teks": 3866,
+   "sidik_sha256": "5059b9d8e510401e54adf2502d6efc49e13445d88b4e93756dc2a61599373192",
+   "kutipan": "Sementara itu, perubahan harga juga terjadi di Pasar Minggu Kota Bengkulu. Harga beras Cap Anak Daro (Khusus) naik dari Rp17 ribu menjadi Rp20 ribu per kilogram. Daging ayam ras juga meningkat dari Rp36 ribu menjadi Rp39",
+   "ringkasan": "Harga cabai merah keriting di Pasar Panorama, Kota Bengkulu, melonjak hingga Rp 106 ribu per kilogram menjelang pergantian tahun. Pedagang Fitria dan Siti menyebut kenaikan harga dari pemasok dan pengepul serta meningkatnya permintaan pembeli menjelang tahun baru sebagai penyebabnya. Warga bernama Mimi (45) mengaku terbebani dan harus mengurangi jumlah pembelian cabai agar pengeluaran rumah tangga tetap terkendali.",
+   "metode_ringkas": "ai",
+   "dampak_harga": "naik",
+   "tindak_lanjut": true,
+   "harga": [
+    {
+     "komoditas": "Cabai Merah",
+     "kode_komoditas": "CMR",
+     "kode_varian": null,
+     "nilai": 100000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Sementara itu, seorang warga bernama Mimi (45) mengaku terbebani dengan kenaikan harga cabai yang sudah menembus Rp 100 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga jual diakui warga setempat.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-28"
+     }
+    },
+    {
+     "komoditas": "Cabai Merah",
+     "kode_komoditas": "CMR",
+     "kode_varian": "CMR02",
+     "nilai": 106667,
+     "satuan": "kg",
+     "peran_wilayah": "pembanding",
+     "pasar": "Pasar Panorama",
+     "arah": "",
+     "bukti": "Berdasarkan data Sistem Informasi Harga dan Kebutuhan Bahan Pokok (Sigahada) Pemerintah Kota Bengkulu, harga cabai merah keriting di Pasar Panorama tercatat mencapai Rp106.667 per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "rata_rata",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Data harga dari sistem resmi pemerintah kota.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-28"
+     }
+    },
+    {
+     "komoditas": "Cabai Merah",
+     "kode_komoditas": "CMR",
+     "kode_varian": "CMR02",
+     "nilai": 93333,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Angka tersebut naik Rp13.334 dibandingkan pemantauan sebelumnya pada 18 Desember 2026, ketika harga cabai merah keriting masih berada di angka Rp93.333 per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "lama",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga tercatat pada pemantauan waktu lalu.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-28"
+     }
+    },
+    {
+     "komoditas": "Beras",
+     "kode_komoditas": "BRS",
+     "kode_varian": null,
+     "nilai": 12600,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "",
+     "bukti": "Beras SPHP Bulog tercatat Rp12.600 per kilogram, beras premium Rp17.500 per kilogram, gula pasir curah Rp19 ribu per kilogram, dan minyak goreng premium Rp23 ribu per liter.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "program",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga beras program pemerintah bulog.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-28"
+     }
+    },
+    {
+     "komoditas": "Beras",
+     "kode_komoditas": "BRS",
+     "kode_varian": null,
+     "nilai": 17500,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "",
+     "bukti": "Beras SPHP Bulog tercatat Rp12.600 per kilogram, beras premium Rp17.500 per kilogram, gula pasir curah Rp19 ribu per kilogram, dan minyak goreng premium Rp23 ribu per liter.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga jual komoditas di pasar.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-28"
+     }
+    },
+    {
+     "komoditas": "Gula Pasir",
+     "kode_komoditas": "GLP",
+     "kode_varian": null,
+     "nilai": 19000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "",
+     "bukti": "Beras SPHP Bulog tercatat Rp12.600 per kilogram, beras premium Rp17.500 per kilogram, gula pasir curah Rp19 ribu per kilogram, dan minyak goreng premium Rp23 ribu per liter.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga jual komoditas di pasar.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-28"
+     }
+    },
+    {
+     "komoditas": "Minyak Goreng",
+     "kode_komoditas": "MGR",
+     "kode_varian": null,
+     "nilai": 23000,
+     "satuan": "liter",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "",
+     "bukti": "Beras SPHP Bulog tercatat Rp12.600 per kilogram, beras premium Rp17.500 per kilogram, gula pasir curah Rp19 ribu per kilogram, dan minyak goreng premium Rp23 ribu per liter.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga jual komoditas di pasar.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-28"
+     }
+    },
+    {
+     "komoditas": "Beras",
+     "kode_komoditas": "BRS",
+     "kode_varian": null,
+     "nilai": 20000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Harga beras Cap Anak Daro (Khusus) naik dari Rp17 ribu menjadi Rp20 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga jual komoditas saat ini.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-28"
+     }
+    },
+    {
+     "komoditas": "Daging Ayam",
+     "kode_komoditas": "DAY",
+     "kode_varian": null,
+     "nilai": 39333,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "",
+     "bukti": "Daging ayam ras juga meningkat dari Rp36 ribu menjadi Rp39.333 per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga jual komoditas saat ini.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-28"
+     }
+    },
+    {
+     "komoditas": "Daging Sapi",
+     "kode_komoditas": "DSP",
+     "kode_varian": null,
+     "nilai": 150000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "turun",
+     "bukti": "Daging sapi bagian paha belakang dan paha depan turun dari Rp160 ribu menjadi Rp150 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga jual komoditas saat ini.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-28"
+     }
+    },
+    {
+     "komoditas": "Ikan",
+     "kode_komoditas": "IKN",
+     "kode_varian": "IKN02",
+     "nilai": 30000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "turun",
+     "bukti": "Harga ikan tongkol, tuna, dan cakalang juga turun dari Rp35 ribu menjadi Rp30 ribu per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga jual komoditas saat ini.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-28"
+     }
+    },
+    {
+     "komoditas": "Cabai Rawit",
+     "kode_komoditas": "CRW",
+     "kode_varian": null,
+     "nilai": 130000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "### [Video: Harga Cabai Rawit Makin Pedas, Tembus Rp 130 Ribu/Kg di Probolinggo](https://20.detik.com/detikupdate/20260221-260221046/video-harga-cabai-rawit-makin-pedas-tembus-rp-130-ribu-kg-di-probolinggo)",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "luar provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga jual di luar provinsi.",
+      "penyedia": "gemini",
+      "tanggal": "2026-12-28"
+     }
+    }
+   ],
+   "baru": true,
+   "penyedia_ai": "openrouter"
+  },
   {
    "id": "ec62279a159d",
    "url": "https://databoks.katadata.co.id/ekonomi-makro/statistik/dc75c4610b17323/harga-cabai-merah-pasar-tradisional-bengkulu-hari-ini-2026",
@@ -453,7 +740,7 @@
    "dampak_harga": "stabil",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true,
+   "baru": false,
    "penyedia_ai": "gemini"
   },
   {
@@ -5199,15 +5486,15 @@
   }
  ],
  "statistik": {
-  "hasil_pencarian": 257,
-  "setelah_duplikat": 212,
+  "hasil_pencarian": 231,
+  "setelah_duplikat": 193,
   "berita_baru": 1,
-  "total_arsip": 92,
-  "kandidat_harga_baru": 0,
-  "harga_dinilai_ai": 0,
+  "total_arsip": 93,
+  "kandidat_harga_baru": 12,
+  "harga_dinilai_ai": 12,
   "isi_tidak_terbaca": 0,
-  "penyedia_ai": "gemini",
-  "model_ai": "gemini-3.8-flash"
+  "penyedia_ai": "openrouter",
+  "model_ai": "prime-intellect/intellect-4:free"
  },
  "galat": []
 }
