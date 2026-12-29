@@ -1,6 +1,14 @@
 {
- "diperbarui": "2026-12-28T07:09:30+07:00",
+ "diperbarui": "2026-12-29T07:12:59+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-29",
+   "metode": "ekstraktif",
+   "penyedia": "",
+   "ringkas": "Tidak ada berita baru yang relevan hari ini.",
+   "poin": [],
+   "perlu_dipantau": []
+  },
   {
    "tanggal": "2026-12-28",
    "metode": "ai",
@@ -388,23 +396,6 @@
     "Perkembangan harga dan pasokan Cabai Merah Besar, khususnya untuk memastikan apakah tren harga di tingkat provinsi juga berdampak langsung ke wilayah Kabupaten Bengkulu Tengah."
    ],
    "kalimat_dibuang": 0
-  },
-  {
-   "tanggal": "2026-11-29",
-   "metode": "ai",
-   "penyedia": "openrouter",
-   "ringkas": "Ringkasan berita hari ini hanya menyebut Perum BULOG Bengkulu menyiapkan Cadangan Beras Pemerintah dan memanfaatkan kapasitas pergudangan untuk menghadapi El Nino. Langkah itu ditujukan menjaga pasokan dan stabilitas harga beras di wilayah Bengkulu. Tidak ada informasi yang secara khusus menyebut Kabupaten Bengkulu Tengah, baik soal harga maupun pasokan. Karena bahan masih terbatas, TPID perlu memantau perkembangan harga dan pasokan beras di Bengkulu Tengah secara langsung.",
-   "poin": [
-    "BULOG Bengkulu menyiapkan Cadangan Beras Pemerintah menghadapi El Nino.",
-    "Kapasitas pergudangan dimanfaatkan untuk menjaga pasokan dan stabilitas harga beras.",
-    "Tidak ada rincian harga atau pasokan untuk Bengkulu Tengah dalam ringkasan."
-   ],
-   "perlu_dipantau": [
-    "Harga beras di Bengkulu Tengah",
-    "Pasokan beras lokal di Bengkulu Tengah",
-    "Dampak El Nino terhadap pasokan pangan di Bengkulu"
-   ],
-   "kalimat_dibuang": 0
   }
  ],
  "berita": [
@@ -693,7 +684,7 @@
      }
     }
    ],
-   "baru": true,
+   "baru": false,
    "penyedia_ai": "openrouter"
   },
   {
@@ -5486,15 +5477,17 @@
   }
  ],
  "statistik": {
-  "hasil_pencarian": 231,
-  "setelah_duplikat": 193,
-  "berita_baru": 1,
+  "hasil_pencarian": 219,
+  "setelah_duplikat": 190,
+  "berita_baru": 0,
   "total_arsip": 93,
-  "kandidat_harga_baru": 12,
-  "harga_dinilai_ai": 12,
+  "kandidat_harga_baru": 0,
+  "harga_dinilai_ai": 0,
   "isi_tidak_terbaca": 0,
-  "penyedia_ai": "openrouter",
-  "model_ai": "prime-intellect/intellect-4:free"
+  "penyedia_ai": "",
+  "model_ai": ""
  },
- "galat": []
+ "galat": [
+  "Google Berita: banjir gagal panen distribusi pangan Bengkulu: HTTPError: HTTP Error 429: Too Many Requests"
+ ]
 }
