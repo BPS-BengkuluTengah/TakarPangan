@@ -1,6 +1,21 @@
 {
- "diperbarui": "2026-12-29T07:12:59+07:00",
+ "diperbarui": "2026-12-30T07:17:34+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-30",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Namun, wilayah target spesifik tidak disebutkan dan dampak harga tidak jelas karena isi berita tidak dapat dibaca otomatis. Tidak ada informasi spesifik mengenai wilayah Bengkulu Tengah dalam ringkasan tersebut.",
+   "poin": [
+    "Cabai naik turun sepekan dan harga pangan Bengkulu mulai merangkak.",
+    "Wilayah target tidak disebutkan dan dampak harga tidak jelas.",
+    "Isi berita tidak bisa dibaca otomatis dan tidak ada informasi terkait Bengkulu Tengah."
+   ],
+   "perlu_dipantau": [
+    "Perkembangan harga pangan dan cabai di wilayah Bengkulu secara lebih rinci."
+   ],
+   "kalimat_dibuang": 1
+  },
   {
    "tanggal": "2026-12-29",
    "metode": "ekstraktif",
@@ -382,23 +397,45 @@
     "Data harga khusus Kabupaten Bengkulu Tengah, yang belum ada dalam ringkasan."
    ],
    "kalimat_dibuang": 3
-  },
-  {
-   "tanggal": "2026-11-30",
-   "metode": "ai",
-   "penyedia": "gemini",
-   "ringkas": "Harga Cabai Merah Besar di pasar tradisional Bengkulu tercatat sebesar Rp70.000 per kilogram, yang lebih mahal dibanding rata-rata nasional. Informasi ini tidak menyebutkan secara spesifik kondisi di wilayah Kabupaten Bengkulu Tengah maupun masalah pasokan. Data tersebut berasal dari pemantauan harga di wilayah Bengkulu secara umum.",
-   "poin": [
-    "Harga Cabai Merah Besar di pasar tradisional Bengkulu mencapai Rp70.000/kg.",
-    "Harga tersebut lebih tinggi Rp6.750 dibanding rata-rata nasional sebesar Rp63.250/kg."
-   ],
-   "perlu_dipantau": [
-    "Perkembangan harga dan pasokan Cabai Merah Besar, khususnya untuk memastikan apakah tren harga di tingkat provinsi juga berdampak langsung ke wilayah Kabupaten Bengkulu Tengah."
-   ],
-   "kalimat_dibuang": 0
   }
  ],
  "berita": [
+  {
+   "id": "22e190cbc85d",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc1E3N09QZHVEWGxjX2RKNjBVUDY1bGp5RlUzRTdLSVBQNEQ1Q190R08yN2sxaF9ZMG5jdF84NmVFdnpjRk1PN3VWN05NdjdtTXlTTnVGbEVlY2p0czFaTy1UcDhqTFNzeDhCMzE1QWNIV081Nm94U1ZSRFFuemhjc19nckl6cGd3RVU3bGln?oc=5",
+   "judul": "Cabai Naik Turun Sepekan, Harga Pangan Bengkulu Mulai Merangkak",
+   "sumber": "Satujuang.com",
+   "tanggal": "2026-12-29",
+   "diakses": "2026-12-30T07:17:34+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [
+    "harga_naik",
+    "harga_turun"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
   {
    "id": "7fab694fb91c",
    "url": "https://www.detik.com/sumbagsel/berita/d-8813482/harga-cabai-merah-keriting-di-bengkulu-tembus-rp-106-ribu-per-kg",
@@ -5441,53 +5478,18 @@
    "tindak_lanjut": false,
    "harga": [],
    "baru": false
-  },
-  {
-   "id": "ea0d1fb44366",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRFdCbEU5NF94cDdBTm9ZT1N2UjFLZHJkQ1dPY21pR1VMdTNkLXAtYzZTVkU4UFJ5QTg2ZFZzZ1ZoSkRGTi0zZnNIeGJ4QzhrLTB6MzlqMENPN1dYMGJuTXJzM01Cd0hDdG4zTWdhSDdqVzZrME0tYXZCeUZDUGpJNk5QbWczT0YyX3EtbjVvT3Azd1Y4b0s1WEFlNmZHUk91UTZmU0QwU3VQT0pCZEVRbGdlMENVTnZfWkxxdTFncU9TMUxtTzh4QTg0b3RNNmRZejkyYWVn?oc=5",
-   "judul": "Perkuat Green Policing dan Swasembada Pangan, Kapolda Bengkulu Tinjau Demplot Bawang Putih dan Tanam Pohon di Bengkulu Tengah",
-   "sumber": "Bengkulutoday",
-   "tanggal": "2026-10-30",
-   "diakses": "2026-11-01T07:13:10+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "tinggi",
-   "skor": 7,
-   "wilayah": {
-    "target": true,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Bawang Putih"
-   ],
-   "tag": [],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
   }
  ],
  "statistik": {
-  "hasil_pencarian": 219,
-  "setelah_duplikat": 190,
-  "berita_baru": 0,
+  "hasil_pencarian": 227,
+  "setelah_duplikat": 188,
+  "berita_baru": 1,
   "total_arsip": 93,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
-  "isi_tidak_terbaca": 0,
+  "isi_tidak_terbaca": 1,
   "penyedia_ai": "",
   "model_ai": ""
  },
- "galat": [
-  "Google Berita: banjir gagal panen distribusi pangan Bengkulu: HTTPError: HTTP Error 429: Too Many Requests"
- ]
+ "galat": []
 }
