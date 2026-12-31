@@ -1,6 +1,14 @@
 {
- "diperbarui": "2026-12-30T07:17:34+07:00",
+ "diperbarui": "2026-12-31T07:09:24+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2026-12-31",
+   "metode": "ekstraktif",
+   "penyedia": "",
+   "ringkas": "Tidak ada berita baru yang relevan hari ini.",
+   "poin": [],
+   "perlu_dipantau": []
+  },
   {
    "tanggal": "2026-12-30",
    "metode": "ai",
@@ -380,23 +388,6 @@
     "Perkembangan harga dan pasokan bahan pokok secara langsung di pasar-pasar dalam wilayah Kabupaten Bengkulu Tengah."
    ],
    "kalimat_dibuang": 1
-  },
-  {
-   "tanggal": "2026-12-01",
-   "metode": "ai",
-   "penyedia": "openrouter",
-   "ringkas": "Isi kedua berita tidak dapat dibaca otomatis, sehingga keterangan mengenai pasokan belum tersedia. Perlu dipantau pergerakan harga cabai dan daging sapi serta ketersediaan pasokannya, dan diusahakan agar data harga khusus Bengkulu Tengah dapat diperoleh.",
-   "poin": [
-    "Dua berita yang diringkas tidak secara khusus menyebut Kabupaten Bengkulu Tengah.",
-    "Isi kedua berita tidak dapat dibaca otomatis; keterangan pasokan belum ada."
-   ],
-   "perlu_dipantau": [
-    "Harga cabai (cabai merah dan cabai di Bengkulu Selatan).",
-    "Harga daging sapi di Bengkulu Selatan.",
-    "Ketersediaan pasokan pangan, karena belum ada keterangannya.",
-    "Data harga khusus Kabupaten Bengkulu Tengah, yang belum ada dalam ringkasan."
-   ],
-   "kalimat_dibuang": 3
   }
  ],
  "berita": [
@@ -434,7 +425,7 @@
    "dampak_harga": "tidak jelas",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "7fab694fb91c",
@@ -5481,13 +5472,13 @@
   }
  ],
  "statistik": {
-  "hasil_pencarian": 227,
-  "setelah_duplikat": 188,
-  "berita_baru": 1,
+  "hasil_pencarian": 218,
+  "setelah_duplikat": 183,
+  "berita_baru": 0,
   "total_arsip": 93,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
-  "isi_tidak_terbaca": 1,
+  "isi_tidak_terbaca": 0,
   "penyedia_ai": "",
   "model_ai": ""
  },
