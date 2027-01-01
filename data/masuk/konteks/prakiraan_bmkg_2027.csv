@@ -1,7 +1,7 @@
 tanggal,kode_wilayah,indikator,nilai,satuan,kode_varian,kode_sumber
-2027-01-01,1709,prakiraan_suhu_c,27.3,C,,BD-BMKG
-2027-01-01,1771,prakiraan_suhu_c,27.3,C,,BD-BMKG
-2027-01-02,1709,prakiraan_suhu_c,26.6,C,,BD-BMKG
-2027-01-02,1771,prakiraan_suhu_c,27.1,C,,BD-BMKG
-2027-01-03,1709,prakiraan_suhu_c,27.4,C,,BD-BMKG
+2027-01-01,1709,prakiraan_suhu_c,26.3,C,,BD-BMKG
+2027-01-01,1771,prakiraan_suhu_c,26.7,C,,BD-BMKG
+2027-01-02,1709,prakiraan_suhu_c,26.5,C,,BD-BMKG
+2027-01-02,1771,prakiraan_suhu_c,26.9,C,,BD-BMKG
+2027-01-03,1709,prakiraan_suhu_c,27.5,C,,BD-BMKG
 2027-01-03,1771,prakiraan_suhu_c,27.5,C,,BD-BMKG
