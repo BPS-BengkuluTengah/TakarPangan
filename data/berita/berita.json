@@ -1,6 +1,21 @@
 {
- "diperbarui": "2026-12-31T07:09:24+07:00",
+ "diperbarui": "2027-01-01T07:09:57+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2027-01-01",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Berdasarkan laporan akhir tahun 2026, harga cabai merah keriting di Pasar Kepahiang tercatat mengalami kenaikan hingga menembus Rp90 ribu per kilogram. Berita ini terjadi di wilayah tetangga dan tidak secara langsung menyebutkan kondisi di Kabupaten Bengkulu Tengah. Informasi mengenai pasokan maupun penyebab lonjakan harga tidak dapat diketahui secara rinci karena keterbatasan isi berita. Meski demikian, pergerakan harga cabai di wilayah sekitar perlu terus dipantau agar dampaknya ke Bengkulu Tengah dapat diantisipasi.",
+   "poin": [
+    "Harga cabai merah keriting di Pasar Kepahiang dilaporkan naik hingga mencapai Rp90 ribu/kg pada akhir tahun 2026.",
+    "Wilayah target Bengkulu Tengah tidak disebutkan dalam berita tersebut.",
+    "Keterangan detail terkait kondisi pasokan tidak tersedia karena isi berita tidak dapat terbaca otomatis."
+   ],
+   "perlu_dipantau": [
+    "Perkembangan harga cabai merah keriting di wilayah Bengkulu Tengah pascakenaikan di Pasar Kepahiang."
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2026-12-31",
    "metode": "ekstraktif",
@@ -374,23 +389,46 @@
     "Bensin"
    ],
    "kalimat_dibuang": 0
-  },
-  {
-   "tanggal": "2026-12-02",
-   "metode": "ai",
-   "penyedia": "gemini",
-   "ringkas": "Berita yang ada hanya memuat profil statistik umum dari BPS tanpa membahas harga pangan, serta informasi terkait inflasi cabai merah dan daftar harga LPG yang tidak menyebutkan wilayah Bengkulu Tengah secara jelas. Oleh karena itu, kondisi harga dan pasokan di Bengkulu Tengah belum dapat disimpulkan dari data hari ini.",
-   "poin": [
-    "Profil statistik Bengkulu Tengah dari BPS memuat data kependudukan, kemiskinan, dan IPM tanpa membahas harga pangan.",
-    "Informasi inflasi cabai merah dan daftar harga LPG non-subsidi tidak menyebutkan wilayah Bengkulu Tengah secara spesifik."
-   ],
-   "perlu_dipantau": [
-    "Perkembangan harga dan pasokan bahan pokok secara langsung di pasar-pasar dalam wilayah Kabupaten Bengkulu Tengah."
-   ],
-   "kalimat_dibuang": 1
   }
  ],
  "berita": [
+  {
+   "id": "3cb789507b5b",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR2ltdHNCMElienlYOFJueE5QRUlvSG9scUFpc3FXbHFxbGdZenk0QVlSZTZUY3N4SEhKTUI5eFNqRGxqN29YaUlPNXduUFRmRzF6endlRG9wRDV5WkxHbmdSSGc1THplTXY0TUlBd3hWb09LV0JOYnFKT21vdEFVckpReTJabVUxd0RrSmJ2U3hhaTBKU1pEN1AzcEp0V3NCampGcHdDa1A3dGRIV0JVZzA0WQ?oc=5",
+   "judul": "Update Harga Bapok Pasar Kepahiang Akhir Tahun 2026: Cabai Merah Keriting Tembus Rp90 Ribu/Kg",
+   "sumber": "Bengkulu Network",
+   "tanggal": "2026-12-31",
+   "diakses": "2027-01-01T07:09:57+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [
+     "kepahiang"
+    ],
+    "provinsi": false
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [
+    "harga_naik"
+   ],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "naik",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
   {
    "id": "22e190cbc85d",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc1E3N09QZHVEWGxjX2RKNjBVUDY1bGp5RlUzRTdLSVBQNEQ1Q190R08yN2sxaF9ZMG5jdF84NmVFdnpjRk1PN3VWN05NdjdtTXlTTnVGbEVlY2p0czFaTy1UcDhqTFNzeDhCMzE1QWNIV081Nm94U1ZSRFFuemhjc19nckl6cGd3RVU3bGln?oc=5",
@@ -5472,15 +5510,18 @@
   }
  ],
  "statistik": {
-  "hasil_pencarian": 218,
-  "setelah_duplikat": 183,
-  "berita_baru": 0,
-  "total_arsip": 93,
+  "hasil_pencarian": 186,
+  "setelah_duplikat": 157,
+  "berita_baru": 1,
+  "total_arsip": 94,
   "kandidat_harga_baru": 0,
   "harga_dinilai_ai": 0,
-  "isi_tidak_terbaca": 0,
+  "isi_tidak_terbaca": 1,
   "penyedia_ai": "",
   "model_ai": ""
  },
- "galat": []
+ "galat": [
+  "Tavily dilewati untuk 6 kueri: jatah pencarian web hari ini sudah habis (kuota bulanan Tavily dijaga sampai akhir bulan). Pencarian tetap jalan lewat Google Berita.",
+  "Google Berita: harga pangan site:bengkulutengahkab.go.id: HTTPError: HTTP Error 429: Too Many Requests"
+ ]
 }
