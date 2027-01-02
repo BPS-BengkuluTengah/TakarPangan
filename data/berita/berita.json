@@ -1,6 +1,22 @@
 {
- "diperbarui": "2027-01-01T07:09:57+07:00",
+ "diperbarui": "2027-01-02T07:14:56+07:00",
  "kesimpulan": [
+  {
+   "tanggal": "2027-01-02",
+   "metode": "ai",
+   "penyedia": "gemini",
+   "ringkas": "Berdasarkan pemantauan berita wilayah Bengkulu secara umum, harga beras dan cabai mengalami kenaikan akibat pasokan beras luar daerah yang berkurang serta tingginya biaya produksi seperti pupuk dan obat-obatan. Sementara itu, tidak ada laporan spesifik mengenai harga atau pasokan yang secara khusus menyebut wilayah Kabupaten Bengkulu Tengah. Upaya dukungan ketahanan pangan melalui penanaman bibit cabai juga dilakukan di wilayah lain, yaitu di Polsek Selebar.",
+   "poin": [
+    "Harga beras di Bengkulu naik Rp100 hingga Rp400 per kilogram karena pasokan luar daerah berkurang.",
+    "Harga cabai di Bengkulu naik akibat biaya produksi yang tinggi, seperti lonjakan harga pupuk dan obat-obatan.",
+    "Kegiatan penanaman bibit cabai untuk ketahanan pangan dilaporkan terjadi di Polsek Selebar."
+   ],
+   "perlu_dipantau": [
+    "Perkembangan harga dan pasokan beras secara riil di wilayah Kabupaten Bengkulu Tengah.",
+    "Pergerakan harga cabai dan ketersediaan sarana produksi pertanian di Kabupaten Bengkulu Tengah."
+   ],
+   "kalimat_dibuang": 0
+  },
   {
    "tanggal": "2027-01-01",
    "metode": "ai",
@@ -370,28 +386,249 @@
    "ringkas": "Tidak ada berita baru yang relevan hari ini.",
    "poin": [],
    "perlu_dipantau": []
-  },
-  {
-   "tanggal": "2026-12-03",
-   "metode": "ai",
-   "penyedia": "gemini",
-   "ringkas": "Tidak ada berita yang secara spesifik menyebutkan kondisi di Kabupaten Bengkulu Tengah pada laporan kali ini. Berita di tingkat Provinsi Bengkulu mencatat terjadinya deflasi bulanan sebesar 0,07 persen pada November 2026 yang dipicu oleh penurunan harga daging ayam ras, ikan tongkol, dan minyak goreng. Selain itu, terdapat informasi mengenai inflasi November 2026 dengan penyumbang cabai merah dan bensin, namun rincian beritanya tidak dapat dibaca secara otomatis. TPID perlu terus memantau pergerakan harga komoditas pangan dan bahan bakar tersebut.",
-   "poin": [
-    "Provinsi Bengkulu mencatat deflasi bulanan 0,07 persen pada November 2026 yang didorong penurunan harga daging ayam ras, ikan tongkol, dan minyak goreng.",
-    "Informasi lain menyebutkan inflasi Bengkulu November 2026 disumbang oleh cabai merah dan bensin, meski rincian isi berita tidak dapat diakses.",
-    "Belum ada informasi atau laporan spesifik mengenai perkembangan harga maupun pasokan di wilayah Kabupaten Bengkulu Tengah."
-   ],
-   "perlu_dipantau": [
-    "Daging ayam ras",
-    "Ikan tongkol",
-    "Minyak goreng",
-    "Cabai merah",
-    "Bensin"
-   ],
-   "kalimat_dibuang": 0
   }
  ],
  "berita": [
+  {
+   "id": "92b2d6cc3d14",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVzV0eC1vSTRzdll2bWdKbEdzM1k5NXctY1FJYU5KM05aRmZQVkRFOXpkRXBtWGlYckM4Sjctb0tmY3ZoZ1QwR21LZllWZWJWUDh3bE5GZDJETmxmUWtidFM1T21NZGEzMDBwVTlsbDNSeFd2QUg2ZHFOQXZWN2kwZnJlWmptQ29iUXBiN25BM1pXcW9QTWk4V2NMc1p5Sms1dklKLXROX1VEVk92ZVljdVVNN21pdWZ4NnFQOUVFVDlUUXMtRHBrZ3FlU3hwS3Qyb1JrQ2pRNGZOVmtZ?oc=5",
+   "judul": "Kapolda Bengkulu Gelar Green Policing, Tanam 200 Bibit Cabai di Polsek Selebar Dukung Ketahanan Pangan",
+   "sumber": "Tribrata News Bengkulu",
+   "tanggal": "2027-01-01",
+   "diakses": "2027-01-02T07:14:56+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
+  {
+   "id": "fdd918fade9e",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdDNTOWhmYThZVk1NSV9WaDVhUzdEVXZBXzdLb3NCZkdfNWZJQnk3R0lBNXNreDlVYTBuS0ZTWjVOVl9TVGktdWxoR3RRUERGT3o5c2FPd0NCb0ZQa2Y4RFY1NXFrVG4ydjFpSUR6NlZwUk40ZWFjcmZQWmZZZ1BZVnVZS3g0WnNzaWlqYzF0TWUwaURLQXVPMlY0VHFZc3czUXpidUs2WGtrcW93dGlJcWc4ZzFqcWJHY0s5QmtCV1BCWEZMRWp3?oc=5",
+   "judul": "Green Policing di Polsek Selebar, Kapolda Bengkulu Tanam 200 Bibit Cabai Dukung Ketahanan Pangan",
+   "sumber": "Teropong Publik",
+   "tanggal": "2027-01-01",
+   "diakses": "2027-01-02T07:14:56+07:00",
+   "via": [
+    "google_berita"
+   ],
+   "relevansi": "sedang",
+   "skor": 5,
+   "wilayah": {
+    "target": false,
+    "pembanding": [],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [],
+   "isi_terbaca": false,
+   "catatan_baca": "robots.txt melarang",
+   "panjang_teks": 0,
+   "sidik_sha256": "",
+   "kutipan": "",
+   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
+   "metode_ringkas": "judul",
+   "dampak_harga": "tidak jelas",
+   "tindak_lanjut": false,
+   "harga": [],
+   "baru": true
+  },
+  {
+   "id": "bd0e4eb1ab9f",
+   "url": "https://lampung.antaranews.com/berita/265625/pasokan-beras-untuk-bengkulu-kurang",
+   "judul": "Pasokan Beras Untuk Bengkulu Kurang - ANTARA News Lampung",
+   "sumber": "lampung.antaranews.com",
+   "tanggal": "2026-12-31",
+   "diakses": "2027-01-02T07:14:56+07:00",
+   "via": [
+    "tavily"
+   ],
+   "relevansi": "sedang",
+   "skor": 6,
+   "wilayah": {
+    "target": false,
+    "pembanding": [
+     "kota bengkulu"
+    ],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Beras"
+   ],
+   "tag": [
+    "harga_naik",
+    "harga_turun"
+   ],
+   "isi_terbaca": true,
+   "catatan_baca": "",
+   "panjang_teks": 2476,
+   "sidik_sha256": "8dbabd08c1ed21cc3a927b259ec7d4265d4a3795df04e21eb1b2e36f73a86c86",
+   "kutipan": "# Pasokan Beras Untuk Bengkulu Kurang Berdasarkan pantauan di beberapa pusat perbelanjaan di Kota Bengkulu, kata dia, harga beras pekan ini merangkak naik antara Rp100-Rp400 per kilogram. Harga beras yang naik itu juga t",
+   "ringkasan": "Pasokan beras dari luar Bengkulu berkurang, namun stok beras di Kota Bengkulu masih cukup dan harga beras mengalami kenaikan Rp100 hingga Rp400 per kilogram.",
+   "metode_ringkas": "ai",
+   "dampak_harga": "naik",
+   "tindak_lanjut": true,
+   "harga": [
+    {
+     "komoditas": "Beras",
+     "kode_komoditas": "BRS",
+     "kode_varian": null,
+     "nilai": 100,
+     "satuan": "kg",
+     "peran_wilayah": "pembanding",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Berdasarkan pantauan di beberapa pusat perbelanjaan di Kota Bengkulu, kata dia, harga beras pekan ini merangkak naik antara Rp100-Rp400 per kilogram.",
+     "status": "ditolak: di luar batas wajar"
+    },
+    {
+     "komoditas": "Beras",
+     "kode_komoditas": "BRS",
+     "kode_varian": null,
+     "nilai": 400,
+     "satuan": "kg",
+     "peran_wilayah": "pembanding",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Berdasarkan pantauan di beberapa pusat perbelanjaan di Kota Bengkulu, kata dia, harga beras pekan ini merangkak naik antara Rp100-Rp400 per kilogram.",
+     "status": "ditolak: di luar batas wajar"
+    },
+    {
+     "komoditas": "Beras",
+     "kode_komoditas": "BRS",
+     "kode_varian": null,
+     "nilai": 8000,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Harga beras yang naik itu juga terjadi pada jenis medium dan beras lokal yaitu dari Rp7.800 naik menjadi Rp7.900 bahkan ada yang sudah menjual Rp8.000 per kilogram.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga jual pedagang di pasar setempat.",
+      "penyedia": "gemini",
+      "tanggal": "2027-01-02"
+     }
+    },
+    {
+     "komoditas": "Beras",
+     "kode_komoditas": "BRS",
+     "kode_varian": null,
+     "nilai": 10200,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "",
+     "bukti": "Sedangkan harga beras kualitas super rata-rata di atas Rp10.200 per kilogram antara lain jenis paten, rojo lele dan tiga koki, ujarnya.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga jual di pasar daerah tersebut.",
+      "penyedia": "gemini",
+      "tanggal": "2027-01-02"
+     }
+    },
+    {
+     "komoditas": "Beras",
+     "kode_komoditas": "BRS",
+     "kode_varian": null,
+     "nilai": 7750,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Sedangkan harga jual secara eceran Rp7.750 per kilogram, untuk harga beras dari Lampung juga naik rata-rata Rp300 per kilogram, sedangkan dalam bentuk kampilan naik rata-rata Rp600 per kampil, ujarnya.",
+     "status": "kandidat",
+     "cek_ai": {
+      "jenis": "pasar",
+      "lingkup": "wilayah lain di provinsi bengkulu",
+      "komoditas_cocok": true,
+      "alasan": "Harga eceran yang berlaku di pasar.",
+      "penyedia": "gemini",
+      "tanggal": "2027-01-02"
+     }
+    },
+    {
+     "komoditas": "Beras",
+     "kode_komoditas": "BRS",
+     "kode_varian": null,
+     "nilai": 300,
+     "satuan": "kg",
+     "peran_wilayah": "tidak jelas",
+     "pasar": null,
+     "arah": "naik",
+     "bukti": "Sedangkan harga jual secara eceran Rp7.750 per kilogram, untuk harga beras dari Lampung juga naik rata-rata Rp300 per kilogram, sedangkan dalam bentuk kampilan naik rata-rata Rp600 per kampil, ujarnya.",
+     "status": "ditolak: di luar batas wajar"
+    }
+   ],
+   "baru": true,
+   "penyedia_ai": "gemini"
+  },
+  {
+   "id": "eb42aae85e08",
+   "url": "https://lampung.antaranews.com/berita/636045/biaya-produksi-tinggi-harga-cabai-di-bengkulu-alami-kenaikan",
+   "judul": "Biaya produksi tinggi, harga cabai di Bengkulu alami kenaikan - ANTARA News Lampung",
+   "sumber": "lampung.antaranews.com",
+   "tanggal": "2026-12-31",
+   "diakses": "2027-01-02T07:14:56+07:00",
+   "via": [
+    "tavily"
+   ],
+   "relevansi": "sedang",
+   "skor": 6,
+   "wilayah": {
+    "target": false,
+    "pembanding": [
+     "kota bengkulu"
+    ],
+    "provinsi": true
+   },
+   "komoditas": [
+    "Cabai Merah"
+   ],
+   "tag": [
+    "harga_naik"
+   ],
+   "isi_terbaca": true,
+   "catatan_baca": "",
+   "panjang_teks": 1312,
+   "sidik_sha256": "95e24fb5d4b2d16e178c5507d5f33028b0d92db291d93c5c4b6431d9474d1c05",
+   "kutipan": "# Biaya produksi tinggi, harga cabai di Bengkulu alami kenaikan Kota Bengkulu (ANTARA) - Dinas Ketahanan Pangan Provinsi Bengkulu menyebutkan bahwa kenaikan harga cabai di wilayah Bengkulu akibat biaya produksi tinggi te",
+   "ringkasan": "Harga cabai di wilayah Bengkulu mengalami kenaikan akibat biaya produksi yang tinggi, khususnya lonjakan harga pupuk dan obat-obatan tumbuhan.",
+   "metode_ringkas": "ai",
+   "dampak_harga": "naik",
+   "tindak_lanjut": true,
+   "harga": [],
+   "baru": true,
+   "penyedia_ai": "gemini"
+  },
   {
    "id": "3cb789507b5b",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR2ltdHNCMElienlYOFJueE5QRUlvSG9scUFpc3FXbHFxbGdZenk0QVlSZTZUY3N4SEhKTUI5eFNqRGxqN29YaUlPNXduUFRmRzF6endlRG9wRDV5WkxHbmdSSGc1THplTXY0TUlBd3hWb09LV0JOYnFKT21vdEFVckpReTJabVUxd0RrSmJ2U3hhaTBKU1pEN1AzcEp0V3NCampGcHdDa1A3dGRIV0JVZzA0WQ?oc=5",
@@ -427,7 +664,7 @@
    "dampak_harga": "naik",
    "tindak_lanjut": false,
    "harga": [],
-   "baru": true
+   "baru": false
   },
   {
    "id": "22e190cbc85d",
@@ -5256,272 +5493,18 @@
    "tindak_lanjut": false,
    "harga": [],
    "baru": false
-  },
-  {
-   "id": "b733e5117b8c",
-   "url": "https://bengkulutengahkab.go.id/postingan/detail_postingan/BUPATI-DAN-FORKOPIMDA-BENGKULU-TENGAH-BAHAS-CADANGAN-BERAS-PEMERINTAH-DAN-LANGKAH-PENGENDALIAN-INFLASI-DAERAH",
-   "judul": "BUPATI DAN FORKOPIMDA BENGKULU TENGAH BAHAS CADANGAN BERAS PEMERINTAH DAN LANGKAH PENGENDALIAN INFLASI DAERAH",
-   "sumber": "bengkulutengahkab.go.id",
-   "tanggal": "2026-11-02",
-   "diakses": "2026-11-04T14:58:28+07:00",
-   "via": [
-    "google_berita",
-    "tavily"
-   ],
-   "relevansi": "tinggi",
-   "skor": 8,
-   "wilayah": {
-    "target": true,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras"
-   ],
-   "tag": [
-    "harga_naik",
-    "harga_turun",
-    "cuaca",
-    "intervensi"
-   ],
-   "isi_terbaca": true,
-   "catatan_baca": "",
-   "panjang_teks": 6784,
-   "sidik_sha256": "f0b7e0475f7519d1ef96b9a77d13da962432dab4e39bd0df72a625f8e4febcfc",
-   "kutipan": "Dalam pembahasan rapat, kondisi inflasi dan stabilitas pangan di Kabupaten Bengkulu Tengah secara umum masih terpantau aman dan relatif stabil. Meskipun dalam dua minggu terakhir sempat terjadi kenaikan harga pada komodi",
-   "ringkasan": "Pemerintah Kabupaten Bengkulu Tengah menggelar rapat Forkopimda untuk membahas cadangan beras dan pengendalian inflasi daerah. Kondisi pangan secara umum terpantau aman dan stabil, serta kenaikan harga beras yang sempat terjadi berhasil dikendalikan melalui Gerakan Pangan Murah.",
-   "metode_ringkas": "ai",
-   "dampak_harga": "stabil",
-   "tindak_lanjut": true,
-   "harga": [],
-   "baru": false,
-   "penyedia_ai": "gemini"
-  },
-  {
-   "id": "afb57f217b55",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbm16ejlOaW5Jbk1UYmFYQlNxdFJNQ3hTS0JWLVhJYXlqV3o1dWp2d1JLLWVMVVd3MElhQzcyTkhKZVNYTHpjYjZBZFVPZENBdFNSN2xPcHYwQlQzUzZaXy15Z01sYThOTlYtVllaQTZOa19WRWVnSFJjaGpxcjdDc0wzU0xRUmJMZGNaQmd2QXcyMWszMy1ZY0xCYU5oblZ5aGFYZDNlQXVLallLaXFwcjJBT0x4QVJNUDE5eU1GZkVlR01JU24tQTZQZUpPNjhZbFVTLVBieFFaVXNPSWZLNzN1bkVPb3FlV1VwT1JiSHNoV0pZVVZDR3FTUXo?oc=5",
-   "judul": "BUPATI DAN FORKOPIMDA BENGKULU TENGAH BAHAS CADANGAN BERAS PEMERINTAH DAN LANGKAH PENGENDALIAN INFLASI DAERAH",
-   "sumber": "Pemerintah Kabupaten Bengkulu Tengah",
-   "tanggal": "2026-11-02",
-   "diakses": "2026-11-02T23:07:33+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "tinggi",
-   "skor": 7,
-   "wilayah": {
-    "target": true,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras"
-   ],
-   "tag": [
-    "intervensi"
-   ],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
-  },
-  {
-   "id": "9b2ab793bf1f",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMlFhTUJ0eGJiRl9XM19aZkZid1hRZnh3Z2lfa1E2dGxDQlJQNUROYnJuajVHR3lhNEduQms1VnNqaS1tWWgwNWE4LU10WjRFdDZnX3hmcHVVZ1U2Y205SENsaXRqZVFkbWoyS2Y0a28xYmhWSWNoN2dpZjBtUzd0VlN2bzdxY290Y3dGZG9NMldyYWdwUWVQNm1pNlgxZEU4S2tiam0zRXc1RUFzZFd5UUtlSUlOeDjSAbcBQVVfeXFMTTJRYU1CdHhiYkZfVzNfWmZGYndYUWZ4d2dpX2tRNnRsQ0JSUDVETmJybmo1R0d5YTRHbkJrNVZzamktbVloMDVhOC1NdFo0RXQ2Z194ZnB1VWdVNmNtOUhDbGl0amVRZG1qMktmNGtvMWJoVkljaDdnaWYwbVM3dFZTdm83cWNvdGN3RmRvTTJXcmFncFFlUDZtaTZYMWRFOEtrYmptM0V3NUVBc2RXeVFLZUlJTng4?oc=5",
-   "judul": "BPS: Cabai merah hingga beras sumbang inflasi Bengkulu Oktober 2026",
-   "sumber": "ANTARA News",
-   "tanggal": "2026-11-02",
-   "diakses": "2026-11-02T23:07:33+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 7,
-   "wilayah": {
-    "target": false,
-    "pembanding": [],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Beras",
-    "Cabai Merah"
-   ],
-   "tag": [],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
-  },
-  {
-   "id": "a10f9ecdb44e",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTTZDVjEzamNpNVZyR3hXWHdldUhueEJzSzNTVlV4T2oxLXJkR05yQVNQSHFmNkVvc2d6QkIzUWFXd2dtVFA4QkxNWG0wSTBXM3NxU09wUjRBQUhqUnNZLTlKMFZrZkxVRmhkMkpHcnduUFRmLVJ6RGlacVIwdmdyZ3d1dUs3cnpwdXJtOXFqdC1ZWFRjSndZSDhINnBGS290ZGZlSFRMMFVYR1V1bGfSAbMBQVVfeXFMTnBGaERha21fREtJS29LWEdWemRpY3dNMThEQmE1dUVIaUdhRTZHa2ZDTHZmaWVFbVV0SlhuZVk1elpzVkFpQW9TWHBxTXhNLXo3N2t4UW1sdWd5b3NOTGlmc05LbWJsU3QwT1RSVkxDVEE5a0VzQVkzd1B2MFo1bUhpbEJnaXJXYk5nSndEbXpWVmdMRHNIcXBLVm5GOHE5dWJaczhMZ2R4UkxoNFc0cU1Na0E?oc=5",
-   "judul": "Harga cabai merah di Kota Bengkulu capai Rp90 ribu per kilogram",
-   "sumber": "ANTARA News",
-   "tanggal": "2026-11-02",
-   "diakses": "2026-11-04T14:58:28+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 6,
-   "wilayah": {
-    "target": false,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Cabai Merah"
-   ],
-   "tag": [],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
-  },
-  {
-   "id": "48342ab49d80",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZTlMRHVpN3dFbGI2RUhwM2tIaGlIVk1jQ1hVV2sxd2hHOERhNDFoT0ppX3llRFM3d1hwS3h1akY1MTJCdzRRdm41SFpfT2lMdTJuT0stU0dKWC11cFIwVWFyWEs3cU5ZZDVnOGNWN3YyU3VQQnNrZHJvWVR6cGc3bUJzWmMwd0Fmc1VHb01FMURxT05UelBGSmVNUmhiM3REZ2tLQVBOeFJjQ0VWWXVMVmdsRm1MYzTSAbcBQVVfeXFMTmU5TER1aTd3RWxiNkVIcDNrSGhpSFZNY0NYVVdrMXdoRzhEYTQxaE9KaV95ZURTN3dYcEt4dWpGNTEyQnc0UXZuNUhaX09pTHUybk9LLVNHSlgtdXBSMFVhclhLN3FOWWQ1ZzhjVjd2MlN1UEJza2Ryb1lUenBnN21Cc1pjMHdBZnNVR29NRTFEcU9OVHpQRkplTVJoYjN0RGdrS0FQTnhSY0NFVll1TFZnbEZtTGM0?oc=5",
-   "judul": "Stok Kurang, Harga Cabai Merah di Kota Bengkulu Capai Rp90 Ribu Per Kilogram",
-   "sumber": "Koran Jakarta ®",
-   "tanggal": "2026-11-02",
-   "diakses": "2026-11-02T23:07:33+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 6,
-   "wilayah": {
-    "target": false,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Cabai Merah"
-   ],
-   "tag": [],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
-  },
-  {
-   "id": "bbb9af9312b1",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWmJTWkI4TTM4bnVjakdGelhoZXI3dEFRY3lOb1o2NVF1ZHZya1doVGtRbHNKR0RqUHVwUnk1bkRySFdkTXdIZ1YwSDVMbTRTc2p2RjBBVG4yWXhpa3ZQXzVsWW1KNjFoZU1TMTJjODFwX2dFM3RQdlhRNk9ITHVjQy1BV0NIV1Q1M2U5UzRoU3Jsc24yclpfV3gzX0Y0OVQxbF9qMnZ0WEfSAasBQVVfeXFMUGhEY3FFcVQ1aEdHME50XzlhbEpaY1ppdFoycVhCOFlDQWVTemtnYjMtVlZ4NFp4V0pDdGY3OFNTS2dhOUdUMHBMUXctWW9MZmcwUEJwZ1dJd0g2U2xJaWdLN3NGLXJFX2JHTkNoWjZfSm03dWh1SDZkN1doSHAzWU13MnJfVF90UWlPWG96Uy1HUzh1clZtc2U3b2NDWWgtSEx0TGlrVV9hNEpZ?oc=5",
-   "judul": "Harga cabai merah di Kota Bengkulu capai Rp90 ribu per kilogram",
-   "sumber": "ANTARA News",
-   "tanggal": "2026-11-02",
-   "diakses": "2026-11-02T23:07:33+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 6,
-   "wilayah": {
-    "target": false,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Cabai Merah"
-   ],
-   "tag": [],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
-  },
-  {
-   "id": "2c68fb6eb780",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XNkZKUDRFYTExamQwc1FNT3FoVWF4RXBHU1p2M1RQZHNfaF84UGhCbVdGeVZidVVNTk4tU1I4eEk0d0JYakpvRk1IcVdObWJ5U0xrdUlTWDRTb1RBSTZJQi1zY2ZCc0hMY3dJZjJSYmdYb2hmbEltMDNn?oc=5",
-   "judul": "Kumpulan Berita harga cabai merah di kota bengkulu",
-   "sumber": "ANTARA News",
-   "tanggal": "2026-11-02",
-   "diakses": "2026-11-02T23:07:33+07:00",
-   "via": [
-    "google_berita"
-   ],
-   "relevansi": "sedang",
-   "skor": 6,
-   "wilayah": {
-    "target": false,
-    "pembanding": [
-     "kota bengkulu"
-    ],
-    "provinsi": true
-   },
-   "komoditas": [
-    "Cabai Merah"
-   ],
-   "tag": [],
-   "isi_terbaca": false,
-   "catatan_baca": "robots.txt melarang",
-   "panjang_teks": 0,
-   "sidik_sha256": "",
-   "kutipan": "",
-   "ringkasan": "Isi berita tidak bisa dibaca otomatis. Buka tautan untuk membaca beritanya.",
-   "metode_ringkas": "judul",
-   "dampak_harga": "tidak jelas",
-   "tindak_lanjut": false,
-   "harga": [],
-   "baru": false
   }
  ],
  "statistik": {
-  "hasil_pencarian": 186,
-  "setelah_duplikat": 157,
-  "berita_baru": 1,
-  "total_arsip": 94,
-  "kandidat_harga_baru": 0,
-  "harga_dinilai_ai": 0,
-  "isi_tidak_terbaca": 1,
-  "penyedia_ai": "",
-  "model_ai": ""
+  "hasil_pencarian": 210,
+  "setelah_duplikat": 174,
+  "berita_baru": 4,
+  "total_arsip": 91,
+  "kandidat_harga_baru": 3,
+  "harga_dinilai_ai": 3,
+  "isi_tidak_terbaca": 2,
+  "penyedia_ai": "gemini",
+  "model_ai": "gemini-3.5-flash-lite"
  },
- "galat": [
-  "Tavily dilewati untuk 6 kueri: jatah pencarian web hari ini sudah habis (kuota bulanan Tavily dijaga sampai akhir bulan). Pencarian tetap jalan lewat Google Berita.",
-  "Google Berita: harga pangan site:bengkulutengahkab.go.id: HTTPError: HTTP Error 429: Too Many Requests"
- ]
+ "galat": []
 }
